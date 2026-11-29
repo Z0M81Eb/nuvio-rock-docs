@@ -1735,23 +1735,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt7586752",
-      "type": "movie",
-      "name": "Tower of Song: A Memorial Tribute to Leonard Cohen",
-      "poster": "https://image.tmdb.org/t/p/w780/oRmEcpFZHZTt6yqUoNQUEagDRYC.jpg",
-      "posterShape": "poster",
-      "description": "A star-studded musical celebration in tribute to Leonard Cohen—the Montreal-born writer, composer, performer and man of letters—that took place in November 2017 at the Bell Centre.",
-      "releaseInfo": "2018",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3ZbJ4wsgHvooDxHUmhhMuaZCLk0.jpg",
-      "imdbRating": "10.0"
-    },
-    {
       "id": "tt8267204",
       "type": "movie",
       "name": "Betty: They Say I’m Different",
@@ -2087,23 +2070,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/gA0CScN8dYeVKoBeNRhldHqKGBP.jpg",
       "imdbRating": "5.5"
-    },
-    {
-      "id": "tt5191938",
-      "type": "movie",
-      "name": "Sidemen: Long Road To Glory",
-      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
-      "posterShape": "poster",
-      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
-      "releaseInfo": "2016",
-      "runtime": "77 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
-      "imdbRating": "5.2"
     },
     {
       "id": "tt3807496",
@@ -2731,22 +2697,6 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt1756506",
-      "type": "movie",
-      "name": "Everything In-Between: The Story of Ellipse",
-      "poster": "https://image.tmdb.org/t/p/w780/iGSZ0lPkGgK8ZDHN6Ep2HPYLkTv.jpg",
-      "posterShape": "poster",
-      "description": "Imogen Heap decamps to Maui, Hawaii in spring 2007 to start writing her third solo album. With only a video camera for company, she begins documenting its progress and doesn't stop until she's collected a Grammy Award for it. Aided by friend and film maker Justine Pearsall, every moment in the life cycle of the album is captured. From the writing trip; to her return to her family home to build a state of the art studio in her childhood playroom; to the songs themselves, their origins and journey to completion, This is an intimate and comprehensive portrait of the album and the artist. Including interviews with the people who know her best and appearances by Jeff Beck, Nitin Sawhney and Mika, Everything In-Between is part making of, part intimate diary confessional. A rare and inspiring insight into the life and work of a unique and exceptional artist and the creation of an acclaimed album. Filmed over three years and compiled from 374 hours of footage.",
-      "releaseInfo": "2010",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "9.0"
-    },
-    {
       "id": "tt1721693",
       "type": "movie",
       "name": "The Promise: The Making of Darkness on the Edge of Town",
@@ -2947,6 +2897,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/lgUB8NGvHMkJEP3uQY4vTdQfn7v.jpg",
       "imdbRating": "8.2"
+    },
+    {
+      "id": "tt1047007",
+      "type": "movie",
+      "name": "Young at Heart",
+      "poster": "https://image.tmdb.org/t/p/w780/yxBmL96MrP0OQLXXMIsmSi6urGe.jpg",
+      "posterShape": "poster",
+      "description": "Documents the true story of the final weeks of rehearsal for the Young at Heart Chorus in Northampton, MA, and many of whom must overcome health adversities to participate. Their music goes against the stereotype of their age group. Although they have toured Europe and sang for royalty, this account focuses on preparing new songs for a concert in their hometown.",
+      "releaseInfo": "2008",
+      "runtime": "107 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a0pWbtHTNzo2VbLgF6MtfwH5bLd.jpg",
+      "imdbRating": "7.3"
     },
     {
       "id": "tt1423354",
@@ -3370,6 +3337,39 @@
       "imdbRating": "6.9"
     },
     {
+      "id": "tt0321744",
+      "type": "movie",
+      "name": "Come Together: A Night for John Lennon's Words & Music",
+      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
+      "posterShape": "poster",
+      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
+      "releaseInfo": "2001",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0444753",
+      "type": "movie",
+      "name": "An All-Star Tribute to Joni Mitchell",
+      "poster": "https://image.tmdb.org/t/p/w780/nIQjkWhSHkIYiLpNQXFnwkhmdlY.jpg",
+      "posterShape": "poster",
+      "description": "Joni attended as various musicians paid tribute to her and her music. Among the performers were Cyndi Lauper, James Taylor, Cassandra Wilson, Richard Thompson, Shawn Colvin and Elton John. Joni also performed accompanied by a full orchestra.",
+      "releaseInfo": "2000",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0243925",
       "type": "movie",
       "name": "Gimme Some Truth: The Making of John Lennon's Imagine Album",
@@ -3434,23 +3434,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0180965",
-      "type": "movie",
-      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
-      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
-      "posterShape": "poster",
-      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
-      "releaseInfo": "1997",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
-      "imdbRating": "7.4"
     },
     {
       "id": "tt0310013",
@@ -3653,6 +3636,22 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3683,6 +3682,23 @@
         "Classic Rock"
       ],
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0101945",
+      "type": "movie",
+      "name": "Paul McCartney's Get Back",
+      "poster": "https://image.tmdb.org/t/p/w780/c9rP6IIUMeuIlCKqWacc1aCWglH.jpg",
+      "posterShape": "poster",
+      "description": "Get Back is a 1991 concert film starring Paul McCartney that documents The Paul McCartney World Tour of 1989–1990. The film was directed by Richard Lester, in a return to his Beatles-related work, and was released by Carolco Pictures and New Line Cinema, through the Seven Arts joint venture.",
+      "releaseInfo": "1991",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6wU74B79ALOTf5MaHwpbVP1spN5.jpg",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt0094743",
@@ -3854,6 +3870,23 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt0495236",
+      "type": "movie",
+      "name": "The Police: Around The World",
+      "poster": "https://image.tmdb.org/t/p/w780/3kno9bcIlVnjv7Zgb634axg6XxG.jpg",
+      "posterShape": "poster",
+      "description": "During 1977-1981 The Police went on a truly global tour which took them through more than a dozen countries, including many that most Rock bands of the period would fail to reach. This film features highlights of the tour which include stops in Japan, Hong Kong, India, Egypt, Australia and Latin America.  Recorded live during the tour are 16 songs featured in this film, However this is more than a video rock concert - including many humourous off-stage shots that show the band sampling some of the sights, customs and culture of the lands their fans call home",
+      "releaseInfo": "1982",
+      "runtime": "76 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g5qD2kpDECpmExEHBpam3z1Z2QV.jpg",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt0083193",
       "type": "movie",
       "name": "This Is Elvis",
@@ -3905,6 +3938,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt0357315",
+      "type": "movie",
+      "name": "Paul McCartney & Wings: Wings Over the World",
+      "poster": "https://image.tmdb.org/t/p/w780/ySyXnSARZcqe9h5FrzPXkMkaUeU.jpg",
+      "posterShape": "poster",
+      "description": "A television documentary film featuring the rock band Wings. It consists of concert performances from their acclaimed 1975–76 world tour, together with behind-the-scenes footage. Also included is a short excerpt of Wings rehearsing at London's Institute of Contemporary Arts before their 1972 UK university tour.",
+      "releaseInfo": "1979",
+      "runtime": "73 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8bMo2ZDbILkZi8gyiZrPzd5GTsr.jpg",
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt0077838",
       "type": "movie",
       "name": "The Last Waltz",
@@ -3920,23 +3970,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0058957",
-      "type": "movie",
-      "name": "The Beatles at Shea Stadium",
-      "poster": "https://image.tmdb.org/t/p/w780/mbxyojYqIAfIzrZlltCYzpqK4iK.jpg",
-      "posterShape": "poster",
-      "description": "The Beatles at Shea Stadium is a fifty-minute-long documentary of the Beatles' 1965 concert at Shea Stadium in New York, the highlight of the group's 1965 tour.",
-      "releaseInfo": "1977",
-      "runtime": "50 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7tdC0YjCbb28HgpKp4qqRnPz8j8.jpg",
-      "imdbRating": "7.9"
     },
     {
       "id": "tt0076104",
@@ -4005,6 +4038,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3QvpSQGnxCYQkXvxI7CHb0pYgwQ.jpg",
       "imdbRating": "5.8"
+    },
+    {
+      "id": "tt0191483",
+      "type": "movie",
+      "name": "Sound of the City: London 1964-73",
+      "poster": "https://image.tmdb.org/t/p/w780/5CXV3baWa6ZpGrRsLxmUMIxratx.jpg",
+      "posterShape": "poster",
+      "description": "Vintage film footage from the hey-day of the London's rock and roll scene. Interviews with rock artists and London's hippies and flower children.",
+      "releaseInfo": "1973",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.0"
     },
     {
       "id": "tt0167923",

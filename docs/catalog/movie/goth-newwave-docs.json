@@ -338,23 +338,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt6794466",
-      "type": "movie",
-      "name": "The Public Image Is Rotten",
-      "poster": "https://image.tmdb.org/t/p/w780/9uhE8hoyTjjkyq4vwsSbMdwbUuS.jpg",
-      "posterShape": "poster",
-      "description": "British rock icon John Lydon and fellow bandmates recall the years they spent performing as Public Image Ltd.",
-      "releaseInfo": "2017",
-      "runtime": "103 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gdfdDdng5eT5UhgoiVbDbmStcuz.jpg",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt5847760",
       "type": "movie",
       "name": "Liberation Day",
@@ -386,7 +369,7 @@
         "Goth, New Wave & Industrial"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zMhfjTmdZblh37fyVHkwv6DuGGv.jpg",
-      "imdbRating": "7.8"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt5378224",
@@ -421,22 +404,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/vHRbyJFN2bgFsMeVJVJdvQwmyB4.jpg",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt3223480",
-      "type": "movie",
-      "name": "Riot on the Dance Floor",
-      "poster": "https://image.tmdb.org/t/p/w780/nfWxFftzjA1boxkLyI05YaliRTf.jpg",
-      "posterShape": "poster",
-      "description": "Through an oral history format of in-depth interviews and archival footage, RIOT ON THE DANCE FLOOR bring to life the gritty story of City Gardens, one of New Jersey’s most infamous clubs and its larger than life promoter, Randy Now. Featuring the stark and iconic photography of Thrasher Magazine’s Ken Salerno, the film chronicles the rise of several different music scenes in a venue for underground music that traversed the entertainment spectrum; from the comedy of Henny Youngman to Nine Inch Nails, New Order to Nirvana. It is the story of musical champions, underdogs and how hoards of misfit kids found an unlikely home and above all, the freedom and liberation of having complete creative control. - IFF Boston",
-      "releaseInfo": "2014",
-      "runtime": "114 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "imdbRating": "9.0"
     },
     {
       "id": "tt2133214",
