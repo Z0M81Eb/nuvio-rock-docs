@@ -504,23 +504,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt4267610",
-      "type": "movie",
-      "name": "Slash: Raised On the Sunset Strip",
-      "poster": "https://image.tmdb.org/t/p/w780/6pjg3Pp4PZnzCslAZhBgtPsZ05l.jpg",
-      "posterShape": "poster",
-      "description": "A Directv and Guitar Center documentary highlighting the iconic rock guitarist, Slash. Featuring interviews with Dave Grohl, Joe Perry, Alice Cooper, Duff Mckagan, Nikki Sixx, and many more...",
-      "releaseInfo": "2014",
-      "runtime": "71 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bWtYJ1Z8bHmjMt2uezuL8Bj748R.jpg",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt4035798",
       "type": "movie",
       "name": "Made in Japan: The Rise of Deep Purple Mk II",

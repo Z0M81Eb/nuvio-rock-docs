@@ -592,23 +592,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt27132393",
-      "type": "movie",
-      "name": "A Grammy Salute to The Beach Boys",
-      "poster": "https://image.tmdb.org/t/p/w780/bgxpsQJaKAygYLlJAPCXD7ahDxD.jpg",
-      "posterShape": "poster",
-      "description": "A special all-star tribute concert honoring the legacy of The Beach Boys.",
-      "releaseInfo": "2023",
-      "runtime": "88 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wuBoMe0F9TjqQmBLgCEdAiYAZ6x.jpg",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt16430904",
       "type": "movie",
       "name": "Jason Isbell: Running With Our Eyes Closed",
@@ -779,10 +762,10 @@
     {
       "id": "tt23182478",
       "type": "movie",
-      "name": "Eric Clapton - Nothing But The Blues",
+      "name": "Eric Clapton: Nothing But the Blues",
       "poster": "https://image.tmdb.org/t/p/w780/xZYYRd1WiZHRbi1J5KRikv6j2lv.jpg",
       "posterShape": "poster",
-      "description": "Eric Clapton’s lifelong passion for the blues burns brightly inNothing But The Blues. The film – which was broadcasted once in the U.S. on PBS in 1995 and nominated for an Emmy®Award – has been upgraded to 4K for its long-awaited official release. Written and produced by Scooter Weintraub and executive produced by Martin Scorsese, the documentary includes an in-depth interview with Clapton conducted by Scorsese. Throughout the interview, Clapton discusses his love for the blues and the profound impact bluesmen like Muddy Waters and B.B. King had on his music. Many of those artists (Robert Johnson, Howlin’ Wolf, Buddy Guy, T-Bone Walker) appear in the film through vintage performances, interviews, and photographs. The film also features 20 previously unreleased live performances recorded in 1994 during the legendary guitarist’s tour supportingFrom The Cradle, his Grammy-winning, multi-platinum blues album.",
+      "description": "A documentary exploring Eric Clapton's lifelong devotion to the blues, featuring an in-depth interview conducted by Martin Scorsese. Clapton reflects on the influence of musicians including Muddy Waters, B.B. King, and Robert Johnson, while archival footage of blues pioneers is interwoven with performances recorded at San Francisco's Fillmore during his 1994 *From the Cradle* tour.",
       "releaseInfo": "2022",
       "runtime": "100 min",
       "genres": [
@@ -1583,6 +1566,23 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt7808498",
+      "type": "movie",
+      "name": "Creem: America's Only Rock 'n' Roll Magazine",
+      "poster": "https://image.tmdb.org/t/p/w780/1rRqgQTcUClCju0PdFqZmvA4ipd.jpg",
+      "posterShape": "poster",
+      "description": "Explores the seminal music magazine from its 1969 launch in Detroit to the untimely death of its publisher Barry Kramer in 1981.",
+      "releaseInfo": "2019",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/domE8foNaO1RJUPBVapkL9cF8DA.jpg",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt9144476",
       "type": "movie",
       "name": "David Bowie: Finding Fame",
@@ -1598,6 +1598,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/g1xy3zBWqsDFn1uw5sA8291M0s2.jpg",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt11461118",
+      "type": "movie",
+      "name": "It All Begins with a Song: The Story of the Nashville Songwriter",
+      "poster": "https://image.tmdb.org/t/p/w780/RiLaxoG4HuYifyHs3cIxOj3CWz.jpg",
+      "posterShape": "poster",
+      "description": "Everyone knows Elvis Presley’s In the Ghetto and A Little Less Conversation. But who wrote those songs? That was Mac Davis, and almost no one has heard of him. He shares this fate with dozens of other songwriters who have been responsible for massive hits. Coincidentally, many of them live in Nashville, Tennessee – though this documentary reveals that isn’t quite as accidental as it seems.",
+      "releaseInfo": "2019",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6ei4Sj0I9AU6kB0z8sXTXG1HLnO.jpg",
+      "imdbRating": "5.0"
     },
     {
       "id": "tt8965432",
@@ -1735,6 +1752,23 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt7586752",
+      "type": "movie",
+      "name": "Tower of Song: A Memorial Tribute to Leonard Cohen",
+      "poster": "https://image.tmdb.org/t/p/w780/oRmEcpFZHZTt6yqUoNQUEagDRYC.jpg",
+      "posterShape": "poster",
+      "description": "A star-studded musical celebration in tribute to Leonard Cohen—the Montreal-born writer, composer, performer and man of letters—that took place in November 2017 at the Bell Centre.",
+      "releaseInfo": "2018",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3ZbJ4wsgHvooDxHUmhhMuaZCLk0.jpg",
+      "imdbRating": "10.0"
+    },
+    {
       "id": "tt8267204",
       "type": "movie",
       "name": "Betty: They Say I’m Different",
@@ -1817,6 +1851,23 @@
         "Classic Rock"
       ],
       "imdbRating": "5.0"
+    },
+    {
+      "id": "tt8080268",
+      "type": "movie",
+      "name": "Rock 'n' Roll Guns for Hire: The Story of the Sidemen",
+      "poster": "https://image.tmdb.org/t/p/w780/ojiAcFL5bZ4JypY8ATFjEqXqu3l.jpg",
+      "posterShape": "poster",
+      "description": "Film shining a spotlight on the untold story of The Sidemen, the musicians behind some of the greatest artists of all time. The Sidemen are the forgotten 'guns for hire' that changed musical history. Featuring interviews with Mick Jagger, Billy Joel and Keith Richards, this film takes viewers from the 1960s to today, via global stars such as Prince, David Bowie, The Rolling Stones and Beyoncé.",
+      "releaseInfo": "2017",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kXqRyVKID3EUKWNuBeOAQxxgUSV.jpg",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt4143508",
@@ -2496,6 +2547,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1919404",
+      "type": "movie",
+      "name": "Produced by George Martin",
+      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
+      "posterShape": "poster",
+      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
+      "releaseInfo": "2012",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2545,23 +2613,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -2780,6 +2831,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cwZX0jbgA5UkTqwYMsFNfPiiSv1.jpg",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt1262986",
+      "type": "movie",
+      "name": "Billy Joel - The Last Play at Shea",
+      "poster": "https://image.tmdb.org/t/p/w780/xnnmPEZJrZCQdjJlrU6UJW75LUe.jpg",
+      "posterShape": "poster",
+      "description": "In 1964, when the New York Mets were regarded as little more than a punch line in major league baseball, the team moved into a brand new ballpark, Shea Stadium, which was to become their home for the next forty-four years. Shea Stadium was closed (in part to create more parking space for a new stadium, Citi Field), and on July 16 and 18, 2008, Billy Joel headlined the final concerts held at the stadium. Filmmaker Paul Crowder and a camera crew were on hand for Joel's shows, and the documentary THE LAST PLAY AT SHEA chronicles his historic two-night stand, as well as exploring Joel's career, his ties to working-class New York, and how his life and career paralleled the growth of suburban Long Island and the beloved ballpark.",
+      "releaseInfo": "2010",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4JgHJSF67SUB5tikXVwDBIJn4K5.jpg",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt1333667",
@@ -3034,23 +3102,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt1062951",
-      "type": "movie",
-      "name": "Paul Simon and Friends | The Library of Congress Gershwin Prize for Popular Song",
-      "poster": "https://image.tmdb.org/t/p/w780/rYJF0IFc3UT2gYrYtTrngbzu2mY.jpg",
-      "posterShape": "poster",
-      "description": "The Library of Congress Gershwin Prize for Popular Song will honor either a songwriter, interpreter, or singer/songwriter whose career reflects lifetime achievement in promoting the genre of song as a vehicle of artistic expression and cultural understanding. Paul Simon, one of America's most respected songwriters and musicians, was the recipient of the first annual Library of Congress Gershwin Prize for Popular Song. Named in honor of the legendary George and Ira Gershwin, the award recognizes the profound and positive effect of popular music on the world's culture.",
-      "releaseInfo": "2007",
-      "runtime": "110 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/s2surkUyxQ3HEI1LUvcDAmTYHue.jpg",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt2256655",
       "type": "movie",
       "name": "Classic Albums: Frank Zappa - Apostrophe (') Over-Nite Sensation",
@@ -3166,6 +3217,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/nzCV9DngAX8jaJlth9PphEbswD3.jpg",
       "imdbRating": "5.3"
+    },
+    {
+      "id": "tt4464176",
+      "type": "movie",
+      "name": "The Summer of Rave, 1989",
+      "poster": "https://image.tmdb.org/t/p/w780/7HqJx1MGIcmOeEsLDlOYc19Vg0z.jpg",
+      "posterShape": "poster",
+      "description": "In the final days of the yuppie decade, the summer of ’89 saw a new type of youth rebellion rip through the cultural landscape, with thousands of young people dancing at illegal Acid House parties in fields and aircraft hangars around the M25. Set against the backdrop of ten years of Thatcherism, it was a benign form of revolution, dubbed the Second Summer of Love – all the ravers wanted was the freedom to party… The rave scene, along with the drug Ecstasy, broke down social barriers and even football hooligans were ‘loved up’, solving a problem the government had never managed to crack. But lurid tabloid headlines and cat-and-mouse games with the police eventually turned the dream sour, as the gangster element moved in at the end of the summer.",
+      "releaseInfo": "2006",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gBA54mvqSTRszUTnIR2HUvD4lGL.jpg",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt0367555",
@@ -3352,22 +3420,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt0444753",
-      "type": "movie",
-      "name": "An All-Star Tribute to Joni Mitchell",
-      "poster": "https://image.tmdb.org/t/p/w780/nIQjkWhSHkIYiLpNQXFnwkhmdlY.jpg",
-      "posterShape": "poster",
-      "description": "Joni attended as various musicians paid tribute to her and her music. Among the performers were Cyndi Lauper, James Taylor, Cassandra Wilson, Richard Thompson, Shawn Colvin and Elton John. Joni also performed accompanied by a full orchestra.",
-      "releaseInfo": "2000",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0243925",
@@ -3603,6 +3655,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt0113743",
+      "type": "movie",
+      "name": "You Can't Do That! The Making of 'A Hard Day's Night'",
+      "poster": "https://image.tmdb.org/t/p/w780/ltOGE1qI6kAGuSRqBNYHXNM49xI.jpg",
+      "posterShape": "poster",
+      "description": "Thirty years after A Hard Day's Night, its producer, director, writer and others describe its making. United Artists Records came to Walter Shenson, asking him to produce a movie so UA could issue a soundtrack album. Shenson signed Lester to direct, and they got the Beatles to agree to star. Shenson sent Owen to Dublin to spend time with the Fab Four; from this came a script built around their being prisoners of their own success. Phil Collins, himself an extra on A Hard Day's Night, hosts this examination of a seminal film: what was ad-libbed, why was it a hit, what was its influence on other movies, and how did it define the way the public viewed each Beatle for years to come?",
+      "releaseInfo": "1995",
+      "runtime": "62 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2No2iH5lN3Q6yLCK4wTkiq1f8nx.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306923",
       "type": "movie",
       "name": "Guns N' Roses: Estranged - Part IV of the Trilogy!!!",
@@ -3634,22 +3703,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1ZpaNEBH41IPxBFH0sjpZOaIVkN.jpg",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",
@@ -3684,21 +3737,21 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0101945",
+      "id": "tt0364012",
       "type": "movie",
-      "name": "Paul McCartney's Get Back",
-      "poster": "https://image.tmdb.org/t/p/w780/c9rP6IIUMeuIlCKqWacc1aCWglH.jpg",
+      "name": "Lou Reed and John Cale: Songs for Drella",
+      "poster": "https://image.tmdb.org/t/p/w780/advdrJTZTmK3qBwfv8MDBVPqsDx.jpg",
       "posterShape": "poster",
-      "description": "Get Back is a 1991 concert film starring Paul McCartney that documents The Paul McCartney World Tour of 1989–1990. The film was directed by Richard Lester, in a return to his Beatles-related work, and was released by Carolco Pictures and New Line Cinema, through the Seven Arts joint venture.",
-      "releaseInfo": "1991",
-      "runtime": "89 min",
+      "description": "Songs for Drella is a concept album by Lou Reed and John Cale, both formerly of The Velvet Underground, and is dedicated to the memory of Andy Warhol, their mentor, who had died unexpectedly in 1987. Drella was a nickname for Warhol coined by Warhol Superstar Ondine, a contraction of Dracula and Cinderella, used by Warhol's crowd. The song cycle focuses on Warhol's interpersonal relations and experiences, with songs falling roughly into three categories: Warhol's first-person perspective (which makes up the vast majority of the album), third-person narratives chronicling events and affairs, and first-person commentaries on Warhol by Reed and Cale themselves. The songs on the album are, to some extent, in chronological order.",
+      "releaseInfo": "1990",
+      "runtime": "57 min",
       "genres": [
         "Documentary",
         "Music",
         "Classic Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/6wU74B79ALOTf5MaHwpbVP1spN5.jpg",
-      "imdbRating": "8.6"
+      "background": "https://image.tmdb.org/t/p/w1280/lpBOK5uVA3ptoeXcV8Zz4LCpxec.jpg",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0094743",
@@ -3972,6 +4025,23 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt0058957",
+      "type": "movie",
+      "name": "The Beatles at Shea Stadium",
+      "poster": "https://image.tmdb.org/t/p/w780/mbxyojYqIAfIzrZlltCYzpqK4iK.jpg",
+      "posterShape": "poster",
+      "description": "The Beatles at Shea Stadium is a fifty-minute-long documentary of the Beatles' 1965 concert at Shea Stadium in New York, the highlight of the group's 1965 tour.",
+      "releaseInfo": "1977",
+      "runtime": "50 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7tdC0YjCbb28HgpKp4qqRnPz8j8.jpg",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt0076104",
       "type": "movie",
       "name": "The Grateful Dead Movie",
@@ -4038,22 +4108,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3QvpSQGnxCYQkXvxI7CHb0pYgwQ.jpg",
       "imdbRating": "5.8"
-    },
-    {
-      "id": "tt0191483",
-      "type": "movie",
-      "name": "Sound of the City: London 1964-73",
-      "poster": "https://image.tmdb.org/t/p/w780/5CXV3baWa6ZpGrRsLxmUMIxratx.jpg",
-      "posterShape": "poster",
-      "description": "Vintage film footage from the hey-day of the London's rock and roll scene. Interviews with rock artists and London's hippies and flower children.",
-      "releaseInfo": "1973",
-      "runtime": "104 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "7.0"
     },
     {
       "id": "tt0167923",
@@ -4241,23 +4295,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xtSDfvpgTfxiMYbzhcO7pQCt9Ou.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0058744",
-      "type": "movie",
-      "name": "What's Happening! The Beatles in the USA",
-      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
-      "posterShape": "poster",
-      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
-      "releaseInfo": "1964",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
-      "imdbRating": "7.5"
     }
   ]
 }

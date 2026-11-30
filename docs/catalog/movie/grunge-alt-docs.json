@@ -388,23 +388,6 @@
       "imdbRating": "5.6"
     },
     {
-      "id": "tt5174704",
-      "type": "movie",
-      "name": "Desert Age: A Rock and Roll Scene History",
-      "poster": "https://image.tmdb.org/t/p/w780/bJkwSQUBAdwRUK3LYpYM4nVTePB.jpg",
-      "posterShape": "poster",
-      "description": "Desert Age: A Rock and Roll Scene History is a feature length documentary about the California desert rock and roll scene from the early 1980s and 1990s.",
-      "releaseInfo": "2016",
-      "runtime": "75 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/shisUBeVEG3NNXrWahM7EKQWHcw.jpg",
-      "imdbRating": "6.0"
-    },
-    {
       "id": "tt6140044",
       "type": "movie",
       "name": "The American Epic Sessions",
@@ -520,7 +503,7 @@
         "Grunge & Alternative"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/g5Jfq9y9eiONblboscw5odTmg84.jpg",
-      "imdbRating": "8.0"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt1079956",
@@ -925,23 +908,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eAyVDKMf8Gg2DWLqpzrVxgrrQ0s.jpg",
       "imdbRating": "6.0"
-    },
-    {
-      "id": "tt8937118",
-      "type": "movie",
-      "name": "Nirvana: Live and Loud",
-      "poster": "https://image.tmdb.org/t/p/w780/5kyp4pVHhfDwDuBkO2HQUdzVNBC.jpg",
-      "posterShape": "poster",
-      "description": "Just under a month after the taping of the legendary 'Unplugged', Nirvana would go on to record a concert for MTV during their 'In Utero' tour........it would be their last.",
-      "releaseInfo": "1993",
-      "runtime": "77 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/r5kwLcSGNrlUHi8iTuNPRI48cpL.jpg",
-      "imdbRating": "8.9"
     }
   ]
 }
