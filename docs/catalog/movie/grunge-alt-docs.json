@@ -15,7 +15,7 @@
         "Grunge & Alternative"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/7VDiAet6Cj0G5TQMdu3DibuJte2.jpg",
-      "imdbRating": "6.5"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt36150957",
@@ -100,7 +100,7 @@
         "Grunge & Alternative"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rU0P9XGl2thKlC7BbOdGc1mQFQ7.jpg",
-      "imdbRating": "7.7"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt30835450",
@@ -690,6 +690,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5H6RuRzGkKNyn3dECX2fkxqqpxP.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt1236247",
+      "type": "movie",
+      "name": "Smashing Pumpkins: If All Goes Wrong",
+      "poster": "https://image.tmdb.org/t/p/w780/xlUEqOQsAPle5OAXzYmUrPO6dl6.jpg",
+      "posterShape": "poster",
+      "description": "In June of 2007, the re-united Smashing Pumpkins eschewed a traditional US tour and opted for an experimental art installation in the form of two residencies in Asheville, NC and San Francisco, CA. The documentary \"If All Goes Wrong\" traces the band over this period from the opening note to the final chord.",
+      "releaseInfo": "2008",
+      "runtime": "102 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zok88JCWoNcv80ToVWqSb14YvHA.jpg",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt1229360",

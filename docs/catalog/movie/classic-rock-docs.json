@@ -48,7 +48,7 @@
         "Music",
         "Classic Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fa53jhqTsXUu9BjVFp2tGhnFyd3.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/wN45DgoKeskPI9WlgDqaROuQaC2.jpg"
     },
     {
       "id": "tt26931594",
@@ -1566,23 +1566,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt7808498",
-      "type": "movie",
-      "name": "Creem: America's Only Rock 'n' Roll Magazine",
-      "poster": "https://image.tmdb.org/t/p/w780/1rRqgQTcUClCju0PdFqZmvA4ipd.jpg",
-      "posterShape": "poster",
-      "description": "Explores the seminal music magazine from its 1969 launch in Detroit to the untimely death of its publisher Barry Kramer in 1981.",
-      "releaseInfo": "2019",
-      "runtime": "75 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/domE8foNaO1RJUPBVapkL9cF8DA.jpg",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt9144476",
       "type": "movie",
       "name": "David Bowie: Finding Fame",
@@ -1920,6 +1903,23 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt8705760",
+      "type": "movie",
+      "name": "Classic Albums: Carly Simon - No Secrets",
+      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
+      "posterShape": "poster",
+      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
+      "releaseInfo": "2017",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt6740234",
       "type": "series",
       "name": "Brian Johnson's A Life on the Road",
@@ -2121,6 +2121,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/gA0CScN8dYeVKoBeNRhldHqKGBP.jpg",
       "imdbRating": "5.5"
+    },
+    {
+      "id": "tt5191938",
+      "type": "movie",
+      "name": "Sidemen: Long Road To Glory",
+      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
+      "posterShape": "poster",
+      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
+      "releaseInfo": "2016",
+      "runtime": "77 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
+      "imdbRating": "5.2"
     },
     {
       "id": "tt3807496",
@@ -2547,23 +2564,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt1919404",
-      "type": "movie",
-      "name": "Produced by George Martin",
-      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
-      "posterShape": "poster",
-      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
-      "releaseInfo": "2012",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2613,6 +2613,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1800669",
+      "type": "movie",
+      "name": "Better Than Something: Jay Reatard",
+      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
+      "posterShape": "poster",
+      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
+      "releaseInfo": "2012",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
+      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -2831,23 +2848,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cwZX0jbgA5UkTqwYMsFNfPiiSv1.jpg",
       "imdbRating": "6.6"
-    },
-    {
-      "id": "tt1262986",
-      "type": "movie",
-      "name": "Billy Joel - The Last Play at Shea",
-      "poster": "https://image.tmdb.org/t/p/w780/xnnmPEZJrZCQdjJlrU6UJW75LUe.jpg",
-      "posterShape": "poster",
-      "description": "In 1964, when the New York Mets were regarded as little more than a punch line in major league baseball, the team moved into a brand new ballpark, Shea Stadium, which was to become their home for the next forty-four years. Shea Stadium was closed (in part to create more parking space for a new stadium, Citi Field), and on July 16 and 18, 2008, Billy Joel headlined the final concerts held at the stadium. Filmmaker Paul Crowder and a camera crew were on hand for Joel's shows, and the documentary THE LAST PLAY AT SHEA chronicles his historic two-night stand, as well as exploring Joel's career, his ties to working-class New York, and how his life and career paralleled the growth of suburban Long Island and the beloved ballpark.",
-      "releaseInfo": "2010",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4JgHJSF67SUB5tikXVwDBIJn4K5.jpg",
-      "imdbRating": "6.5"
     },
     {
       "id": "tt1333667",
@@ -3250,6 +3250,23 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/szUQKOq6m62n5h0eYrNxWM1oy6Y.jpg",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0930855",
+      "type": "movie",
+      "name": "California Dreamin': The Songs of The Mamas & The Papas",
+      "poster": "https://image.tmdb.org/t/p/w780/5TffKzSVsIcEpFqwgZUikpqTfUa.jpg",
+      "posterShape": "poster",
+      "description": "This special celebrates the harmonious pop-rock group, blending full-performance clips, rare home movies and exclusive interviews with the members.",
+      "releaseInfo": "2005",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dbbEOI2fidItD0waMXmWXijpP43.jpg",
       "imdbRating": "7.8"
     },
     {
@@ -3705,6 +3722,22 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3921,23 +3954,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uoTyRYXDGOxMW0OwNw8ni4rJVuE.jpg",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0495236",
-      "type": "movie",
-      "name": "The Police: Around The World",
-      "poster": "https://image.tmdb.org/t/p/w780/3kno9bcIlVnjv7Zgb634axg6XxG.jpg",
-      "posterShape": "poster",
-      "description": "During 1977-1981 The Police went on a truly global tour which took them through more than a dozen countries, including many that most Rock bands of the period would fail to reach. This film features highlights of the tour which include stops in Japan, Hong Kong, India, Egypt, Australia and Latin America.  Recorded live during the tour are 16 songs featured in this film, However this is more than a video rock concert - including many humourous off-stage shots that show the band sampling some of the sights, customs and culture of the lands their fans call home",
-      "releaseInfo": "1982",
-      "runtime": "76 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/g5qD2kpDECpmExEHBpam3z1Z2QV.jpg",
-      "imdbRating": "8.3"
     },
     {
       "id": "tt0083193",
@@ -4246,23 +4262,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0061149",
-      "type": "movie",
-      "name": "The Velvet Underground and Nico: A Symphony of Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
-      "posterShape": "poster",
-      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
-      "releaseInfo": "1966",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0060167",
       "type": "movie",
       "name": "The Big T.N.T. Show",
@@ -4295,6 +4294,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xtSDfvpgTfxiMYbzhcO7pQCt9Ou.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0058744",
+      "type": "movie",
+      "name": "What's Happening! The Beatles in the USA",
+      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
+      "posterShape": "poster",
+      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
+      "releaseInfo": "1964",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
+      "imdbRating": "7.5"
     }
   ]
 }

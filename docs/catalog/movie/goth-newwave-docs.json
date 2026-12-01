@@ -13,7 +13,8 @@
         "Music",
         "Goth, New Wave & Industrial"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fI5A46pFe7di6SiqNvzBcraAO4X.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/fI5A46pFe7di6SiqNvzBcraAO4X.jpg",
+      "imdbRating": "5.0"
     },
     {
       "id": "tt43492793",
@@ -421,22 +422,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/vHRbyJFN2bgFsMeVJVJdvQwmyB4.jpg",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt3223480",
-      "type": "movie",
-      "name": "Riot on the Dance Floor",
-      "poster": "https://image.tmdb.org/t/p/w780/nfWxFftzjA1boxkLyI05YaliRTf.jpg",
-      "posterShape": "poster",
-      "description": "Through an oral history format of in-depth interviews and archival footage, RIOT ON THE DANCE FLOOR bring to life the gritty story of City Gardens, one of New Jersey’s most infamous clubs and its larger than life promoter, Randy Now. Featuring the stark and iconic photography of Thrasher Magazine’s Ken Salerno, the film chronicles the rise of several different music scenes in a venue for underground music that traversed the entertainment spectrum; from the comedy of Henny Youngman to Nine Inch Nails, New Order to Nirvana. It is the story of musical champions, underdogs and how hoards of misfit kids found an unlikely home and above all, the freedom and liberation of having complete creative control. - IFF Boston",
-      "releaseInfo": "2014",
-      "runtime": "114 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "imdbRating": "9.0"
     },
     {
       "id": "tt2133214",
