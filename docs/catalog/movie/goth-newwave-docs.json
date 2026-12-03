@@ -424,6 +424,22 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt3223480",
+      "type": "movie",
+      "name": "Riot on the Dance Floor",
+      "poster": "https://image.tmdb.org/t/p/w780/nfWxFftzjA1boxkLyI05YaliRTf.jpg",
+      "posterShape": "poster",
+      "description": "Through an oral history format of in-depth interviews and archival footage, RIOT ON THE DANCE FLOOR bring to life the gritty story of City Gardens, one of New Jersey’s most infamous clubs and its larger than life promoter, Randy Now. Featuring the stark and iconic photography of Thrasher Magazine’s Ken Salerno, the film chronicles the rise of several different music scenes in a venue for underground music that traversed the entertainment spectrum; from the comedy of Henny Youngman to Nine Inch Nails, New Order to Nirvana. It is the story of musical champions, underdogs and how hoards of misfit kids found an unlikely home and above all, the freedom and liberation of having complete creative control. - IFF Boston",
+      "releaseInfo": "2014",
+      "runtime": "114 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt2133214",
       "type": "movie",
       "name": "Duran Duran: Unstaged",
@@ -574,6 +590,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mvYNmnbU6cDw5MhvY0KhSswaXE.jpg",
       "imdbRating": "8.8"
+    },
+    {
+      "id": "tt1111792",
+      "type": "movie",
+      "name": "Factory: Manchester from Joy Division to Happy Mondays",
+      "poster": "https://image.tmdb.org/t/p/w780/7iRZGj3oc0cNtu9aqht7Gay6IqN.jpg",
+      "posterShape": "poster",
+      "description": "Documentary celebrating the triumph, tragedy and human comedy that was Manchester record company, Factory. Started by the late Tony Wilson, Alan Erasmus, Peter Saville and Martin Hannett in the late 1970s, it became known as the home of Joy Divsion, New Order and Happy Mondays and for creating the Hacienda club. The label pioneered Britain's independent pop culture, creating a new Manchester and blowing a shed-load of money. Includes interviews with all the main players in the Factory story.",
+      "releaseInfo": "2007",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "imdbRating": "7.5"
     },
     {
       "id": "tt0402406",

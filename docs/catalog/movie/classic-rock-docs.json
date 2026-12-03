@@ -1583,23 +1583,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt11461118",
-      "type": "movie",
-      "name": "It All Begins with a Song: The Story of the Nashville Songwriter",
-      "poster": "https://image.tmdb.org/t/p/w780/RiLaxoG4HuYifyHs3cIxOj3CWz.jpg",
-      "posterShape": "poster",
-      "description": "Everyone knows Elvis Presley’s In the Ghetto and A Little Less Conversation. But who wrote those songs? That was Mac Davis, and almost no one has heard of him. He shares this fate with dozens of other songwriters who have been responsible for massive hits. Coincidentally, many of them live in Nashville, Tennessee – though this documentary reveals that isn’t quite as accidental as it seems.",
-      "releaseInfo": "2019",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6ei4Sj0I9AU6kB0z8sXTXG1HLnO.jpg",
-      "imdbRating": "5.0"
-    },
-    {
       "id": "tt8965432",
       "type": "movie",
       "name": "John & Yoko: Above Us Only Sky",
@@ -1735,23 +1718,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt7586752",
-      "type": "movie",
-      "name": "Tower of Song: A Memorial Tribute to Leonard Cohen",
-      "poster": "https://image.tmdb.org/t/p/w780/oRmEcpFZHZTt6yqUoNQUEagDRYC.jpg",
-      "posterShape": "poster",
-      "description": "A star-studded musical celebration in tribute to Leonard Cohen—the Montreal-born writer, composer, performer and man of letters—that took place in November 2017 at the Bell Centre.",
-      "releaseInfo": "2018",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3ZbJ4wsgHvooDxHUmhhMuaZCLk0.jpg",
-      "imdbRating": "10.0"
-    },
-    {
       "id": "tt8267204",
       "type": "movie",
       "name": "Betty: They Say I’m Different",
@@ -1784,6 +1750,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/h234Z2W5nImDaHYs0pYgB2Xfu3x.jpg",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt7309430",
+      "type": "movie",
+      "name": "Bob Dylan: Trouble No More",
+      "poster": "https://image.tmdb.org/t/p/w780/lXu4BpDGAnfdvCgGeULeusT9IqP.jpg",
+      "posterShape": "poster",
+      "description": "This very special film consists of truly electrifying video footage from Bob Dylan’s “born again” period, shot on the last leg of his ’79-’80 tour, much of it thought to have been lost for years and all newly restored.",
+      "releaseInfo": "2017",
+      "runtime": "59 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wzL3AfkN19M3Zf0DXLZNiFdBkFv.jpg",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt7804016",
@@ -1901,23 +1884,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rohaNXEhLDAqRUqHgnKf7j9xM3A.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt8705760",
-      "type": "movie",
-      "name": "Classic Albums: Carly Simon - No Secrets",
-      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
-      "posterShape": "poster",
-      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
-      "releaseInfo": "2017",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt6740234",
@@ -2104,23 +2070,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/upqSM1JgV8PifjIYI6RbMCCMOEd.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt5432624",
-      "type": "movie",
-      "name": "Bang! The Bert Berns Story",
-      "poster": "https://image.tmdb.org/t/p/w780/uRzlnbmiyhYhpYXA5zBMX25ZIrv.jpg",
-      "posterShape": "poster",
-      "description": "Music meets the Mob in this biography of '60s hitmaker and 2016 Rock and Roll Hall of Fame inductee Bert Berns.",
-      "releaseInfo": "2016",
-      "runtime": "94 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gA0CScN8dYeVKoBeNRhldHqKGBP.jpg",
-      "imdbRating": "5.5"
     },
     {
       "id": "tt5191938",
@@ -2850,6 +2799,23 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt1262986",
+      "type": "movie",
+      "name": "Billy Joel - The Last Play at Shea",
+      "poster": "https://image.tmdb.org/t/p/w780/xnnmPEZJrZCQdjJlrU6UJW75LUe.jpg",
+      "posterShape": "poster",
+      "description": "In 1964, when the New York Mets were regarded as little more than a punch line in major league baseball, the team moved into a brand new ballpark, Shea Stadium, which was to become their home for the next forty-four years. Shea Stadium was closed (in part to create more parking space for a new stadium, Citi Field), and on July 16 and 18, 2008, Billy Joel headlined the final concerts held at the stadium. Filmmaker Paul Crowder and a camera crew were on hand for Joel's shows, and the documentary THE LAST PLAY AT SHEA chronicles his historic two-night stand, as well as exploring Joel's career, his ties to working-class New York, and how his life and career paralleled the growth of suburban Long Island and the beloved ballpark.",
+      "releaseInfo": "2010",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4JgHJSF67SUB5tikXVwDBIJn4K5.jpg",
+      "imdbRating": "6.5"
+    },
+    {
       "id": "tt1333667",
       "type": "movie",
       "name": "When You're Strange",
@@ -3219,23 +3185,6 @@
       "imdbRating": "5.3"
     },
     {
-      "id": "tt4464176",
-      "type": "movie",
-      "name": "The Summer of Rave, 1989",
-      "poster": "https://image.tmdb.org/t/p/w780/7HqJx1MGIcmOeEsLDlOYc19Vg0z.jpg",
-      "posterShape": "poster",
-      "description": "In the final days of the yuppie decade, the summer of ’89 saw a new type of youth rebellion rip through the cultural landscape, with thousands of young people dancing at illegal Acid House parties in fields and aircraft hangars around the M25. Set against the backdrop of ten years of Thatcherism, it was a benign form of revolution, dubbed the Second Summer of Love – all the ravers wanted was the freedom to party… The rave scene, along with the drug Ecstasy, broke down social barriers and even football hooligans were ‘loved up’, solving a problem the government had never managed to crack. But lurid tabloid headlines and cat-and-mouse games with the police eventually turned the dream sour, as the gangster element moved in at the end of the summer.",
-      "releaseInfo": "2006",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gBA54mvqSTRszUTnIR2HUvD4lGL.jpg",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt0367555",
       "type": "movie",
       "name": "No Direction Home: Bob Dylan",
@@ -3250,23 +3199,6 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/szUQKOq6m62n5h0eYrNxWM1oy6Y.jpg",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0930855",
-      "type": "movie",
-      "name": "California Dreamin': The Songs of The Mamas & The Papas",
-      "poster": "https://image.tmdb.org/t/p/w780/5TffKzSVsIcEpFqwgZUikpqTfUa.jpg",
-      "posterShape": "poster",
-      "description": "This special celebrates the harmonious pop-rock group, blending full-performance clips, rare home movies and exclusive interviews with the members.",
-      "releaseInfo": "2005",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dbbEOI2fidItD0waMXmWXijpP43.jpg",
       "imdbRating": "7.8"
     },
     {
@@ -3770,23 +3702,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0364012",
-      "type": "movie",
-      "name": "Lou Reed and John Cale: Songs for Drella",
-      "poster": "https://image.tmdb.org/t/p/w780/advdrJTZTmK3qBwfv8MDBVPqsDx.jpg",
-      "posterShape": "poster",
-      "description": "Songs for Drella is a concept album by Lou Reed and John Cale, both formerly of The Velvet Underground, and is dedicated to the memory of Andy Warhol, their mentor, who had died unexpectedly in 1987. Drella was a nickname for Warhol coined by Warhol Superstar Ondine, a contraction of Dracula and Cinderella, used by Warhol's crowd. The song cycle focuses on Warhol's interpersonal relations and experiences, with songs falling roughly into three categories: Warhol's first-person perspective (which makes up the vast majority of the album), third-person narratives chronicling events and affairs, and first-person commentaries on Warhol by Reed and Cale themselves. The songs on the album are, to some extent, in chronological order.",
-      "releaseInfo": "1990",
-      "runtime": "57 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lpBOK5uVA3ptoeXcV8Zz4LCpxec.jpg",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt0094743",
       "type": "movie",
       "name": "Tom Waits: Big Time",
@@ -3870,6 +3785,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hYbzLECmri38TIIeVrWoARTHWbg.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0091172",
+      "type": "movie",
+      "name": "Hard to Handle: Bob Dylan in Concert",
+      "poster": "https://image.tmdb.org/t/p/w780/1CpIGO2pBYylRDqUWbckirj9pHE.jpg",
+      "posterShape": "poster",
+      "description": "Admired as one of the best lyricists of pop rock, Bob Dylan has his name recorded in music history. During his four decades career, he has been through many facets: from acoustic to electric guitar; from politicized to religious lyrics; from minimalist to very highly sophisticated arrangements. And his characteristic voice, for some, hoarse and full of style, for others a little out of tune, still influences many musicians. In this presentation filmed at the Sydney Entertainment Centre in Australia over February 24-25 1986, Dylan is accompanied by Tom Petty and the band The Heartbreakers, as well as a very fine selection of new compositions. To close the spectacle, Bob Dylan and Tom Petty perform a vocal duet in \"Knockin' on heaven's door\", one of the most famous songs of this compositor.",
+      "releaseInfo": "1986",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/Aid4ShFBN8UOudKimwrPl55GyGo.jpg",
+      "imdbRating": "9.3"
     },
     {
       "id": "tt0175471",
@@ -4126,6 +4058,23 @@
       "imdbRating": "5.8"
     },
     {
+      "id": "tt0068307",
+      "type": "movie",
+      "name": "Marc Bolan & T. Rex - Born to Boogie",
+      "poster": "https://image.tmdb.org/t/p/w780/n7oxESDwj7yOfPIEKbVepYadVDT.jpg",
+      "posterShape": "poster",
+      "description": "By 1972, the seminal English glam-rock band T-Rex was at the height of what came to be known as \"T-Rexstacy:\" they had already scored three of their soon-to-be ten straight Top 10 hits. To celebrate their success, Bolan and T-Rex played two sold-out performances at London's Wembley Empire Pool, captured on film by none other than former Beatles drummer Ringo Starr and released as the now-legendary concert film BORN TO BOOGIE. The only existing recording of a full T-Rex concert, BORN TO BOOGIE is centered around the dual live performances (with Ringo and Elton John guest starring on two tracks) and interspersed with an acoustic set filmed at John Lennon's mansion, goofy backstage footage of Bolan, and surreal sequences of nuns and dwarves inserted for visual effect.",
+      "releaseInfo": "1973",
+      "runtime": "61 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/cKplkokoNG8TFAIgBHbCUfxkIvl.jpg",
+      "imdbRating": "7.2"
+    },
+    {
       "id": "tt0167923",
       "type": "movie",
       "name": "Elvis - Aloha from Hawaii",
@@ -4192,6 +4141,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
       "imdbRating": "5.8"
+    },
+    {
+      "id": "tt0318115",
+      "type": "movie",
+      "name": "Ten for Two: The John Sinclair Freedom Rally",
+      "poster": "https://image.tmdb.org/t/p/w780/gKSg5uW2Ox1oJ9a4MxV0tiXoZxp.jpg",
+      "posterShape": "poster",
+      "description": "Concert film documentary. The John Sinclair Freedom Rally was a protest and concert in response to the imprisonment of John Sinclair for possession of marijuana held on December 10, 1971. Features performances from John Lennon, Yoko Ono, Stevie Wonder and Bob Seger",
+      "releaseInfo": "1971",
+      "runtime": "78 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eVp6NxlGHdXlqxGTxr3ZihQPpvy.jpg",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt0065687",
@@ -4262,6 +4228,23 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt0061149",
+      "type": "movie",
+      "name": "The Velvet Underground and Nico: A Symphony of Sound",
+      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
+      "posterShape": "poster",
+      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
+      "releaseInfo": "1966",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt0060167",
       "type": "movie",
       "name": "The Big T.N.T. Show",
@@ -4294,23 +4277,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xtSDfvpgTfxiMYbzhcO7pQCt9Ou.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0058744",
-      "type": "movie",
-      "name": "What's Happening! The Beatles in the USA",
-      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
-      "posterShape": "poster",
-      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
-      "releaseInfo": "1964",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
-      "imdbRating": "7.5"
     }
   ]
 }

@@ -692,23 +692,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt1236247",
-      "type": "movie",
-      "name": "Smashing Pumpkins: If All Goes Wrong",
-      "poster": "https://image.tmdb.org/t/p/w780/xlUEqOQsAPle5OAXzYmUrPO6dl6.jpg",
-      "posterShape": "poster",
-      "description": "In June of 2007, the re-united Smashing Pumpkins eschewed a traditional US tour and opted for an experimental art installation in the form of two residencies in Asheville, NC and San Francisco, CA. The documentary \"If All Goes Wrong\" traces the band over this period from the opening note to the final chord.",
-      "releaseInfo": "2008",
-      "runtime": "102 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zok88JCWoNcv80ToVWqSb14YvHA.jpg",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt1229360",
       "type": "movie",
       "name": "It Might Get Loud",
