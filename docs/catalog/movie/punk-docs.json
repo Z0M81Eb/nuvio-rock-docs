@@ -32,7 +32,7 @@
         "Punk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/tllzCV6zHJajsU0OtfExcgziN8O.jpg",
-      "imdbRating": "7.5"
+      "imdbRating": "8.3"
     },
     {
       "id": "tt11725866",
@@ -708,6 +708,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/8nr6i8g8LBbMwNqux5UqbDdRPO5.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1018728",
+      "type": "movie",
+      "name": "Green Day: Heart Like a Hand Grenade",
+      "poster": "https://image.tmdb.org/t/p/w780/hS98MyHGKTQpzbYizna8U0h6T9z.jpg",
+      "posterShape": "poster",
+      "description": "More than 10 years after the release of Green Day's American Idiot, the 2015 Rock and Roll Hall of Fame Inductees present this time capsule rock doc that takes us inside the making of their award-winning punk rock opera.",
+      "releaseInfo": "2015",
+      "runtime": "96 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pwaBgutC9IAjwUNwIbksPEiSunQ.jpg",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt4135094",

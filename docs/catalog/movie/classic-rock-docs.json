@@ -1752,23 +1752,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt7309430",
-      "type": "movie",
-      "name": "Bob Dylan: Trouble No More",
-      "poster": "https://image.tmdb.org/t/p/w780/lXu4BpDGAnfdvCgGeULeusT9IqP.jpg",
-      "posterShape": "poster",
-      "description": "This very special film consists of truly electrifying video footage from Bob Dylan’s “born again” period, shot on the last leg of his ’79-’80 tour, much of it thought to have been lost for years and all newly restored.",
-      "releaseInfo": "2017",
-      "runtime": "59 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wzL3AfkN19M3Zf0DXLZNiFdBkFv.jpg",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt7804016",
       "type": "movie",
       "name": "Queen: Rock the World",
@@ -1817,23 +1800,6 @@
         "Classic Rock"
       ],
       "imdbRating": "5.0"
-    },
-    {
-      "id": "tt8080268",
-      "type": "movie",
-      "name": "Rock 'n' Roll Guns for Hire: The Story of the Sidemen",
-      "poster": "https://image.tmdb.org/t/p/w780/ojiAcFL5bZ4JypY8ATFjEqXqu3l.jpg",
-      "posterShape": "poster",
-      "description": "Film shining a spotlight on the untold story of The Sidemen, the musicians behind some of the greatest artists of all time. The Sidemen are the forgotten 'guns for hire' that changed musical history. Featuring interviews with Mick Jagger, Billy Joel and Keith Richards, this film takes viewers from the 1960s to today, via global stars such as Prince, David Bowie, The Rolling Stones and Beyoncé.",
-      "releaseInfo": "2017",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kXqRyVKID3EUKWNuBeOAQxxgUSV.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt4143508",
@@ -2072,21 +2038,21 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt5191938",
+      "id": "tt5432624",
       "type": "movie",
-      "name": "Sidemen: Long Road To Glory",
-      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
+      "name": "Bang! The Bert Berns Story",
+      "poster": "https://image.tmdb.org/t/p/w780/uRzlnbmiyhYhpYXA5zBMX25ZIrv.jpg",
       "posterShape": "poster",
-      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
+      "description": "Music meets the Mob in this biography of '60s hitmaker and 2016 Rock and Roll Hall of Fame inductee Bert Berns.",
       "releaseInfo": "2016",
-      "runtime": "77 min",
+      "runtime": "94 min",
       "genres": [
         "Documentary",
         "Music",
         "Classic Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
-      "imdbRating": "5.2"
+      "background": "https://image.tmdb.org/t/p/w1280/gA0CScN8dYeVKoBeNRhldHqKGBP.jpg",
+      "imdbRating": "5.5"
     },
     {
       "id": "tt3807496",
@@ -3521,23 +3487,6 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt0117028",
-      "type": "movie",
-      "name": "Message to Love - The Isle of Wight Festival",
-      "poster": "https://image.tmdb.org/t/p/w780/umFPPFzQ5JPvCe6aCrpNUmbhNK4.jpg",
-      "posterShape": "poster",
-      "description": "In August 1970, 600,000 fans flocked to the Isle of Wight to witness the third and final festival to be held on the island. Besides the music, they also got a look at the greed, cynicism and corruption that would plague the music industry for years to come. They also witnessed the final, drugged out performance of Jimi Hendrix in England just two weeks before he would meet a tragic death. When it all was over, the fans view of rock and roll was never the same.",
-      "releaseInfo": "1996",
-      "runtime": "127 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/v5aHmQvWYP9TfEEFe1A7Y5zSlSn.jpg",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt0116360",
       "type": "movie",
       "name": "Lynyrd Skynyrd - Freebird, The Movie & Tribute Tour",
@@ -3602,23 +3551,6 @@
         "Classic Rock"
       ],
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0113743",
-      "type": "movie",
-      "name": "You Can't Do That! The Making of 'A Hard Day's Night'",
-      "poster": "https://image.tmdb.org/t/p/w780/ltOGE1qI6kAGuSRqBNYHXNM49xI.jpg",
-      "posterShape": "poster",
-      "description": "Thirty years after A Hard Day's Night, its producer, director, writer and others describe its making. United Artists Records came to Walter Shenson, asking him to produce a movie so UA could issue a soundtrack album. Shenson signed Lester to direct, and they got the Beatles to agree to star. Shenson sent Owen to Dublin to spend time with the Fab Four; from this came a script built around their being prisoners of their own success. Phil Collins, himself an extra on A Hard Day's Night, hosts this examination of a seminal film: what was ad-libbed, why was it a hit, what was its influence on other movies, and how did it define the way the public viewed each Beatle for years to come?",
-      "releaseInfo": "1995",
-      "runtime": "62 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2No2iH5lN3Q6yLCK4wTkiq1f8nx.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0306923",
@@ -3785,23 +3717,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hYbzLECmri38TIIeVrWoARTHWbg.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0091172",
-      "type": "movie",
-      "name": "Hard to Handle: Bob Dylan in Concert",
-      "poster": "https://image.tmdb.org/t/p/w780/1CpIGO2pBYylRDqUWbckirj9pHE.jpg",
-      "posterShape": "poster",
-      "description": "Admired as one of the best lyricists of pop rock, Bob Dylan has his name recorded in music history. During his four decades career, he has been through many facets: from acoustic to electric guitar; from politicized to religious lyrics; from minimalist to very highly sophisticated arrangements. And his characteristic voice, for some, hoarse and full of style, for others a little out of tune, still influences many musicians. In this presentation filmed at the Sydney Entertainment Centre in Australia over February 24-25 1986, Dylan is accompanied by Tom Petty and the band The Heartbreakers, as well as a very fine selection of new compositions. To close the spectacle, Bob Dylan and Tom Petty perform a vocal duet in \"Knockin' on heaven's door\", one of the most famous songs of this compositor.",
-      "releaseInfo": "1986",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/Aid4ShFBN8UOudKimwrPl55GyGo.jpg",
-      "imdbRating": "9.3"
     },
     {
       "id": "tt0175471",
@@ -4058,23 +3973,6 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt0068307",
-      "type": "movie",
-      "name": "Marc Bolan & T. Rex - Born to Boogie",
-      "poster": "https://image.tmdb.org/t/p/w780/n7oxESDwj7yOfPIEKbVepYadVDT.jpg",
-      "posterShape": "poster",
-      "description": "By 1972, the seminal English glam-rock band T-Rex was at the height of what came to be known as \"T-Rexstacy:\" they had already scored three of their soon-to-be ten straight Top 10 hits. To celebrate their success, Bolan and T-Rex played two sold-out performances at London's Wembley Empire Pool, captured on film by none other than former Beatles drummer Ringo Starr and released as the now-legendary concert film BORN TO BOOGIE. The only existing recording of a full T-Rex concert, BORN TO BOOGIE is centered around the dual live performances (with Ringo and Elton John guest starring on two tracks) and interspersed with an acoustic set filmed at John Lennon's mansion, goofy backstage footage of Bolan, and surreal sequences of nuns and dwarves inserted for visual effect.",
-      "releaseInfo": "1973",
-      "runtime": "61 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/cKplkokoNG8TFAIgBHbCUfxkIvl.jpg",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt0167923",
       "type": "movie",
       "name": "Elvis - Aloha from Hawaii",
@@ -4140,24 +4038,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt0318115",
-      "type": "movie",
-      "name": "Ten for Two: The John Sinclair Freedom Rally",
-      "poster": "https://image.tmdb.org/t/p/w780/gKSg5uW2Ox1oJ9a4MxV0tiXoZxp.jpg",
-      "posterShape": "poster",
-      "description": "Concert film documentary. The John Sinclair Freedom Rally was a protest and concert in response to the imprisonment of John Sinclair for possession of marijuana held on December 10, 1971. Features performances from John Lennon, Yoko Ono, Stevie Wonder and Bob Seger",
-      "releaseInfo": "1971",
-      "runtime": "78 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eVp6NxlGHdXlqxGTxr3ZihQPpvy.jpg",
-      "imdbRating": "7.5"
+      "imdbRating": "5.9"
     },
     {
       "id": "tt0065687",
@@ -4228,23 +4109,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0061149",
-      "type": "movie",
-      "name": "The Velvet Underground and Nico: A Symphony of Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
-      "posterShape": "poster",
-      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
-      "releaseInfo": "1966",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0060167",
       "type": "movie",
       "name": "The Big T.N.T. Show",
@@ -4277,6 +4141,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xtSDfvpgTfxiMYbzhcO7pQCt9Ou.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0058744",
+      "type": "movie",
+      "name": "What's Happening! The Beatles in the USA",
+      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
+      "posterShape": "poster",
+      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
+      "releaseInfo": "1964",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
+      "imdbRating": "7.5"
     }
   ]
 }

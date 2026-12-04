@@ -64,7 +64,8 @@
         "Music",
         "Goth, New Wave & Industrial"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/gm6bt0ag8Yzm0X0HY0qMhNcxcSN.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/gm6bt0ag8Yzm0X0HY0qMhNcxcSN.jpg",
+      "imdbRating": "5.2"
     },
     {
       "id": "tt39287535",
@@ -590,22 +591,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mvYNmnbU6cDw5MhvY0KhSswaXE.jpg",
       "imdbRating": "8.8"
-    },
-    {
-      "id": "tt1111792",
-      "type": "movie",
-      "name": "Factory: Manchester from Joy Division to Happy Mondays",
-      "poster": "https://image.tmdb.org/t/p/w780/7iRZGj3oc0cNtu9aqht7Gay6IqN.jpg",
-      "posterShape": "poster",
-      "description": "Documentary celebrating the triumph, tragedy and human comedy that was Manchester record company, Factory. Started by the late Tony Wilson, Alan Erasmus, Peter Saville and Martin Hannett in the late 1970s, it became known as the home of Joy Divsion, New Order and Happy Mondays and for creating the Hacienda club. The label pioneered Britain's independent pop culture, creating a new Manchester and blowing a shed-load of money. Includes interviews with all the main players in the Factory story.",
-      "releaseInfo": "2007",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "imdbRating": "7.5"
     },
     {
       "id": "tt0402406",
