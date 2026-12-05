@@ -1583,6 +1583,23 @@
       "imdbRating": "6.9"
     },
     {
+      "id": "tt11461118",
+      "type": "movie",
+      "name": "It All Begins with a Song: The Story of the Nashville Songwriter",
+      "poster": "https://image.tmdb.org/t/p/w780/RiLaxoG4HuYifyHs3cIxOj3CWz.jpg",
+      "posterShape": "poster",
+      "description": "Everyone knows Elvis Presley’s In the Ghetto and A Little Less Conversation. But who wrote those songs? That was Mac Davis, and almost no one has heard of him. He shares this fate with dozens of other songwriters who have been responsible for massive hits. Coincidentally, many of them live in Nashville, Tennessee – though this documentary reveals that isn’t quite as accidental as it seems.",
+      "releaseInfo": "2019",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6ei4Sj0I9AU6kB0z8sXTXG1HLnO.jpg",
+      "imdbRating": "5.0"
+    },
+    {
       "id": "tt8965432",
       "type": "movie",
       "name": "John & Yoko: Above Us Only Sky",
@@ -2038,21 +2055,21 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt5432624",
+      "id": "tt5191938",
       "type": "movie",
-      "name": "Bang! The Bert Berns Story",
-      "poster": "https://image.tmdb.org/t/p/w780/uRzlnbmiyhYhpYXA5zBMX25ZIrv.jpg",
+      "name": "Sidemen: Long Road To Glory",
+      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
       "posterShape": "poster",
-      "description": "Music meets the Mob in this biography of '60s hitmaker and 2016 Rock and Roll Hall of Fame inductee Bert Berns.",
+      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
       "releaseInfo": "2016",
-      "runtime": "94 min",
+      "runtime": "77 min",
       "genres": [
         "Documentary",
         "Music",
         "Classic Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/gA0CScN8dYeVKoBeNRhldHqKGBP.jpg",
-      "imdbRating": "5.5"
+      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
+      "imdbRating": "5.2"
     },
     {
       "id": "tt3807496",
@@ -2172,6 +2189,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oGKShtvwS4g0UGjHWu6L2TWYIq0.jpg",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt4384070",
+      "type": "movie",
+      "name": "Eric Clapton - Planes, Trains and Eric",
+      "poster": "https://image.tmdb.org/t/p/w780/mUw9v1XLa3ZDkVL9vkzbuNlWiwG.jpg",
+      "posterShape": "poster",
+      "description": "“Planes, Trains And Eric” follows Eric Clapton and his band on the Far and Middle Eastern leg of his 2014 World Tour. The film features 13 full length performances from the tour intercut with interviews with Eric Clapton and the band members, rehearsal and soundcheck footage, travel by trains and planes, presentations and “fly on the wall” filming of all the many aspects of being on the road with Eric Clapton.",
+      "releaseInfo": "2014",
+      "runtime": "155 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3tlj0qW1aEOkmPBRaWDkpqcMBUn.jpg",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt3966500",
@@ -2528,23 +2562,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3034,6 +3051,23 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt1062951",
+      "type": "movie",
+      "name": "Paul Simon and Friends | The Library of Congress Gershwin Prize for Popular Song",
+      "poster": "https://image.tmdb.org/t/p/w780/rYJF0IFc3UT2gYrYtTrngbzu2mY.jpg",
+      "posterShape": "poster",
+      "description": "The Library of Congress Gershwin Prize for Popular Song will honor either a songwriter, interpreter, or singer/songwriter whose career reflects lifetime achievement in promoting the genre of song as a vehicle of artistic expression and cultural understanding. Paul Simon, one of America's most respected songwriters and musicians, was the recipient of the first annual Library of Congress Gershwin Prize for Popular Song. Named in honor of the legendary George and Ira Gershwin, the award recognizes the profound and positive effect of popular music on the world's culture.",
+      "releaseInfo": "2007",
+      "runtime": "110 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/s2surkUyxQ3HEI1LUvcDAmTYHue.jpg",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt2256655",
       "type": "movie",
       "name": "Classic Albums: Frank Zappa - Apostrophe (') Over-Nite Sensation",
@@ -3217,23 +3251,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xG5mmyVAb3zztsBGG3A77ufza9W.jpg",
       "imdbRating": "8.5"
-    },
-    {
-      "id": "tt0413108",
-      "type": "movie",
-      "name": "Peter Gabriel: Growing Up Live",
-      "poster": "https://image.tmdb.org/t/p/w780/tNxG9lyy0AW5NMCNsGQ18CCawlD.jpg",
-      "posterShape": "poster",
-      "description": "Peter Gabriel: Growing Up Live presents the complete 2003 Milan concert from Peter Gabriel's tour based around the album Up, featuring 17 tracks across 134 minutes. Literally central to a memorable show is a revolving stage that sees Gabriel going for a cycle ride in an exuberant \"Solsbury Hill,\" performing \"Growing Up\" inside a Zorb ball, and delivering a gravity-defying sky walk in \"Downside Up\" with daughter Melanie. Accompanied by regular sidemen David Rhodes (guitar) and Tony Levin (bass), Gabriel is joined by the legendary Blind Boys of Alabama for the spine-tingling \"Sky Blue,\" throughout mixing recent tracks like the abrasive \"Darkness\" and \"The Barry Williams Show\" with established crowd pleasers such as \"Red Rain,\" \"In Your Eyes,\" and \"Sledgehammer.",
-      "releaseInfo": "2003",
-      "runtime": "134 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ybOvQDqcZPsHHkn3ywGiWnzIOrZ.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0390441",
@@ -3487,6 +3504,23 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt0117028",
+      "type": "movie",
+      "name": "Message to Love - The Isle of Wight Festival",
+      "poster": "https://image.tmdb.org/t/p/w780/umFPPFzQ5JPvCe6aCrpNUmbhNK4.jpg",
+      "posterShape": "poster",
+      "description": "In August 1970, 600,000 fans flocked to the Isle of Wight to witness the third and final festival to be held on the island. Besides the music, they also got a look at the greed, cynicism and corruption that would plague the music industry for years to come. They also witnessed the final, drugged out performance of Jimi Hendrix in England just two weeks before he would meet a tragic death. When it all was over, the fans view of rock and roll was never the same.",
+      "releaseInfo": "1996",
+      "runtime": "127 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/v5aHmQvWYP9TfEEFe1A7Y5zSlSn.jpg",
+      "imdbRating": "6.9"
+    },
+    {
       "id": "tt0116360",
       "type": "movie",
       "name": "Lynyrd Skynyrd - Freebird, The Movie & Tribute Tour",
@@ -3586,22 +3620,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3683,23 +3701,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uwNyHyxfk1a8hfw58I3MFCB4ya1.jpg",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt5656122",
-      "type": "movie",
-      "name": "Prince: Lovesexy Live",
-      "poster": "https://image.tmdb.org/t/p/w780/hoQGgS6kzFnVrvsNibW41hYHOdn.jpg",
-      "posterShape": "poster",
-      "description": "Lovesexy Live was the fifth Prince home video to be released and second live concert released on Home Video format.  It was first released on 2 cassettes under the name of \"Lovesexy Live 1\" and \"Lovesexy Live 2\" in Europe. Confusingly Vol.1 contained the latter part of the concert, while Vol.2 contained the first part. The concert was later re-released as Lovesexy Live on one cassette (of 127 minutes) and on laserdisc.",
-      "releaseInfo": "1988",
-      "runtime": "122 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/30TVpX70vGPqVWMTp9WzA3BlEoN.jpg",
-      "imdbRating": "8.2"
     },
     {
       "id": "tt0092758",
@@ -3956,23 +3957,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0070283",
-      "type": "movie",
-      "name": "Ladies & Gentlemen, the Rolling Stones",
-      "poster": "https://image.tmdb.org/t/p/w780/27LUODpq70OJ6jxclGCy3kFbC58.jpg",
-      "posterShape": "poster",
-      "description": "A concert film taken from two Rolling Stones concerts during their 1972 North American tour. In 1972, the Stones bring their Exile on Main Street tour to Texas: 15 songs, with five from the \"Exile\" album. Mick Jagger, Keith Richards, Mick Taylor, Charlie Watts, and Bill Wyman on a small stage with three other musicians. Until the lights come up near the end, we see the Stones against a black background. The camera stays mostly on Jagger, with a few shots of Taylor. Richards is on screen for his duets and for some guitar work on the final two songs. It's music from start to finish: hard rock (\"All Down the Line\"), the blues (\"Love in Vain\" and \"Midnight Rambler\"), a tribute to Chuck Berry (\"Bye Bye Johnny\"), and no \"Satisfaction.\"",
-      "releaseInfo": "1973",
-      "runtime": "83 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3QvpSQGnxCYQkXvxI7CHb0pYgwQ.jpg",
-      "imdbRating": "5.8"
-    },
-    {
       "id": "tt0167923",
       "type": "movie",
       "name": "Elvis - Aloha from Hawaii",
@@ -4107,6 +4091,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5dJ8t6CljwZ1NUXwW1nsmEpMf8x.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0061149",
+      "type": "movie",
+      "name": "The Velvet Underground and Nico: A Symphony of Sound",
+      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
+      "posterShape": "poster",
+      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
+      "releaseInfo": "1966",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt0060167",
