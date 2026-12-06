@@ -1583,23 +1583,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt11461118",
-      "type": "movie",
-      "name": "It All Begins with a Song: The Story of the Nashville Songwriter",
-      "poster": "https://image.tmdb.org/t/p/w780/RiLaxoG4HuYifyHs3cIxOj3CWz.jpg",
-      "posterShape": "poster",
-      "description": "Everyone knows Elvis Presley’s In the Ghetto and A Little Less Conversation. But who wrote those songs? That was Mac Davis, and almost no one has heard of him. He shares this fate with dozens of other songwriters who have been responsible for massive hits. Coincidentally, many of them live in Nashville, Tennessee – though this documentary reveals that isn’t quite as accidental as it seems.",
-      "releaseInfo": "2019",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6ei4Sj0I9AU6kB0z8sXTXG1HLnO.jpg",
-      "imdbRating": "5.0"
-    },
-    {
       "id": "tt8965432",
       "type": "movie",
       "name": "John & Yoko: Above Us Only Sky",
@@ -1769,6 +1752,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt7309430",
+      "type": "movie",
+      "name": "Bob Dylan: Trouble No More",
+      "poster": "https://image.tmdb.org/t/p/w780/lXu4BpDGAnfdvCgGeULeusT9IqP.jpg",
+      "posterShape": "poster",
+      "description": "This very special film consists of truly electrifying video footage from Bob Dylan’s “born again” period, shot on the last leg of his ’79-’80 tour, much of it thought to have been lost for years and all newly restored.",
+      "releaseInfo": "2017",
+      "runtime": "59 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wzL3AfkN19M3Zf0DXLZNiFdBkFv.jpg",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt7804016",
       "type": "movie",
       "name": "Queen: Rock the World",
@@ -1817,6 +1817,23 @@
         "Classic Rock"
       ],
       "imdbRating": "5.0"
+    },
+    {
+      "id": "tt8080268",
+      "type": "movie",
+      "name": "Rock 'n' Roll Guns for Hire: The Story of the Sidemen",
+      "poster": "https://image.tmdb.org/t/p/w780/ojiAcFL5bZ4JypY8ATFjEqXqu3l.jpg",
+      "posterShape": "poster",
+      "description": "Film shining a spotlight on the untold story of The Sidemen, the musicians behind some of the greatest artists of all time. The Sidemen are the forgotten 'guns for hire' that changed musical history. Featuring interviews with Mick Jagger, Billy Joel and Keith Richards, this film takes viewers from the 1960s to today, via global stars such as Prince, David Bowie, The Rolling Stones and Beyoncé.",
+      "releaseInfo": "2017",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kXqRyVKID3EUKWNuBeOAQxxgUSV.jpg",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt4143508",
@@ -2513,6 +2530,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1919404",
+      "type": "movie",
+      "name": "Produced by George Martin",
+      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
+      "posterShape": "poster",
+      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
+      "releaseInfo": "2012",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2564,6 +2598,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt1800669",
+      "type": "movie",
+      "name": "Better Than Something: Jay Reatard",
+      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
+      "posterShape": "poster",
+      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
+      "releaseInfo": "2012",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
+      "imdbRating": "5.1"
+    },
+    {
       "id": "tt10085000",
       "type": "movie",
       "name": "Romantic Warriors II: A Progressive Music Saga About Rock in Opposition",
@@ -2578,6 +2629,23 @@
         "Classic Rock"
       ],
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt9168022",
+      "type": "movie",
+      "name": "Story Of Queen: Mercury Rising",
+      "poster": "https://image.tmdb.org/t/p/w780/qgVgEQKrf1lUdZZhAXvmOuBslTj.jpg",
+      "posterShape": "poster",
+      "description": "Follow the life of four talented musicians from their origins as they soared to one of the greatest Rock n Roll bands of all time. This documentary tells the story of Freddie Mercury and his impact on a band, which would become a worldwide sensation.",
+      "releaseInfo": "2011",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fo0kBb5ua6oivoNvDiGomQi5LYh.jpg",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt2006276",
@@ -3202,6 +3270,23 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt0446689",
+      "type": "movie",
+      "name": "Elvis by the Presleys",
+      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
+      "posterShape": "poster",
+      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
+      "releaseInfo": "2005",
+      "runtime": "98 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
+      "imdbRating": "5.6"
+    },
+    {
       "id": "tt0343107",
       "type": "movie",
       "name": "Tom Dowd & The Language of Music",
@@ -3587,6 +3672,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt0113743",
+      "type": "movie",
+      "name": "You Can't Do That! The Making of 'A Hard Day's Night'",
+      "poster": "https://image.tmdb.org/t/p/w780/ltOGE1qI6kAGuSRqBNYHXNM49xI.jpg",
+      "posterShape": "poster",
+      "description": "Thirty years after A Hard Day's Night, its producer, director, writer and others describe its making. United Artists Records came to Walter Shenson, asking him to produce a movie so UA could issue a soundtrack album. Shenson signed Lester to direct, and they got the Beatles to agree to star. Shenson sent Owen to Dublin to spend time with the Fab Four; from this came a script built around their being prisoners of their own success. Phil Collins, himself an extra on A Hard Day's Night, hosts this examination of a seminal film: what was ad-libbed, why was it a hit, what was its influence on other movies, and how did it define the way the public viewed each Beatle for years to come?",
+      "releaseInfo": "1995",
+      "runtime": "62 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2No2iH5lN3Q6yLCK4wTkiq1f8nx.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306923",
       "type": "movie",
       "name": "Guns N' Roses: Estranged - Part IV of the Trilogy!!!",
@@ -3620,6 +3722,22 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3650,6 +3768,23 @@
         "Classic Rock"
       ],
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0364012",
+      "type": "movie",
+      "name": "Lou Reed and John Cale: Songs for Drella",
+      "poster": "https://image.tmdb.org/t/p/w780/advdrJTZTmK3qBwfv8MDBVPqsDx.jpg",
+      "posterShape": "poster",
+      "description": "Songs for Drella is a concept album by Lou Reed and John Cale, both formerly of The Velvet Underground, and is dedicated to the memory of Andy Warhol, their mentor, who had died unexpectedly in 1987. Drella was a nickname for Warhol coined by Warhol Superstar Ondine, a contraction of Dracula and Cinderella, used by Warhol's crowd. The song cycle focuses on Warhol's interpersonal relations and experiences, with songs falling roughly into three categories: Warhol's first-person perspective (which makes up the vast majority of the album), third-person narratives chronicling events and affairs, and first-person commentaries on Warhol by Reed and Cale themselves. The songs on the album are, to some extent, in chronological order.",
+      "releaseInfo": "1990",
+      "runtime": "57 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lpBOK5uVA3ptoeXcV8Zz4LCpxec.jpg",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0094743",
@@ -3736,23 +3871,6 @@
       "imdbRating": "5.2"
     },
     {
-      "id": "tt0260768",
-      "type": "movie",
-      "name": "The Real Buddy Holly Story",
-      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
-      "posterShape": "poster",
-      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
-      "releaseInfo": "1985",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt0089035",
       "type": "movie",
       "name": "Frank Zappa: Does Humor Belong in Music?",
@@ -3768,6 +3886,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uxe3QBwCxrxPQW3EWzXr16KvweY.jpg",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0349400",
+      "type": "movie",
+      "name": "Elvis Presley - One Night With You",
+      "poster": "https://image.tmdb.org/t/p/w780/3R0orTePoTnJqfZfrDQSdAsECZU.jpg",
+      "posterShape": "poster",
+      "description": "The two unedited sit-down sessions recorded by Elvis before a small audience for his 1968 NBC comeback special, Elvis.",
+      "releaseInfo": "1985",
+      "runtime": "56 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.2"
     },
     {
       "id": "tt33319965",
@@ -4091,23 +4225,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5dJ8t6CljwZ1NUXwW1nsmEpMf8x.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0061149",
-      "type": "movie",
-      "name": "The Velvet Underground and Nico: A Symphony of Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
-      "posterShape": "poster",
-      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
-      "releaseInfo": "1966",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt0060167",

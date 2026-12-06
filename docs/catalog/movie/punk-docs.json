@@ -238,6 +238,23 @@
       "imdbRating": "5.5"
     },
     {
+      "id": "tt10404910",
+      "type": "movie",
+      "name": "Wake Up Punk",
+      "poster": "https://image.tmdb.org/t/p/w780/aVagEL3QUzg3ETdKh7kVHWcXzz5.jpg",
+      "posterShape": "poster",
+      "description": "Joe Corré, son of punk visionaries Vivienne Westwood and Malcolm McLaren, burns an estimated £5M worth of punk memorabilia protesting the commodification of punk. The film takes this incendiary act of ‘cultural terrorism’ and the questions it raised to explore the lifespan and true worth of punk - the 20th century's most volatile movement.",
+      "releaseInfo": "2022",
+      "runtime": "85 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1gqWx8LCcWzieEYXrRY9JDpnmPw.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt9174746",
       "type": "movie",
       "name": "Rebel Dread",
@@ -521,7 +538,7 @@
         "Punk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/tDCRG4l0yJA0TqhdGCjvU5yv71p.jpg",
-      "imdbRating": "6.3"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt7130802",
@@ -693,6 +710,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt1018728",
+      "type": "movie",
+      "name": "Green Day: Heart Like a Hand Grenade",
+      "poster": "https://image.tmdb.org/t/p/w780/hS98MyHGKTQpzbYizna8U0h6T9z.jpg",
+      "posterShape": "poster",
+      "description": "More than 10 years after the release of Green Day's American Idiot, the 2015 Rock and Roll Hall of Fame Inductees present this time capsule rock doc that takes us inside the making of their award-winning punk rock opera.",
+      "releaseInfo": "2015",
+      "runtime": "96 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pwaBgutC9IAjwUNwIbksPEiSunQ.jpg",
+      "imdbRating": "8.5"
+    },
+    {
       "id": "tt4135094",
       "type": "movie",
       "name": "Never Get Tired: The Bomb the Music Industry! Story",
@@ -795,6 +829,22 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt2191618",
+      "type": "movie",
+      "name": "Every Everything: The Music, Life & Times of Grant Hart",
+      "poster": "https://image.tmdb.org/t/p/w780/5h601lOxUHLmgJ2Y9ajag68Vz07.jpg",
+      "posterShape": "poster",
+      "description": "A rock & roll Fog of War about Hüsker Dü's legendary singer/songwriter Grant Hart.",
+      "releaseInfo": "2013",
+      "runtime": "97 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4F4RJjSQpHH7PjOYP74zvOIpzCJ.jpg"
+    },
+    {
       "id": "tt2417154",
       "type": "movie",
       "name": "Filmage: The Story of Descendents/All",
@@ -878,23 +928,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt2953170",
-      "type": "movie",
-      "name": "Pussy Riot: The Movement",
-      "poster": "https://image.tmdb.org/t/p/w780/x0ShtwfgwJgWBMz4EoA1UHc1yjJ.jpg",
-      "posterShape": "poster",
-      "description": "Pussy Riot: The Movement embarks on the odyssey of the girls who rocked a country and continue to fight for human rights throughout the world. Documentary follows Masha Alyokhina, Nadezhda Tolokonnikova, and Yekaterina Samutsevich through their harsh two year sentences for playing music to their freedom. What started as a punk rock collective has catapulted to a world movement for human rights.",
-      "releaseInfo": "2013",
-      "runtime": "85 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xlGO2CNbIEtcP43QpChzuvR6y8o.jpg",
-      "imdbRating": "4.2"
-    },
-    {
       "id": "tt2034085",
       "type": "movie",
       "name": "Punk in Africa",
@@ -912,21 +945,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt2461726",
-      "type": "movie",
-      "name": "Circle Jerks: My Career as a Jerk",
-      "poster": "https://image.tmdb.org/t/p/w780/emtfYp60tsLpZv13sGcYHjJ7l9M.jpg",
-      "posterShape": "poster",
-      "description": "From the beginning, LA punk band the Circle Jerks were rooted in controversy. Formed by ex members of Black Flag and Red Cross (now Redd Kross) in late 1979, the band came to encapsulate the image, sound and energy of California Hardcore Punk. Filmmaker David Markey (1991: The Year Punk Broke, The Slog Movie) mixes in-depth interviews, rare live footage and historical perspective to illustrate the story of one of the most influential bands in the American underground. My Career as a Jerk follows the band from their early days and classic debut to navigating the independent label and touring scene of the 80s to the addictions, fights and injuries that forced their break up. Of course the story doesn't quite end there.",
-      "releaseInfo": "2012",
-      "runtime": "96 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ]
-    },
-    {
       "id": "tt5645388",
       "type": "movie",
       "name": "Punk Revolution NYC",
@@ -942,6 +960,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oneVE700lcgGgZHHvw0B76heopa.jpg",
       "imdbRating": "5.0"
+    },
+    {
+      "id": "tt2243163",
+      "type": "movie",
+      "name": "Bad Brains: A Band in DC",
+      "poster": "https://image.tmdb.org/t/p/w780/djgAaUNXmajvSEm2FXnlpq4ZraC.jpg",
+      "posterShape": "poster",
+      "description": "Bad Brains are one of the most important and influential American bands still working today. They melded punk and reggae into an innovative style that has yet to be copied. Their impact and influence can be heard in groups like Beastie Boys, No Doubt, Nirvana, Jane's Addiction and countless more. Despite the troubles of an eccentric front man they have stayed together for 30 years without ever reaching the level of success so many think they deserve. Using rare archival footage and original comic illustrations the film re-constructs Bad Brains' rich and complicated history.",
+      "releaseInfo": "2012",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lyQnsiycoPWQbh3BGG4qbH7LQ1M.jpg",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt2210236",
@@ -991,6 +1026,22 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt2005225",
+      "type": "movie",
+      "name": "From the Back of the Room",
+      "poster": "https://image.tmdb.org/t/p/w780/pMPM9rLaWWuNhYcF9zjgxg9COxh.jpg",
+      "posterShape": "poster",
+      "description": "Although it is often credited with spurring the \"third wave\" of feminism, Riot Grrrl seemed to many to be a blip in the media. Riot Grrrl paved the way for the more mainstream \"girl power\" phenomenon, but was ultimately forgotten until recently. This film tackles the past thirty years of female involvement in Do It Yourself music, and aims to give a more complete picture of how women have participated in the D.I.Y. community, and how it affects their daily lives.",
+      "releaseInfo": "2011",
+      "runtime": "105 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "imdbRating": "4.0"
+    },
+    {
       "id": "tt1398949",
       "type": "movie",
       "name": "Blank City",
@@ -1006,6 +1057,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/w2JSPj40o64vpoc7MqvLnDo7tY.jpg",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt1546381",
+      "type": "movie",
+      "name": "Color Me Obsessed: A Film About The Replacements",
+      "poster": "https://image.tmdb.org/t/p/w780/4XGaqMrrB2gU6CBcPF5zYrD7xOm.jpg",
+      "posterShape": "poster",
+      "description": "For some aging music fans and kids with a passion for musical history, The Replacements are rock and roll defined. Gorman Bechard's remarkable history of the 'Mats takes us from their first show as the Impediments to their 1991 onstage breakup in Chicago, and everywhere in between. Bechard bravely eschews including the band's music, photos, and live footage, instead relying solely on the fans: their well-kept memories, hilarious anecdotes, and differing points of views about the foursome's wildly varied discography and infamous antics.",
+      "releaseInfo": "2011",
+      "runtime": "123 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4w3LcSxjRuYk89F2w1MCTKTk2iG.jpg",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt5872466",
@@ -1157,21 +1225,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt1340142",
-      "type": "movie",
-      "name": "You Weren't There: A History of Chicago Punk 1977–1984",
-      "poster": "https://image.tmdb.org/t/p/w780/4UiyWA0yixqbWoAayYw1KQBNar0.jpg",
-      "posterShape": "poster",
-      "description": "Often overshadowed by the stars of the New York scene, Chicago punk gets its day in the limelight in this raw documentary that captures the noisemakers and tastemakers who left their mark at venues like La Mere Vipere and Oz.",
-      "releaseInfo": "2007",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ]
-    },
-    {
       "id": "tt1080761",
       "type": "movie",
       "name": "NY77: The Coolest Year in Hell",
@@ -1321,6 +1374,23 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt0446071",
+      "type": "movie",
+      "name": "We Jam Econo: The Story of the Minutemen",
+      "poster": "https://image.tmdb.org/t/p/w780/hBhh6BDARYoMBVYquJeAeV8HyOr.jpg",
+      "posterShape": "poster",
+      "description": "A feature-length documentary chronicling early '80s punk rock band the Minutemen, from their beginnings in San Pedro, California, to their demise after the death of singer D. Boon in 1985.",
+      "releaseInfo": "2005",
+      "runtime": "91 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hzrLmpusTp1PPrTKYVl3jGQgSVM.jpg",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt0810859",
       "type": "movie",
       "name": "The Fall: The Wonderful and Frightening World of Mark E. Smith",
@@ -1351,23 +1421,6 @@
         "Punk"
       ],
       "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0435598",
-      "type": "movie",
-      "name": "Against Me!: We're Never Going Home",
-      "poster": "https://image.tmdb.org/t/p/w780/l7dErWgvOScrVrODTsaz6v5hMv8.jpg",
-      "posterShape": "poster",
-      "description": "Florida anarcho-punk band Against Me! embarks on a month-long tour in the spring of 2004 with Planes Mistaken for Stars and No Choice. Along the way, they court attention from major labels and navigate the uneasy relationship between their DIY roots and the prospect of commercial success. Features twelve performances from throughout the tour interspersed with interviews and behind-the-scenes tour shenanigans.",
-      "releaseInfo": "2004",
-      "runtime": "61 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8g1q0ds1pv6TDTrSPMaTYgk7JBz.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0167488",
@@ -1748,23 +1801,6 @@
         "Punk"
       ],
       "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0285510",
-      "type": "movie",
-      "name": "Dead Kennedys: DMPO's on Broadway",
-      "poster": "https://image.tmdb.org/t/p/w780/q3UdNuyencMX2P5rSJVKgWVZKeS.jpg",
-      "posterShape": "poster",
-      "description": "This 58 minute DVD video is one of the Dead Kennedy's last ever live concerts, captured on film just months before their breakup in 1984. This 14-song performance at San Francisco's On Broadway catches Jello and company at the height of their punk powers.",
-      "releaseInfo": "1985",
-      "runtime": "58 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eKgglqwtzoZFcaOgZoyNdT6vVVq.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0198307",

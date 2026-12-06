@@ -405,23 +405,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt4861730",
-      "type": "movie",
-      "name": "Arcade Fire - The Reflektor Tapes",
-      "poster": "https://image.tmdb.org/t/p/w780/2Q7ZAzUJPPKS1DuVfwOp3WKezoS.jpg",
-      "posterShape": "poster",
-      "description": "Arcade Fire’s first feature film is called 'The Reflektor Tapes'. The project is “a unique cinematic experience, meeting at the crossroads of documentary, music, art and personal history.”",
-      "releaseInfo": "2015",
-      "runtime": "75 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gpYJgEnmMdGwNN7iP72j6e2p647.jpg",
-      "imdbRating": "5.3"
-    },
-    {
       "id": "tt4229236",
       "type": "movie",
       "name": "Cobain: Montage of Heck",
@@ -757,23 +740,6 @@
         "Grunge & Alternative"
       ],
       "imdbRating": "6.6"
-    },
-    {
-      "id": "tt0429570",
-      "type": "movie",
-      "name": "Amazing Grace: Jeff Buckley",
-      "poster": "https://image.tmdb.org/t/p/w780/7VGV44El3jPdEYX0tyENP6PIIW1.jpg",
-      "posterShape": "poster",
-      "description": "In Europe, they speak of him in holy whispers. In America, he's a mysterious footnote. Poised for huge commercial success, Jeff Buckley's untimely death kept him on the periphery of popular music. \"Amazing Grace: Jeff Buckley\", a passionately crafted documentary, sets out to investigate the extraordinary phenomenon of Jeff Buckley, a deceased musician of modest commercial success, with only one full-length album, who has become a veritable tour de force of inspiration for artists across the globe. Interviews include all four of the Jeff Buckley Band members, friends, family, colleagues, critics, DJ's, producers, and fans. From Sydney, New York, and London to Memphis, Montpelier, and Los Angeles, the film takes viewers on an expansive yet incredibly intimate trip through the world of Jeff Buckley, and explores how he continues to inspire his fans - from classical composers to rock n' roll superstars and everyone in-between.",
-      "releaseInfo": "2004",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x6TtafIsD8qsr0GOM71csBZ5OgH.jpg",
-      "imdbRating": "7.7"
     },
     {
       "id": "tt0424494",
