@@ -425,6 +425,22 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt3223480",
+      "type": "movie",
+      "name": "Riot on the Dance Floor",
+      "poster": "https://image.tmdb.org/t/p/w780/nfWxFftzjA1boxkLyI05YaliRTf.jpg",
+      "posterShape": "poster",
+      "description": "Through an oral history format of in-depth interviews and archival footage, RIOT ON THE DANCE FLOOR bring to life the gritty story of City Gardens, one of New Jersey’s most infamous clubs and its larger than life promoter, Randy Now. Featuring the stark and iconic photography of Thrasher Magazine’s Ken Salerno, the film chronicles the rise of several different music scenes in a venue for underground music that traversed the entertainment spectrum; from the comedy of Henny Youngman to Nine Inch Nails, New Order to Nirvana. It is the story of musical champions, underdogs and how hoards of misfit kids found an unlikely home and above all, the freedom and liberation of having complete creative control. - IFF Boston",
+      "releaseInfo": "2014",
+      "runtime": "114 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt2133214",
       "type": "movie",
       "name": "Duran Duran: Unstaged",
@@ -577,6 +593,23 @@
       "imdbRating": "8.8"
     },
     {
+      "id": "tt0479409",
+      "type": "movie",
+      "name": "Herbie Hancock: Possibilities",
+      "poster": "https://image.tmdb.org/t/p/w780/qXCRF5qDcUMA4Rmf8SKo0Xz6iuE.jpg",
+      "posterShape": "poster",
+      "description": "Imagine the possibilities….. \"Possibilities\" is the musical event of the year. The album is a series of inspired encounters between Herbie Hancock and world-renowned musicians – including John Mayer, Sting, Trey Anastasio, Annie Lennox, Damien Rice and Lisa Hannigan, Santana and Angelique Kidjo, Paul Simon, Christina Aguilera, Jonny Lang, Joss Stone, and Raul Midon. Herbie Hancock describes \"Poss",
+      "releaseInfo": "2006",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gRkIk8fbgDdhXy21u5i4MDkXliW.jpg",
+      "imdbRating": "5.9"
+    },
+    {
       "id": "tt0402406",
       "type": "movie",
       "name": "The Nomi Song",
@@ -676,6 +709,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mHqwaSVZnynwsW7QEqOriy5beFt.jpg",
       "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0202849",
+      "type": "movie",
+      "name": "Decade",
+      "poster": "https://image.tmdb.org/t/p/w780/rx3jjYA1xvKbibIcERur94AuVUM.jpg",
+      "posterShape": "poster",
+      "description": "Interviews with personalities including John Mellencamp, Spike Lee, Lou Reed, Roseanne Barr, David Byrne, George Michael and more, as they reflect on the 1980s.",
+      "releaseInfo": "1989",
+      "runtime": "96 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "imdbRating": "8.5"
     },
     {
       "id": "tt0094590",

@@ -724,7 +724,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/bSgSJfkTutcllEvhDDWtMGgdl2b.jpg",
-      "imdbRating": "7.4"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt19298882",
@@ -1566,6 +1566,23 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt7808498",
+      "type": "movie",
+      "name": "Creem: America's Only Rock 'n' Roll Magazine",
+      "poster": "https://image.tmdb.org/t/p/w780/1rRqgQTcUClCju0PdFqZmvA4ipd.jpg",
+      "posterShape": "poster",
+      "description": "Explores the seminal music magazine from its 1969 launch in Detroit to the untimely death of its publisher Barry Kramer in 1981.",
+      "releaseInfo": "2019",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/domE8foNaO1RJUPBVapkL9cF8DA.jpg",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt9144476",
       "type": "movie",
       "name": "David Bowie: Finding Fame",
@@ -1581,6 +1598,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/g1xy3zBWqsDFn1uw5sA8291M0s2.jpg",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt11461118",
+      "type": "movie",
+      "name": "It All Begins with a Song: The Story of the Nashville Songwriter",
+      "poster": "https://image.tmdb.org/t/p/w780/RiLaxoG4HuYifyHs3cIxOj3CWz.jpg",
+      "posterShape": "poster",
+      "description": "Everyone knows Elvis Presley’s In the Ghetto and A Little Less Conversation. But who wrote those songs? That was Mac Davis, and almost no one has heard of him. He shares this fate with dozens of other songwriters who have been responsible for massive hits. Coincidentally, many of them live in Nashville, Tennessee – though this documentary reveals that isn’t quite as accidental as it seems.",
+      "releaseInfo": "2019",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6ei4Sj0I9AU6kB0z8sXTXG1HLnO.jpg",
+      "imdbRating": "5.0"
     },
     {
       "id": "tt8965432",
@@ -1752,23 +1786,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt7309430",
-      "type": "movie",
-      "name": "Bob Dylan: Trouble No More",
-      "poster": "https://image.tmdb.org/t/p/w780/lXu4BpDGAnfdvCgGeULeusT9IqP.jpg",
-      "posterShape": "poster",
-      "description": "This very special film consists of truly electrifying video footage from Bob Dylan’s “born again” period, shot on the last leg of his ’79-’80 tour, much of it thought to have been lost for years and all newly restored.",
-      "releaseInfo": "2017",
-      "runtime": "59 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wzL3AfkN19M3Zf0DXLZNiFdBkFv.jpg",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt7804016",
       "type": "movie",
       "name": "Queen: Rock the World",
@@ -1800,7 +1817,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/fTM8wDGgbre3eyfn6YRkTg5cyOC.jpg",
-      "imdbRating": "7.7"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt3982826",
@@ -1817,23 +1834,6 @@
         "Classic Rock"
       ],
       "imdbRating": "5.0"
-    },
-    {
-      "id": "tt8080268",
-      "type": "movie",
-      "name": "Rock 'n' Roll Guns for Hire: The Story of the Sidemen",
-      "poster": "https://image.tmdb.org/t/p/w780/ojiAcFL5bZ4JypY8ATFjEqXqu3l.jpg",
-      "posterShape": "poster",
-      "description": "Film shining a spotlight on the untold story of The Sidemen, the musicians behind some of the greatest artists of all time. The Sidemen are the forgotten 'guns for hire' that changed musical history. Featuring interviews with Mick Jagger, Billy Joel and Keith Richards, this film takes viewers from the 1960s to today, via global stars such as Prince, David Bowie, The Rolling Stones and Beyoncé.",
-      "releaseInfo": "2017",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kXqRyVKID3EUKWNuBeOAQxxgUSV.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt4143508",
@@ -2327,6 +2327,22 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt3291738",
+      "type": "movie",
+      "name": "The Who: Sensation - The Making of Tommy",
+      "poster": "https://image.tmdb.org/t/p/w780/n20zI0NLXopZPAFZQmA8FKufIx4.jpg",
+      "posterShape": "poster",
+      "description": "1968 was a time of soul searching for the band - with three badly performing singles behind them they needed a big new idea to put them back at the top and crucially to hold them together as a band. Inspired by Indian spiritual master Meher Baba, Pete Townshend created the character of Tommy, the 'deaf, dumb and blind boy'. Broke and fragmenting when they started recording, the album went on to sell over 20 million copies. In this film, the Who speak for the first time about the making of the iconic album and how its success changed their lives.",
+      "releaseInfo": "2013",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt2505938",
       "type": "movie",
       "name": "Good Ol' Freda",
@@ -2631,23 +2647,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt9168022",
-      "type": "movie",
-      "name": "Story Of Queen: Mercury Rising",
-      "poster": "https://image.tmdb.org/t/p/w780/qgVgEQKrf1lUdZZhAXvmOuBslTj.jpg",
-      "posterShape": "poster",
-      "description": "Follow the life of four talented musicians from their origins as they soared to one of the greatest Rock n Roll bands of all time. This documentary tells the story of Freddie Mercury and his impact on a band, which would become a worldwide sensation.",
-      "releaseInfo": "2011",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fo0kBb5ua6oivoNvDiGomQi5LYh.jpg",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt2006276",
       "type": "movie",
       "name": "The Love We Make",
@@ -2850,23 +2849,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt1262986",
-      "type": "movie",
-      "name": "Billy Joel - The Last Play at Shea",
-      "poster": "https://image.tmdb.org/t/p/w780/xnnmPEZJrZCQdjJlrU6UJW75LUe.jpg",
-      "posterShape": "poster",
-      "description": "In 1964, when the New York Mets were regarded as little more than a punch line in major league baseball, the team moved into a brand new ballpark, Shea Stadium, which was to become their home for the next forty-four years. Shea Stadium was closed (in part to create more parking space for a new stadium, Citi Field), and on July 16 and 18, 2008, Billy Joel headlined the final concerts held at the stadium. Filmmaker Paul Crowder and a camera crew were on hand for Joel's shows, and the documentary THE LAST PLAY AT SHEA chronicles his historic two-night stand, as well as exploring Joel's career, his ties to working-class New York, and how his life and career paralleled the growth of suburban Long Island and the beloved ballpark.",
-      "releaseInfo": "2010",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4JgHJSF67SUB5tikXVwDBIJn4K5.jpg",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt1333667",
       "type": "movie",
       "name": "When You're Strange",
@@ -2901,6 +2883,23 @@
       "imdbRating": "5.8"
     },
     {
+      "id": "tt1556198",
+      "type": "movie",
+      "name": "Paul McCartney: Good Evening New York City",
+      "poster": "https://image.tmdb.org/t/p/w780/tYLIEhcususHRdZCaS6SHqaKblD.jpg",
+      "posterShape": "poster",
+      "description": "The concert footage featured on the standard edition of the set was directed by Paul Becher, who has overseen live visuals for McCartney for over 200 performances. The performances were shot in high definition using 15 cameras and digital footage incorporated from 75 flipcams handed out to fans over the course of the three night stand.[ The audio mix, in both stereo and 5.1, was handled by longtime Beatles engineer Geoff Emerick, and also longtime McCartney engineer Paul Hicks, whose credits include the recent Beatles remasters, The Beatles Anthology and Let It Be... Naked, and two Grammy awards for his mixing work on the Beatles' Love album.",
+      "releaseInfo": "2009",
+      "runtime": "154 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vB0tAYS6yUpQpzLXUA2MbHvu4fS.jpg",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt1411663",
       "type": "movie",
       "name": "Bon Jovi | When We Were Beautiful",
@@ -2915,6 +2914,23 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hHg4PnmVuKPAxk0LuD1HAUoEtkv.jpg",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt1521264",
+      "type": "movie",
+      "name": "Joan Baez: How Sweet the Sound",
+      "poster": "https://image.tmdb.org/t/p/w780/nEIdsO2xLsc8qnFQVyVfTC5cdey.jpg",
+      "posterShape": "poster",
+      "description": "Following folk musician Joan Baez on her extensive 2008-2009 tour, this film commemorates her career, which has spanned five decades. It includes concert and archival footage as well as interviews with such disparate colleagues, friends and admirers as Bob Dylan, Jesse Jackson and David Crosby. In addition to the music, it also touchs upon Baez's long history of global social activism.",
+      "releaseInfo": "2009",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oABF3q5FGY4KaO1N3CbTUNHvUOM.jpg",
       "imdbRating": "6.7"
     },
     {
@@ -3253,6 +3269,23 @@
       "imdbRating": "5.3"
     },
     {
+      "id": "tt0928176",
+      "type": "movie",
+      "name": "Scotty Moore & Friends: A Tribute to the King",
+      "poster": "https://image.tmdb.org/t/p/w780/4Figp5IPUgVJVoWpnyG0yvfuL7U.jpg",
+      "posterShape": "poster",
+      "description": "Scotty Moore is joined by some of the world's greatest guitarists in this concert honoring Elvis Presley. Moore, the King's first guitarist, leads this stellar tribute featuring jams by Eric Clapton, David Gilmour, Mark Knopfler, Bill Wyman, Ron Wood, Steve Gibbons, Mike Sanchez, Albert Lee and Paul Ansell. Held in 2004 at London's Abbey Road Studios, the concert showcases 27 Elvis classics. Extras include interviews and rehearsal footage.",
+      "releaseInfo": "2005",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ruBw5nF9KLkm9G7fSwN6xh15y6R.jpg",
+      "imdbRating": "7.5"
+    },
+    {
       "id": "tt0367555",
       "type": "movie",
       "name": "No Direction Home: Bob Dylan",
@@ -3268,23 +3301,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/szUQKOq6m62n5h0eYrNxWM1oy6Y.jpg",
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0446689",
-      "type": "movie",
-      "name": "Elvis by the Presleys",
-      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
-      "posterShape": "poster",
-      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
-      "releaseInfo": "2005",
-      "runtime": "98 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
-      "imdbRating": "5.6"
     },
     {
       "id": "tt0343107",
@@ -3422,23 +3438,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt0321744",
-      "type": "movie",
-      "name": "Come Together: A Night for John Lennon's Words & Music",
-      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
-      "posterShape": "poster",
-      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
-      "releaseInfo": "2001",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt0243925",
       "type": "movie",
       "name": "Gimme Some Truth: The Making of John Lennon's Imagine Album",
@@ -3502,7 +3501,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
-      "imdbRating": "6.2"
+      "imdbRating": "5.7"
     },
     {
       "id": "tt0310013",
@@ -3589,23 +3588,6 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt0117028",
-      "type": "movie",
-      "name": "Message to Love - The Isle of Wight Festival",
-      "poster": "https://image.tmdb.org/t/p/w780/umFPPFzQ5JPvCe6aCrpNUmbhNK4.jpg",
-      "posterShape": "poster",
-      "description": "In August 1970, 600,000 fans flocked to the Isle of Wight to witness the third and final festival to be held on the island. Besides the music, they also got a look at the greed, cynicism and corruption that would plague the music industry for years to come. They also witnessed the final, drugged out performance of Jimi Hendrix in England just two weeks before he would meet a tragic death. When it all was over, the fans view of rock and roll was never the same.",
-      "releaseInfo": "1996",
-      "runtime": "127 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/v5aHmQvWYP9TfEEFe1A7Y5zSlSn.jpg",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt0116360",
       "type": "movie",
       "name": "Lynyrd Skynyrd - Freebird, The Movie & Tribute Tour",
@@ -3672,23 +3654,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt0113743",
-      "type": "movie",
-      "name": "You Can't Do That! The Making of 'A Hard Day's Night'",
-      "poster": "https://image.tmdb.org/t/p/w780/ltOGE1qI6kAGuSRqBNYHXNM49xI.jpg",
-      "posterShape": "poster",
-      "description": "Thirty years after A Hard Day's Night, its producer, director, writer and others describe its making. United Artists Records came to Walter Shenson, asking him to produce a movie so UA could issue a soundtrack album. Shenson signed Lester to direct, and they got the Beatles to agree to star. Shenson sent Owen to Dublin to spend time with the Fab Four; from this came a script built around their being prisoners of their own success. Phil Collins, himself an extra on A Hard Day's Night, hosts this examination of a seminal film: what was ad-libbed, why was it a hit, what was its influence on other movies, and how did it define the way the public viewed each Beatle for years to come?",
-      "releaseInfo": "1995",
-      "runtime": "62 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2No2iH5lN3Q6yLCK4wTkiq1f8nx.jpg",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306923",
       "type": "movie",
       "name": "Guns N' Roses: Estranged - Part IV of the Trilogy!!!",
@@ -3703,39 +3668,6 @@
         "Classic Rock"
       ],
       "imdbRating": "9.2"
-    },
-    {
-      "id": "tt0174445",
-      "type": "movie",
-      "name": "The Rolling Stones: 25x5 - The Continuing Adventures of The Rolling Stones",
-      "poster": "https://image.tmdb.org/t/p/w780/hlYRTOVRVGEbL3AEFhYzlttKb7D.jpg",
-      "posterShape": "poster",
-      "description": "The Rolling Stones emerged in the summer of 1963 as the so-called \"bad boys\" antidote to the Beatles, a characterization that became one of the foundations of modern rock 'n' roll. In the 25 years that followed, the Stones have succeeded in outraging, mystifying, confusing yet always inspiring their fans. 25 X 5: The Continuing Adventures of The Rolling Stones is the first time that the Stones have gone on camera to tell their own story. Over two hours of devastatingly frank narratives by Mick Jagger, Keith Richards, Charlie Watts, Bill Wyman, and Ron Wood are underscored by rare interview segments with Brian Jones and Mick Taylor, and rare and never-before-seen archival film, video, and newsreel footage.",
-      "releaseInfo": "1993",
-      "runtime": "130 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1ZpaNEBH41IPxBFH0sjpZOaIVkN.jpg",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",
@@ -3855,6 +3787,22 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt0093285",
+      "type": "movie",
+      "name": "It Was Twenty Years Ago Today",
+      "poster": "https://image.tmdb.org/t/p/w780/eQmxC1W9oFxfG79f1d4gr4A0uLV.jpg",
+      "posterShape": "poster",
+      "description": "An examination of the classic rock album, Sgt. Pepper's Lonely Hearts Club Band, and the year of its debut, 1967.",
+      "releaseInfo": "1987",
+      "runtime": "105 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0175471",
       "type": "movie",
       "name": "The Beach Boys: An American Band",
@@ -3886,22 +3834,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uxe3QBwCxrxPQW3EWzXr16KvweY.jpg",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0349400",
-      "type": "movie",
-      "name": "Elvis Presley - One Night With You",
-      "poster": "https://image.tmdb.org/t/p/w780/3R0orTePoTnJqfZfrDQSdAsECZU.jpg",
-      "posterShape": "poster",
-      "description": "The two unedited sit-down sessions recorded by Elvis before a small audience for his 1968 NBC comeback special, Elvis.",
-      "releaseInfo": "1985",
-      "runtime": "56 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.2"
     },
     {
       "id": "tt33319965",
@@ -4159,6 +4091,23 @@
       "imdbRating": "5.9"
     },
     {
+      "id": "tt0067275",
+      "type": "movie",
+      "name": "Joe Cocker: Mad Dogs & Englishmen",
+      "poster": "https://image.tmdb.org/t/p/w780/mV0CSLNLQNhP4QU99JTbSi21kXB.jpg",
+      "posterShape": "poster",
+      "description": "\"Joe Cocker - the Rotating Rocker - and his 42 member communal touring company Mad Dogs & Englishmen with the Master of Space and Time Leon Russell - see them perform in the pleasure palaces of America - it's a moving picture\" says the classic film poster.  See this spectacular rock 'n' roll tour documentary and get a dramatic visual record that captures the spirit of the hippie era with mind-blowing performances, crazy backstage footage, and spaced-out interviews. Supporting cast includes Claudia Lennear, Rita Coolidge, Sherman Jones reciting \"Face on the Barroom Floor,\" and Canina the dog.",
+      "releaseInfo": "1971",
+      "runtime": "117 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/deRmanOSVBImDicIVqNGtzU85wN.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0065687",
       "type": "movie",
       "name": "Elvis: That's the Way It Is",
@@ -4225,6 +4174,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5dJ8t6CljwZ1NUXwW1nsmEpMf8x.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0061149",
+      "type": "movie",
+      "name": "The Velvet Underground and Nico: A Symphony of Sound",
+      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
+      "posterShape": "poster",
+      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
+      "releaseInfo": "1966",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt0060167",
