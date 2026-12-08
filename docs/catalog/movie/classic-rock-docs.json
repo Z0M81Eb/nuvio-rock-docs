@@ -251,7 +251,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eM3sBpa0iqcmFxAhnmcTYXJ5zEM.jpg",
-      "imdbRating": "6.9"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt33986138",
@@ -2327,22 +2327,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt3291738",
-      "type": "movie",
-      "name": "The Who: Sensation - The Making of Tommy",
-      "poster": "https://image.tmdb.org/t/p/w780/n20zI0NLXopZPAFZQmA8FKufIx4.jpg",
-      "posterShape": "poster",
-      "description": "1968 was a time of soul searching for the band - with three badly performing singles behind them they needed a big new idea to put them back at the top and crucially to hold them together as a band. Inspired by Indian spiritual master Meher Baba, Pete Townshend created the character of Tommy, the 'deaf, dumb and blind boy'. Broke and fragmenting when they started recording, the album went on to sell over 20 million copies. In this film, the Who speak for the first time about the making of the iconic album and how its success changed their lives.",
-      "releaseInfo": "2013",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "9.0"
-    },
-    {
       "id": "tt2505938",
       "type": "movie",
       "name": "Good Ol' Freda",
@@ -2849,6 +2833,23 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt1262986",
+      "type": "movie",
+      "name": "Billy Joel - The Last Play at Shea",
+      "poster": "https://image.tmdb.org/t/p/w780/xnnmPEZJrZCQdjJlrU6UJW75LUe.jpg",
+      "posterShape": "poster",
+      "description": "In 1964, when the New York Mets were regarded as little more than a punch line in major league baseball, the team moved into a brand new ballpark, Shea Stadium, which was to become their home for the next forty-four years. Shea Stadium was closed (in part to create more parking space for a new stadium, Citi Field), and on July 16 and 18, 2008, Billy Joel headlined the final concerts held at the stadium. Filmmaker Paul Crowder and a camera crew were on hand for Joel's shows, and the documentary THE LAST PLAY AT SHEA chronicles his historic two-night stand, as well as exploring Joel's career, his ties to working-class New York, and how his life and career paralleled the growth of suburban Long Island and the beloved ballpark.",
+      "releaseInfo": "2010",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4JgHJSF67SUB5tikXVwDBIJn4K5.jpg",
+      "imdbRating": "6.5"
+    },
+    {
       "id": "tt1333667",
       "type": "movie",
       "name": "When You're Strange",
@@ -2914,23 +2915,6 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hHg4PnmVuKPAxk0LuD1HAUoEtkv.jpg",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt1521264",
-      "type": "movie",
-      "name": "Joan Baez: How Sweet the Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/nEIdsO2xLsc8qnFQVyVfTC5cdey.jpg",
-      "posterShape": "poster",
-      "description": "Following folk musician Joan Baez on her extensive 2008-2009 tour, this film commemorates her career, which has spanned five decades. It includes concert and archival footage as well as interviews with such disparate colleagues, friends and admirers as Bob Dylan, Jesse Jackson and David Crosby. In addition to the music, it also touchs upon Baez's long history of global social activism.",
-      "releaseInfo": "2009",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oABF3q5FGY4KaO1N3CbTUNHvUOM.jpg",
       "imdbRating": "6.7"
     },
     {
@@ -3269,23 +3253,6 @@
       "imdbRating": "5.3"
     },
     {
-      "id": "tt0928176",
-      "type": "movie",
-      "name": "Scotty Moore & Friends: A Tribute to the King",
-      "poster": "https://image.tmdb.org/t/p/w780/4Figp5IPUgVJVoWpnyG0yvfuL7U.jpg",
-      "posterShape": "poster",
-      "description": "Scotty Moore is joined by some of the world's greatest guitarists in this concert honoring Elvis Presley. Moore, the King's first guitarist, leads this stellar tribute featuring jams by Eric Clapton, David Gilmour, Mark Knopfler, Bill Wyman, Ron Wood, Steve Gibbons, Mike Sanchez, Albert Lee and Paul Ansell. Held in 2004 at London's Abbey Road Studios, the concert showcases 27 Elvis classics. Extras include interviews and rehearsal footage.",
-      "releaseInfo": "2005",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ruBw5nF9KLkm9G7fSwN6xh15y6R.jpg",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt0367555",
       "type": "movie",
       "name": "No Direction Home: Bob Dylan",
@@ -3405,6 +3372,22 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt0906580",
+      "type": "movie",
+      "name": "The Definitive Elvis: The Television Years",
+      "poster": "https://image.tmdb.org/t/p/w780/cY5ZsxOFGIoYvgYlFZjWqCzfQDx.jpg",
+      "posterShape": "poster",
+      "description": "\"The Television Years\" examines the events that took place in the years between 1956 and 1960, in which Elvis Presley excited a whole nation as the \"King of Rock and Roll\" in the big television shows of the time. One highlight of this time periode was Elvis' 1960 combeback hosted by Frank Sinatra, which marked his first appearance on televison after his two-year stay in the army.",
+      "releaseInfo": "2002",
+      "runtime": "52 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "5.2"
+    },
+    {
       "id": "tt0237343",
       "type": "movie",
       "name": "It's Black Entertainment",
@@ -3436,6 +3419,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3X3Jxt2KGsfT0YmEPtmlSX9pBes.jpg",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0321744",
+      "type": "movie",
+      "name": "Come Together: A Night for John Lennon's Words & Music",
+      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
+      "posterShape": "poster",
+      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
+      "releaseInfo": "2001",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt0243925",
@@ -3502,6 +3502,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
       "imdbRating": "5.7"
+    },
+    {
+      "id": "tt0180965",
+      "type": "movie",
+      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
+      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
+      "posterShape": "poster",
+      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
+      "releaseInfo": "1997",
+      "runtime": "120 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0310013",
@@ -3670,6 +3687,22 @@
       "imdbRating": "9.2"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3702,21 +3735,38 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0364012",
+      "id": "tt0109228",
       "type": "movie",
-      "name": "Lou Reed and John Cale: Songs for Drella",
-      "poster": "https://image.tmdb.org/t/p/w780/advdrJTZTmK3qBwfv8MDBVPqsDx.jpg",
+      "name": "The Beatles: The First U.S. Visit",
+      "poster": "https://image.tmdb.org/t/p/w780/f4RXwRpb18P8htFinRF077DMoo0.jpg",
       "posterShape": "poster",
-      "description": "Songs for Drella is a concept album by Lou Reed and John Cale, both formerly of The Velvet Underground, and is dedicated to the memory of Andy Warhol, their mentor, who had died unexpectedly in 1987. Drella was a nickname for Warhol coined by Warhol Superstar Ondine, a contraction of Dracula and Cinderella, used by Warhol's crowd. The song cycle focuses on Warhol's interpersonal relations and experiences, with songs falling roughly into three categories: Warhol's first-person perspective (which makes up the vast majority of the album), third-person narratives chronicling events and affairs, and first-person commentaries on Warhol by Reed and Cale themselves. The songs on the album are, to some extent, in chronological order.",
-      "releaseInfo": "1990",
-      "runtime": "57 min",
+      "description": "The Beatles First US Visit uniquely chronicles the inside story of the two remarkable weeks when Beatlemania first ignited America. The pioneering Maysles Brothers who filmed at the shoulders of John, Paul, George and Ringo, innovated an intimate documentary style of film-making which set the benchmark for rock and roll cinematography that remains to this day.",
+      "releaseInfo": "1991",
+      "runtime": "83 min",
       "genres": [
         "Documentary",
         "Music",
         "Classic Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/lpBOK5uVA3ptoeXcV8Zz4LCpxec.jpg",
-      "imdbRating": "6.7"
+      "background": "https://image.tmdb.org/t/p/w1280/le292N4WrS9GHuuosEi3KHgQYos.jpg",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0101945",
+      "type": "movie",
+      "name": "Paul McCartney's Get Back",
+      "poster": "https://image.tmdb.org/t/p/w780/c9rP6IIUMeuIlCKqWacc1aCWglH.jpg",
+      "posterShape": "poster",
+      "description": "Get Back is a 1991 concert film starring Paul McCartney that documents The Paul McCartney World Tour of 1989–1990. The film was directed by Richard Lester, in a return to his Beatles-related work, and was released by Carolco Pictures and New Line Cinema, through the Seven Arts joint venture.",
+      "releaseInfo": "1991",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6wU74B79ALOTf5MaHwpbVP1spN5.jpg",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt0094743",
@@ -3785,22 +3835,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hYbzLECmri38TIIeVrWoARTHWbg.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0093285",
-      "type": "movie",
-      "name": "It Was Twenty Years Ago Today",
-      "poster": "https://image.tmdb.org/t/p/w780/eQmxC1W9oFxfG79f1d4gr4A0uLV.jpg",
-      "posterShape": "poster",
-      "description": "An examination of the classic rock album, Sgt. Pepper's Lonely Hearts Club Band, and the year of its debut, 1967.",
-      "releaseInfo": "1987",
-      "runtime": "105 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0175471",
@@ -3955,23 +3989,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt0058957",
-      "type": "movie",
-      "name": "The Beatles at Shea Stadium",
-      "poster": "https://image.tmdb.org/t/p/w780/mbxyojYqIAfIzrZlltCYzpqK4iK.jpg",
-      "posterShape": "poster",
-      "description": "The Beatles at Shea Stadium is a fifty-minute-long documentary of the Beatles' 1965 concert at Shea Stadium in New York, the highlight of the group's 1965 tour.",
-      "releaseInfo": "1977",
-      "runtime": "50 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7tdC0YjCbb28HgpKp4qqRnPz8j8.jpg",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt0076104",
       "type": "movie",
       "name": "The Grateful Dead Movie",
@@ -4089,23 +4106,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
       "imdbRating": "5.9"
-    },
-    {
-      "id": "tt0067275",
-      "type": "movie",
-      "name": "Joe Cocker: Mad Dogs & Englishmen",
-      "poster": "https://image.tmdb.org/t/p/w780/mV0CSLNLQNhP4QU99JTbSi21kXB.jpg",
-      "posterShape": "poster",
-      "description": "\"Joe Cocker - the Rotating Rocker - and his 42 member communal touring company Mad Dogs & Englishmen with the Master of Space and Time Leon Russell - see them perform in the pleasure palaces of America - it's a moving picture\" says the classic film poster.  See this spectacular rock 'n' roll tour documentary and get a dramatic visual record that captures the spirit of the hippie era with mind-blowing performances, crazy backstage footage, and spaced-out interviews. Supporting cast includes Claudia Lennear, Rita Coolidge, Sherman Jones reciting \"Face on the Barroom Floor,\" and Canina the dog.",
-      "releaseInfo": "1971",
-      "runtime": "117 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/deRmanOSVBImDicIVqNGtzU85wN.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0065687",

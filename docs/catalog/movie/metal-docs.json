@@ -1260,23 +1260,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt0251615",
-      "type": "movie",
-      "name": "Black Sabbath & Blue Öyster Cult: Black and Blue",
-      "poster": "https://image.tmdb.org/t/p/w780/8TSuYsgyLVWA2E0S8ViNOejGeMg.jpg",
-      "posterShape": "poster",
-      "description": "BLACK SABBATH and BLUE ÖYSTER CULT - Nassau Veterans Memorial Coliseum, Uniondale, New York - October 17, 1980. Track Listing: The Marshall Plan [BOC; promo], War Pigs, Neon Knights, N.I.B. [Sabbath], Dr. Music, Cities On Flame, Divine Wind [BOC], Iron Man, Guitar Solo, Paranoid [Sabbath], Godzilla, Drum Solo, Roadhouse Blues [BOC], Heaven And Hell [Sabbath], Born To Be Wild [BOC], Die Young [Sabbath]  Professionally filmed for the movie, BLACK AND BLUE.  3 Sabbath songs from this movie were first shown on the 12/6/80 episode of DON KIRSHNER’S ROCK CONCERT.  The movie itself premiered in NYC on 12/19/1980.  BLACK AND BLUE made the rounds on the 'Midnight Movie' circuit during the early 80's.  It was released on VHS in Jan. 1981 and went out of print within a short time.  It could only be found for many years as a Japanese import or bootleg.",
-      "releaseInfo": "1981",
-      "runtime": "98 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bNMhs7Z5ftQXclQ2CKKWTxjlvHu.jpg",
-      "imdbRating": "5.2"
-    },
-    {
       "id": "tt2464376",
       "type": "movie",
       "name": "Revival of Evil",
