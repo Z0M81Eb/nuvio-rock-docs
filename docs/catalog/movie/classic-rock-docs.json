@@ -925,7 +925,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mjf3c6oWvsaEOipue79mAA31Ic1.jpg",
-      "imdbRating": "6.8"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt15519958",
@@ -2072,23 +2072,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt5191938",
-      "type": "movie",
-      "name": "Sidemen: Long Road To Glory",
-      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
-      "posterShape": "poster",
-      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
-      "releaseInfo": "2016",
-      "runtime": "77 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
-      "imdbRating": "5.2"
-    },
-    {
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
@@ -2138,6 +2121,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/nU1a6mIpfOLsatu6wS2gkQ82sUz.jpg",
       "imdbRating": "10.0"
+    },
+    {
+      "id": "tt5967998",
+      "type": "movie",
+      "name": "Brian Wilson and Friends - A Soundstage Special Event",
+      "poster": "https://image.tmdb.org/t/p/w780/ntScx4UXDailvdq84WSw2R27aQQ.jpg",
+      "posterShape": "poster",
+      "description": "In his Soundstage special, Brian Wilson performs hits from his illustrious award-winning career as a Beach Boy, as well as selections from his new album No Pier Pressure.",
+      "releaseInfo": "2015",
+      "runtime": "81 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zWpzA6f9U2uyFfKwVkXLfNTWzNx.jpg",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt4900018",
@@ -2598,23 +2598,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
-    },
-    {
       "id": "tt10085000",
       "type": "movie",
       "name": "Romantic Warriors II: A Progressive Music Saga About Rock in Opposition",
@@ -2882,23 +2865,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/6lSQnHESagpnohulmUMiSsomZbW.jpg",
       "imdbRating": "5.8"
-    },
-    {
-      "id": "tt1556198",
-      "type": "movie",
-      "name": "Paul McCartney: Good Evening New York City",
-      "poster": "https://image.tmdb.org/t/p/w780/tYLIEhcususHRdZCaS6SHqaKblD.jpg",
-      "posterShape": "poster",
-      "description": "The concert footage featured on the standard edition of the set was directed by Paul Becher, who has overseen live visuals for McCartney for over 200 performances. The performances were shot in high definition using 15 cameras and digital footage incorporated from 75 flipcams handed out to fans over the course of the three night stand.[ The audio mix, in both stereo and 5.1, was handled by longtime Beatles engineer Geoff Emerick, and also longtime McCartney engineer Paul Hicks, whose credits include the recent Beatles remasters, The Beatles Anthology and Let It Be... Naked, and two Grammy awards for his mixing work on the Beatles' Love album.",
-      "releaseInfo": "2009",
-      "runtime": "154 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vB0tAYS6yUpQpzLXUA2MbHvu4fS.jpg",
-      "imdbRating": "7.3"
     },
     {
       "id": "tt1411663",
@@ -3253,6 +3219,23 @@
       "imdbRating": "5.3"
     },
     {
+      "id": "tt0928176",
+      "type": "movie",
+      "name": "Scotty Moore & Friends: A Tribute to the King",
+      "poster": "https://image.tmdb.org/t/p/w780/4Figp5IPUgVJVoWpnyG0yvfuL7U.jpg",
+      "posterShape": "poster",
+      "description": "Scotty Moore is joined by some of the world's greatest guitarists in this concert honoring Elvis Presley. Moore, the King's first guitarist, leads this stellar tribute featuring jams by Eric Clapton, David Gilmour, Mark Knopfler, Bill Wyman, Ron Wood, Steve Gibbons, Mike Sanchez, Albert Lee and Paul Ansell. Held in 2004 at London's Abbey Road Studios, the concert showcases 27 Elvis classics. Extras include interviews and rehearsal footage.",
+      "releaseInfo": "2005",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ruBw5nF9KLkm9G7fSwN6xh15y6R.jpg",
+      "imdbRating": "7.5"
+    },
+    {
       "id": "tt0367555",
       "type": "movie",
       "name": "No Direction Home: Bob Dylan",
@@ -3372,22 +3355,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt0906580",
-      "type": "movie",
-      "name": "The Definitive Elvis: The Television Years",
-      "poster": "https://image.tmdb.org/t/p/w780/cY5ZsxOFGIoYvgYlFZjWqCzfQDx.jpg",
-      "posterShape": "poster",
-      "description": "\"The Television Years\" examines the events that took place in the years between 1956 and 1960, in which Elvis Presley excited a whole nation as the \"King of Rock and Roll\" in the big television shows of the time. One highlight of this time periode was Elvis' 1960 combeback hosted by Frank Sinatra, which marked his first appearance on televison after his two-year stay in the army.",
-      "releaseInfo": "2002",
-      "runtime": "52 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "5.2"
-    },
-    {
       "id": "tt0237343",
       "type": "movie",
       "name": "It's Black Entertainment",
@@ -3501,24 +3468,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt0180965",
-      "type": "movie",
-      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
-      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
-      "posterShape": "poster",
-      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
-      "releaseInfo": "1997",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
-      "imdbRating": "7.4"
+      "imdbRating": "6.2"
     },
     {
       "id": "tt0310013",
@@ -3605,6 +3555,23 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt0117028",
+      "type": "movie",
+      "name": "Message to Love - The Isle of Wight Festival",
+      "poster": "https://image.tmdb.org/t/p/w780/umFPPFzQ5JPvCe6aCrpNUmbhNK4.jpg",
+      "posterShape": "poster",
+      "description": "In August 1970, 600,000 fans flocked to the Isle of Wight to witness the third and final festival to be held on the island. Besides the music, they also got a look at the greed, cynicism and corruption that would plague the music industry for years to come. They also witnessed the final, drugged out performance of Jimi Hendrix in England just two weeks before he would meet a tragic death. When it all was over, the fans view of rock and roll was never the same.",
+      "releaseInfo": "1996",
+      "runtime": "127 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/v5aHmQvWYP9TfEEFe1A7Y5zSlSn.jpg",
+      "imdbRating": "6.9"
+    },
+    {
       "id": "tt0116360",
       "type": "movie",
       "name": "Lynyrd Skynyrd - Freebird, The Movie & Tribute Tour",
@@ -3671,6 +3638,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt0113743",
+      "type": "movie",
+      "name": "You Can't Do That! The Making of 'A Hard Day's Night'",
+      "poster": "https://image.tmdb.org/t/p/w780/ltOGE1qI6kAGuSRqBNYHXNM49xI.jpg",
+      "posterShape": "poster",
+      "description": "Thirty years after A Hard Day's Night, its producer, director, writer and others describe its making. United Artists Records came to Walter Shenson, asking him to produce a movie so UA could issue a soundtrack album. Shenson signed Lester to direct, and they got the Beatles to agree to star. Shenson sent Owen to Dublin to spend time with the Fab Four; from this came a script built around their being prisoners of their own success. Phil Collins, himself an extra on A Hard Day's Night, hosts this examination of a seminal film: what was ad-libbed, why was it a hit, what was its influence on other movies, and how did it define the way the public viewed each Beatle for years to come?",
+      "releaseInfo": "1995",
+      "runtime": "62 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2No2iH5lN3Q6yLCK4wTkiq1f8nx.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306923",
       "type": "movie",
       "name": "Guns N' Roses: Estranged - Part IV of the Trilogy!!!",
@@ -3685,22 +3669,6 @@
         "Classic Rock"
       ],
       "imdbRating": "9.2"
-    },
-    {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",
@@ -3735,23 +3703,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0109228",
-      "type": "movie",
-      "name": "The Beatles: The First U.S. Visit",
-      "poster": "https://image.tmdb.org/t/p/w780/f4RXwRpb18P8htFinRF077DMoo0.jpg",
-      "posterShape": "poster",
-      "description": "The Beatles First US Visit uniquely chronicles the inside story of the two remarkable weeks when Beatlemania first ignited America. The pioneering Maysles Brothers who filmed at the shoulders of John, Paul, George and Ringo, innovated an intimate documentary style of film-making which set the benchmark for rock and roll cinematography that remains to this day.",
-      "releaseInfo": "1991",
-      "runtime": "83 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/le292N4WrS9GHuuosEi3KHgQYos.jpg",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt0101945",
       "type": "movie",
       "name": "Paul McCartney's Get Back",
@@ -3767,6 +3718,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/6wU74B79ALOTf5MaHwpbVP1spN5.jpg",
       "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0364012",
+      "type": "movie",
+      "name": "Lou Reed and John Cale: Songs for Drella",
+      "poster": "https://image.tmdb.org/t/p/w780/advdrJTZTmK3qBwfv8MDBVPqsDx.jpg",
+      "posterShape": "poster",
+      "description": "Songs for Drella is a concept album by Lou Reed and John Cale, both formerly of The Velvet Underground, and is dedicated to the memory of Andy Warhol, their mentor, who had died unexpectedly in 1987. Drella was a nickname for Warhol coined by Warhol Superstar Ondine, a contraction of Dracula and Cinderella, used by Warhol's crowd. The song cycle focuses on Warhol's interpersonal relations and experiences, with songs falling roughly into three categories: Warhol's first-person perspective (which makes up the vast majority of the album), third-person narratives chronicling events and affairs, and first-person commentaries on Warhol by Reed and Cale themselves. The songs on the album are, to some extent, in chronological order.",
+      "releaseInfo": "1990",
+      "runtime": "57 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lpBOK5uVA3ptoeXcV8Zz4LCpxec.jpg",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0094743",
@@ -3837,6 +3805,22 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt1175494",
+      "type": "movie",
+      "name": "Disney's DTV Valentine",
+      "poster": "https://image.tmdb.org/t/p/w780/1sGrk9jXHg8ubLqLBgsezxcIsJe.jpg",
+      "posterShape": "poster",
+      "description": "A Valentine's Day special featuring rock and roll music set to scenes from Disney animation.",
+      "releaseInfo": "1986",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0175471",
       "type": "movie",
       "name": "The Beach Boys: An American Band",
@@ -3851,6 +3835,23 @@
         "Classic Rock"
       ],
       "imdbRating": "5.2"
+    },
+    {
+      "id": "tt0260768",
+      "type": "movie",
+      "name": "The Real Buddy Holly Story",
+      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
+      "posterShape": "poster",
+      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
+      "releaseInfo": "1985",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
+      "imdbRating": "6.3"
     },
     {
       "id": "tt0089035",
@@ -3868,6 +3869,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uxe3QBwCxrxPQW3EWzXr16KvweY.jpg",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0349400",
+      "type": "movie",
+      "name": "Elvis Presley - One Night With You",
+      "poster": "https://image.tmdb.org/t/p/w780/3R0orTePoTnJqfZfrDQSdAsECZU.jpg",
+      "posterShape": "poster",
+      "description": "The two unedited sit-down sessions recorded by Elvis before a small audience for his 1968 NBC comeback special, Elvis.",
+      "releaseInfo": "1985",
+      "runtime": "56 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.2"
     },
     {
       "id": "tt33319965",
@@ -3992,7 +4009,7 @@
       "id": "tt0076104",
       "type": "movie",
       "name": "The Grateful Dead Movie",
-      "poster": "https://image.tmdb.org/t/p/w780/xEsT99Xe75dGd8Pdt0a7EcRN2Oa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/jmHXyX5zDriBrEa8jciyrr6vt5o.jpg",
       "posterShape": "poster",
       "description": "The Grateful Dead performs live at Winterland in San Francisco in October 1974.",
       "releaseInfo": "1977",
@@ -4038,6 +4055,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9O5FiACeyUnzPTIEUTNHbKfi7pu.jpg",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0191483",
+      "type": "movie",
+      "name": "Sound of the City: London 1964-73",
+      "poster": "https://image.tmdb.org/t/p/w780/5CXV3baWa6ZpGrRsLxmUMIxratx.jpg",
+      "posterShape": "poster",
+      "description": "Vintage film footage from the hey-day of the London's rock and roll scene. Interviews with rock artists and London's hippies and flower children.",
+      "releaseInfo": "1973",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.0"
     },
     {
       "id": "tt0167923",
@@ -4106,6 +4139,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
       "imdbRating": "5.9"
+    },
+    {
+      "id": "tt0067275",
+      "type": "movie",
+      "name": "Joe Cocker: Mad Dogs & Englishmen",
+      "poster": "https://image.tmdb.org/t/p/w780/mV0CSLNLQNhP4QU99JTbSi21kXB.jpg",
+      "posterShape": "poster",
+      "description": "\"Joe Cocker - the Rotating Rocker - and his 42 member communal touring company Mad Dogs & Englishmen with the Master of Space and Time Leon Russell - see them perform in the pleasure palaces of America - it's a moving picture\" says the classic film poster.  See this spectacular rock 'n' roll tour documentary and get a dramatic visual record that captures the spirit of the hippie era with mind-blowing performances, crazy backstage footage, and spaced-out interviews. Supporting cast includes Claudia Lennear, Rita Coolidge, Sherman Jones reciting \"Face on the Barroom Floor,\" and Canina the dog.",
+      "releaseInfo": "1971",
+      "runtime": "117 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/deRmanOSVBImDicIVqNGtzU85wN.jpg",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt0065687",
@@ -4225,23 +4275,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xtSDfvpgTfxiMYbzhcO7pQCt9Ou.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0058744",
-      "type": "movie",
-      "name": "What's Happening! The Beatles in the USA",
-      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
-      "posterShape": "poster",
-      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
-      "releaseInfo": "1964",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
-      "imdbRating": "7.5"
     }
   ]
 }

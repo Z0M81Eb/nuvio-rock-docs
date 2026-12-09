@@ -15,7 +15,7 @@
         "Metal"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hFIhPUW8oO2EJYXLAuWFMJBzjsR.jpg",
-      "imdbRating": "8.0"
+      "imdbRating": "10.0"
     },
     {
       "id": "tt36163614",
@@ -266,23 +266,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/o5hxa4ES8a2esehZMhqBnntAlIr.jpg",
       "imdbRating": "7.3"
-    },
-    {
-      "id": "tt7638110",
-      "type": "movie",
-      "name": "Loud Krazy Love",
-      "poster": "https://image.tmdb.org/t/p/w780/iK3obxgT7ZkzU0fzBjnZz5LDBS3.jpg",
-      "posterShape": "poster",
-      "description": "At the downbeat of the new millennium there was no bigger, darker, or more deeply influential hard rock band in the world than KoRn. But for lead guitarist Brian Head Welch, a dream come true was giving way to a raging nightmare of self-loathing and addiction. At the end of himself, he made an even harder decision than leaving KoRn. Told with intimate access to the family and band, this genre-bending documentary delivers unprecedented access to one of rock's most unbelievable stories of restoration.",
-      "releaseInfo": "2019",
-      "runtime": "87 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9hcc5a4XnQhFecjaZ8ZRWHYG4Ot.jpg",
-      "imdbRating": "6.7"
     },
     {
       "id": "tt7954282",
@@ -1139,7 +1122,7 @@
         "Music",
         "Metal"
       ],
-      "imdbRating": "6.8"
+      "imdbRating": "7.2"
     },
     {
       "id": "tt0181173",
@@ -1173,7 +1156,7 @@
         "Metal"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/qJ9RX501F9PLVH6KrpQU4EbPnfo.jpg",
-      "imdbRating": "7.2"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt3666982",
