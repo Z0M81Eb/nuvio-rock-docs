@@ -592,6 +592,23 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt27132393",
+      "type": "movie",
+      "name": "A Grammy Salute to The Beach Boys",
+      "poster": "https://image.tmdb.org/t/p/w780/bgxpsQJaKAygYLlJAPCXD7ahDxD.jpg",
+      "posterShape": "poster",
+      "description": "A special all-star tribute concert honoring the legacy of The Beach Boys.",
+      "releaseInfo": "2023",
+      "runtime": "88 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wuBoMe0F9TjqQmBLgCEdAiYAZ6x.jpg",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt16430904",
       "type": "movie",
       "name": "Jason Isbell: Running With Our Eyes Closed",
@@ -713,7 +730,7 @@
       "id": "tt9883832",
       "type": "movie",
       "name": "Moonage Daydream",
-      "poster": "https://image.tmdb.org/t/p/w780/xr4EYd4WHr3Z6MXIYR3tEzP6yuT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/tJCZI1tO0sYIV0mGo0Awcr996vm.jpg",
       "posterShape": "poster",
       "description": "A cinematic odyssey featuring never-before-seen footage exploring David Bowie's creative and musical journey.",
       "releaseInfo": "2022",
@@ -1786,6 +1803,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt7309430",
+      "type": "movie",
+      "name": "Bob Dylan: Trouble No More",
+      "poster": "https://image.tmdb.org/t/p/w780/lXu4BpDGAnfdvCgGeULeusT9IqP.jpg",
+      "posterShape": "poster",
+      "description": "This very special film consists of truly electrifying video footage from Bob Dylan’s “born again” period, shot on the last leg of his ’79-’80 tour, much of it thought to have been lost for years and all newly restored.",
+      "releaseInfo": "2017",
+      "runtime": "59 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wzL3AfkN19M3Zf0DXLZNiFdBkFv.jpg",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt7804016",
       "type": "movie",
       "name": "Queen: Rock the World",
@@ -2072,6 +2106,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt5191938",
+      "type": "movie",
+      "name": "Sidemen: Long Road To Glory",
+      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
+      "posterShape": "poster",
+      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
+      "releaseInfo": "2016",
+      "runtime": "77 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
+      "imdbRating": "5.2"
+    },
+    {
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
@@ -2121,23 +2172,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/nU1a6mIpfOLsatu6wS2gkQ82sUz.jpg",
       "imdbRating": "10.0"
-    },
-    {
-      "id": "tt5967998",
-      "type": "movie",
-      "name": "Brian Wilson and Friends - A Soundstage Special Event",
-      "poster": "https://image.tmdb.org/t/p/w780/ntScx4UXDailvdq84WSw2R27aQQ.jpg",
-      "posterShape": "poster",
-      "description": "In his Soundstage special, Brian Wilson performs hits from his illustrious award-winning career as a Beach Boy, as well as selections from his new album No Pier Pressure.",
-      "releaseInfo": "2015",
-      "runtime": "81 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zWpzA6f9U2uyFfKwVkXLfNTWzNx.jpg",
-      "imdbRating": "7.5"
     },
     {
       "id": "tt4900018",
@@ -2596,6 +2630,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1800669",
+      "type": "movie",
+      "name": "Better Than Something: Jay Reatard",
+      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
+      "posterShape": "poster",
+      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
+      "releaseInfo": "2012",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
+      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3065,7 +3116,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/ndv5HqSo9Nn05nlfgV0cCnA2btY.jpg",
-      "imdbRating": "7.1"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt1093836",
@@ -3219,23 +3270,6 @@
       "imdbRating": "5.3"
     },
     {
-      "id": "tt0928176",
-      "type": "movie",
-      "name": "Scotty Moore & Friends: A Tribute to the King",
-      "poster": "https://image.tmdb.org/t/p/w780/4Figp5IPUgVJVoWpnyG0yvfuL7U.jpg",
-      "posterShape": "poster",
-      "description": "Scotty Moore is joined by some of the world's greatest guitarists in this concert honoring Elvis Presley. Moore, the King's first guitarist, leads this stellar tribute featuring jams by Eric Clapton, David Gilmour, Mark Knopfler, Bill Wyman, Ron Wood, Steve Gibbons, Mike Sanchez, Albert Lee and Paul Ansell. Held in 2004 at London's Abbey Road Studios, the concert showcases 27 Elvis classics. Extras include interviews and rehearsal footage.",
-      "releaseInfo": "2005",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ruBw5nF9KLkm9G7fSwN6xh15y6R.jpg",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt0367555",
       "type": "movie",
       "name": "No Direction Home: Bob Dylan",
@@ -3251,6 +3285,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/szUQKOq6m62n5h0eYrNxWM1oy6Y.jpg",
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0446689",
+      "type": "movie",
+      "name": "Elvis by the Presleys",
+      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
+      "posterShape": "poster",
+      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
+      "releaseInfo": "2005",
+      "runtime": "98 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
+      "imdbRating": "5.6"
     },
     {
       "id": "tt0343107",
@@ -3638,23 +3689,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt0113743",
-      "type": "movie",
-      "name": "You Can't Do That! The Making of 'A Hard Day's Night'",
-      "poster": "https://image.tmdb.org/t/p/w780/ltOGE1qI6kAGuSRqBNYHXNM49xI.jpg",
-      "posterShape": "poster",
-      "description": "Thirty years after A Hard Day's Night, its producer, director, writer and others describe its making. United Artists Records came to Walter Shenson, asking him to produce a movie so UA could issue a soundtrack album. Shenson signed Lester to direct, and they got the Beatles to agree to star. Shenson sent Owen to Dublin to spend time with the Fab Four; from this came a script built around their being prisoners of their own success. Phil Collins, himself an extra on A Hard Day's Night, hosts this examination of a seminal film: what was ad-libbed, why was it a hit, what was its influence on other movies, and how did it define the way the public viewed each Beatle for years to come?",
-      "releaseInfo": "1995",
-      "runtime": "62 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2No2iH5lN3Q6yLCK4wTkiq1f8nx.jpg",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306923",
       "type": "movie",
       "name": "Guns N' Roses: Estranged - Part IV of the Trilogy!!!",
@@ -3669,6 +3703,22 @@
         "Classic Rock"
       ],
       "imdbRating": "9.2"
+    },
+    {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",
@@ -3805,12 +3855,12 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt1175494",
+      "id": "tt0091172",
       "type": "movie",
-      "name": "Disney's DTV Valentine",
-      "poster": "https://image.tmdb.org/t/p/w780/1sGrk9jXHg8ubLqLBgsezxcIsJe.jpg",
+      "name": "Hard to Handle: Bob Dylan in Concert",
+      "poster": "https://image.tmdb.org/t/p/w780/1CpIGO2pBYylRDqUWbckirj9pHE.jpg",
       "posterShape": "poster",
-      "description": "A Valentine's Day special featuring rock and roll music set to scenes from Disney animation.",
+      "description": "Admired as one of the best lyricists of pop rock, Bob Dylan has his name recorded in music history. During his four decades career, he has been through many facets: from acoustic to electric guitar; from politicized to religious lyrics; from minimalist to very highly sophisticated arrangements. And his characteristic voice, for some, hoarse and full of style, for others a little out of tune, still influences many musicians. In this presentation filmed at the Sydney Entertainment Centre in Australia over February 24-25 1986, Dylan is accompanied by Tom Petty and the band The Heartbreakers, as well as a very fine selection of new compositions. To close the spectacle, Bob Dylan and Tom Petty perform a vocal duet in \"Knockin' on heaven's door\", one of the most famous songs of this compositor.",
       "releaseInfo": "1986",
       "runtime": "60 min",
       "genres": [
@@ -3818,7 +3868,8 @@
         "Music",
         "Classic Rock"
       ],
-      "imdbRating": "8.0"
+      "background": "https://image.tmdb.org/t/p/w1280/Aid4ShFBN8UOudKimwrPl55GyGo.jpg",
+      "imdbRating": "9.3"
     },
     {
       "id": "tt0175471",
@@ -3869,22 +3920,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uxe3QBwCxrxPQW3EWzXr16KvweY.jpg",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0349400",
-      "type": "movie",
-      "name": "Elvis Presley - One Night With You",
-      "poster": "https://image.tmdb.org/t/p/w780/3R0orTePoTnJqfZfrDQSdAsECZU.jpg",
-      "posterShape": "poster",
-      "description": "The two unedited sit-down sessions recorded by Elvis before a small audience for his 1968 NBC comeback special, Elvis.",
-      "releaseInfo": "1985",
-      "runtime": "56 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.2"
     },
     {
       "id": "tt33319965",
@@ -4006,6 +4041,23 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt0058957",
+      "type": "movie",
+      "name": "The Beatles at Shea Stadium",
+      "poster": "https://image.tmdb.org/t/p/w780/mbxyojYqIAfIzrZlltCYzpqK4iK.jpg",
+      "posterShape": "poster",
+      "description": "The Beatles at Shea Stadium is a fifty-minute-long documentary of the Beatles' 1965 concert at Shea Stadium in New York, the highlight of the group's 1965 tour.",
+      "releaseInfo": "1977",
+      "runtime": "50 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7tdC0YjCbb28HgpKp4qqRnPz8j8.jpg",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt0076104",
       "type": "movie",
       "name": "The Grateful Dead Movie",
@@ -4055,22 +4107,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9O5FiACeyUnzPTIEUTNHbKfi7pu.jpg",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0191483",
-      "type": "movie",
-      "name": "Sound of the City: London 1964-73",
-      "poster": "https://image.tmdb.org/t/p/w780/5CXV3baWa6ZpGrRsLxmUMIxratx.jpg",
-      "posterShape": "poster",
-      "description": "Vintage film footage from the hey-day of the London's rock and roll scene. Interviews with rock artists and London's hippies and flower children.",
-      "releaseInfo": "1973",
-      "runtime": "104 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "7.0"
     },
     {
       "id": "tt0167923",

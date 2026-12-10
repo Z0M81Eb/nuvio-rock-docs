@@ -18,21 +18,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt22754562",
-      "type": "movie",
-      "name": "Punk Rock Lottery",
-      "poster": "https://image.tmdb.org/t/p/w780/yaAEvTDtJjamZJHsmEsKjU5FCrT.jpg",
-      "posterShape": "poster",
-      "description": "Directed by Jacob Miguel, \"PUNK ROCK LOTTERY\" embarks on a mission to capture the rapid growth of an annual event known as \"The Punk Rock Lottery\" in Austin, Texas. What sets this film apart is its self-awareness, playfully breaking the fourth wall and transforming into an immersive journey through history and the creative process. The narrative builds its foundation by featuring insights from punk legends and influential figures who helped shape both the film and Austin itself.  As the story unfolds, it delves into the heart of the project as Jacob actively participates in the event, offering an inside look at the frenetic pace of life in a band. Through the experiences of over 30 characters, the film uncovers universal truths about creativity, camaraderie, and the struggles inherent in pursuing one's artistic passion.",
-      "releaseInfo": "2025",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Genres & Eras"
-      ]
-    },
-    {
       "id": "tt21346810",
       "type": "movie",
       "name": "No Hamburg, No Beatles",
@@ -885,21 +870,6 @@
       "imdbRating": "5.4"
     },
     {
-      "id": "tt2168250",
-      "type": "movie",
-      "name": "924 Gilman Street",
-      "poster": "https://image.tmdb.org/t/p/w780/pMzdOktFse2YBqXNRcWkv1HN2KI.jpg",
-      "posterShape": "poster",
-      "description": "Starting with its inception in 1986, the all-ages nonprofit punk venue at 924 Gilman St. in Berkeley, Calif., was a mainstay of a thriving music scene. In this punk-tastic documentary, filmmaker Jack Curran takes a loving look at the historic club. Chronicling the DIY roots of the volunteer-run establishment, the program features interviews with Jello Biafra, Ian McKaye, Lars Frederickson and Matt Freeman, as well as many live performances.",
-      "releaseInfo": "2007",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Genres & Eras"
-      ]
-    },
-    {
       "id": "tt0419434",
       "type": "movie",
       "name": "American Hardcore",
@@ -1300,23 +1270,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mvbicfag9Jd46IRNLwOHCDrjPeH.jpg",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt0154299",
-      "type": "movie",
-      "name": "Celebration at Big Sur",
-      "poster": "https://image.tmdb.org/t/p/w780/6xNqMb2AQKH72LNXK5r9ob4zk2i.jpg",
-      "posterShape": "poster",
-      "description": "Star-studded show recorded at the Big Sur Folk Festival, Big Sur, California, September 13th and 14th, 1969.  Joan Baez, Crosby, Stills, Nash & Young, Joni Mitchell, John Sebastian, and others.  This film captures a remarkable moment in folk, rock, and pop history - the famous folk festival that brought traditional acts like Dorothy Morrison & The Combs Sisters and Carol Ann Cisneros together with the psychedelic rockers of the day who were most deeply rooted in the folk revival.  Older songs like ‘Oh Happy Day,’ ‘Rise And Shine,’ ‘All God’s Children,’ and ‘Swing Down, Sweet Chariot’ meet Joni Mitchell’s ‘Woodstock,’ Joan Baez’s ‘Sweet Sir Galahad,’ ‘Bob Dylan’s ‘I Shall Be Released,’ CSNY’s ‘Down By The River,’ and many more of the now-classic songs of what was then called the ‘new rock.’  The scene is notably intimate and - aside from one fan’s dustup with Stephen Stills - mellow, with many rare, close-up moments with the stars.",
-      "releaseInfo": "1971",
-      "runtime": "82 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Genres & Eras"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oeklmri9z3A9x5RtiC34QbugI3A.jpg",
-      "imdbRating": "3.7"
     },
     {
       "id": "tt0179205",
