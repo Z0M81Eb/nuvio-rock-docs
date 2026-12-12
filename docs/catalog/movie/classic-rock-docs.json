@@ -1853,6 +1853,23 @@
       "imdbRating": "5.0"
     },
     {
+      "id": "tt8080268",
+      "type": "movie",
+      "name": "Rock 'n' Roll Guns for Hire: The Story of the Sidemen",
+      "poster": "https://image.tmdb.org/t/p/w780/ojiAcFL5bZ4JypY8ATFjEqXqu3l.jpg",
+      "posterShape": "poster",
+      "description": "Film shining a spotlight on the untold story of The Sidemen, the musicians behind some of the greatest artists of all time. The Sidemen are the forgotten 'guns for hire' that changed musical history. Featuring interviews with Mick Jagger, Billy Joel and Keith Richards, this film takes viewers from the 1960s to today, via global stars such as Prince, David Bowie, The Rolling Stones and Beyoncé.",
+      "releaseInfo": "2017",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kXqRyVKID3EUKWNuBeOAQxxgUSV.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt4143508",
       "type": "series",
       "name": "Long Strange Trip",
@@ -2089,23 +2106,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt5191938",
-      "type": "movie",
-      "name": "Sidemen: Long Road To Glory",
-      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
-      "posterShape": "poster",
-      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
-      "releaseInfo": "2016",
-      "runtime": "77 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
-      "imdbRating": "5.2"
-    },
-    {
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
@@ -2223,23 +2223,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oGKShtvwS4g0UGjHWu6L2TWYIq0.jpg",
       "imdbRating": "7.3"
-    },
-    {
-      "id": "tt4384070",
-      "type": "movie",
-      "name": "Eric Clapton - Planes, Trains and Eric",
-      "poster": "https://image.tmdb.org/t/p/w780/mUw9v1XLa3ZDkVL9vkzbuNlWiwG.jpg",
-      "posterShape": "poster",
-      "description": "“Planes, Trains And Eric” follows Eric Clapton and his band on the Far and Middle Eastern leg of his 2014 World Tour. The film features 13 full length performances from the tour intercut with interviews with Eric Clapton and the band members, rehearsal and soundcheck footage, travel by trains and planes, presentations and “fly on the wall” filming of all the many aspects of being on the road with Eric Clapton.",
-      "releaseInfo": "2014",
-      "runtime": "155 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3tlj0qW1aEOkmPBRaWDkpqcMBUn.jpg",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt3966500",
@@ -2613,6 +2596,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1800669",
+      "type": "movie",
+      "name": "Better Than Something: Jay Reatard",
+      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
+      "posterShape": "poster",
+      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
+      "releaseInfo": "2012",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
+      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3287,6 +3287,23 @@
       "imdbRating": "8.5"
     },
     {
+      "id": "tt0413108",
+      "type": "movie",
+      "name": "Peter Gabriel: Growing Up Live",
+      "poster": "https://image.tmdb.org/t/p/w780/tNxG9lyy0AW5NMCNsGQ18CCawlD.jpg",
+      "posterShape": "poster",
+      "description": "Peter Gabriel: Growing Up Live presents the complete 2003 Milan concert from Peter Gabriel's tour based around the album Up, featuring 17 tracks across 134 minutes. Literally central to a memorable show is a revolving stage that sees Gabriel going for a cycle ride in an exuberant \"Solsbury Hill,\" performing \"Growing Up\" inside a Zorb ball, and delivering a gravity-defying sky walk in \"Downside Up\" with daughter Melanie. Accompanied by regular sidemen David Rhodes (guitar) and Tony Levin (bass), Gabriel is joined by the legendary Blind Boys of Alabama for the spine-tingling \"Sky Blue,\" throughout mixing recent tracks like the abrasive \"Darkness\" and \"The Barry Williams Show\" with established crowd pleasers such as \"Red Rain,\" \"In Your Eyes,\" and \"Sledgehammer.",
+      "releaseInfo": "2003",
+      "runtime": "134 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ybOvQDqcZPsHHkn3ywGiWnzIOrZ.jpg",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt0390441",
       "type": "movie",
       "name": "Rush in Rio",
@@ -3635,6 +3652,39 @@
         "Classic Rock"
       ],
       "imdbRating": "9.2"
+    },
+    {
+      "id": "tt0174445",
+      "type": "movie",
+      "name": "The Rolling Stones: 25x5 - The Continuing Adventures of The Rolling Stones",
+      "poster": "https://image.tmdb.org/t/p/w780/hlYRTOVRVGEbL3AEFhYzlttKb7D.jpg",
+      "posterShape": "poster",
+      "description": "The Rolling Stones emerged in the summer of 1963 as the so-called \"bad boys\" antidote to the Beatles, a characterization that became one of the foundations of modern rock 'n' roll. In the 25 years that followed, the Stones have succeeded in outraging, mystifying, confusing yet always inspiring their fans. 25 X 5: The Continuing Adventures of The Rolling Stones is the first time that the Stones have gone on camera to tell their own story. Over two hours of devastatingly frank narratives by Mick Jagger, Keith Richards, Charlie Watts, Bill Wyman, and Ron Wood are underscored by rare interview segments with Brian Jones and Mick Taylor, and rare and never-before-seen archival film, video, and newsreel footage.",
+      "releaseInfo": "1993",
+      "runtime": "130 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1ZpaNEBH41IPxBFH0sjpZOaIVkN.jpg",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",
@@ -4127,23 +4177,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0061149",
-      "type": "movie",
-      "name": "The Velvet Underground and Nico: A Symphony of Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
-      "posterShape": "poster",
-      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
-      "releaseInfo": "1966",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0060167",
       "type": "movie",
       "name": "The Big T.N.T. Show",
@@ -4176,6 +4209,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/u0roLAK5EXC1JnGGMggasPojpj1.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0058744",
+      "type": "movie",
+      "name": "What's Happening! The Beatles in the USA",
+      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
+      "posterShape": "poster",
+      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
+      "releaseInfo": "1964",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
+      "imdbRating": "7.5"
     }
   ]
 }

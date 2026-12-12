@@ -722,6 +722,22 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt1673418",
+      "type": "movie",
+      "name": "Love Shines",
+      "poster": "https://image.tmdb.org/t/p/w780/cb1CaQQlfUlGgZbuF8I3zUEzpAb.jpg",
+      "posterShape": "poster",
+      "description": "An atmospheric quest film, Love Shines follows Canadian songwriter Ron Sexsmith as he embarks on a last ditch effort to achieve a 'hit'. The curtain pulls back for a rare glimpse inside the process as Sexsmith works with legendary producer Bob Rock (Metallica, Motley Crue). But will this be enough? Sexsmith must emerge with a song that achieves commercial radio play, but the journey with Rock also turns introspective.",
+      "releaseInfo": "2010",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "imdbRating": "5.0"
+    },
+    {
       "id": "tt7422238",
       "type": "movie",
       "name": "Classic Albums: Rush - 2112 & Moving Pictures",

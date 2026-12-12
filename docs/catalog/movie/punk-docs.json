@@ -710,23 +710,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt1018728",
-      "type": "movie",
-      "name": "Green Day: Heart Like a Hand Grenade",
-      "poster": "https://image.tmdb.org/t/p/w780/hS98MyHGKTQpzbYizna8U0h6T9z.jpg",
-      "posterShape": "poster",
-      "description": "More than 10 years after the release of Green Day's American Idiot, the 2015 Rock and Roll Hall of Fame Inductees present this time capsule rock doc that takes us inside the making of their award-winning punk rock opera.",
-      "releaseInfo": "2015",
-      "runtime": "96 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pwaBgutC9IAjwUNwIbksPEiSunQ.jpg",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt4135094",
       "type": "movie",
       "name": "Never Get Tired: The Bomb the Music Industry! Story",
@@ -759,6 +742,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/2pd2uIvfmVXiAgBPQIAgUuGvVM1.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt3512486",
+      "type": "movie",
+      "name": "The Damned: Don't You Wish That We Were Dead",
+      "poster": "https://image.tmdb.org/t/p/w780/4rYaJzmX8AltVQLEfF7nEB1VcZB.jpg",
+      "posterShape": "poster",
+      "description": "From Lemmy filmmaker Wes Orshoski comes the story of the long-ignored pioneers of punk: The Damned, the first U.K. punks on wax and the first to cross the Atlantic. This authorized film includes appearances from Chrissie Hynde, Mick Jones (The Clash), Lemmy and members of Pink Floyd, Black Flag, GNR, the Sex Pistols, Blondie, Buzzcocks, and more. Shot around the globe over three years, the film charts the band's complex history and infighting, as it celebrated its 35th anniversary and found its estranged former members striking out on their own anniversary tour, while still others battle cancer.",
+      "releaseInfo": "2015",
+      "runtime": "107 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oGjAePO1ANqcrW44wQjG4dMQ0tr.jpg",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt3004624",
@@ -911,23 +911,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt2953170",
-      "type": "movie",
-      "name": "Pussy Riot: The Movement",
-      "poster": "https://image.tmdb.org/t/p/w780/x0ShtwfgwJgWBMz4EoA1UHc1yjJ.jpg",
-      "posterShape": "poster",
-      "description": "Pussy Riot: The Movement embarks on the odyssey of the girls who rocked a country and continue to fight for human rights throughout the world. Documentary follows Masha Alyokhina, Nadezhda Tolokonnikova, and Yekaterina Samutsevich through their harsh two year sentences for playing music to their freedom. What started as a punk rock collective has catapulted to a world movement for human rights.",
-      "releaseInfo": "2013",
-      "runtime": "85 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xlGO2CNbIEtcP43QpChzuvR6y8o.jpg",
-      "imdbRating": "4.2"
-    },
-    {
       "id": "tt2034085",
       "type": "movie",
       "name": "Punk in Africa",
@@ -945,21 +928,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt2461726",
-      "type": "movie",
-      "name": "Circle Jerks: My Career as a Jerk",
-      "poster": "https://image.tmdb.org/t/p/w780/emtfYp60tsLpZv13sGcYHjJ7l9M.jpg",
-      "posterShape": "poster",
-      "description": "From the beginning, LA punk band the Circle Jerks were rooted in controversy. Formed by ex members of Black Flag and Red Cross (now Redd Kross) in late 1979, the band came to encapsulate the image, sound and energy of California Hardcore Punk. Filmmaker David Markey (1991: The Year Punk Broke, The Slog Movie) mixes in-depth interviews, rare live footage and historical perspective to illustrate the story of one of the most influential bands in the American underground. My Career as a Jerk follows the band from their early days and classic debut to navigating the independent label and touring scene of the 80s to the addictions, fights and injuries that forced their break up. Of course the story doesn't quite end there.",
-      "releaseInfo": "2012",
-      "runtime": "96 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ]
-    },
-    {
       "id": "tt5645388",
       "type": "movie",
       "name": "Punk Revolution NYC",
@@ -975,6 +943,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oneVE700lcgGgZHHvw0B76heopa.jpg",
       "imdbRating": "5.0"
+    },
+    {
+      "id": "tt2243163",
+      "type": "movie",
+      "name": "Bad Brains: A Band in DC",
+      "poster": "https://image.tmdb.org/t/p/w780/djgAaUNXmajvSEm2FXnlpq4ZraC.jpg",
+      "posterShape": "poster",
+      "description": "Bad Brains are one of the most important and influential American bands still working today. They melded punk and reggae into an innovative style that has yet to be copied. Their impact and influence can be heard in groups like Beastie Boys, No Doubt, Nirvana, Jane's Addiction and countless more. Despite the troubles of an eccentric front man they have stayed together for 30 years without ever reaching the level of success so many think they deserve. Using rare archival footage and original comic illustrations the film re-constructs Bad Brains' rich and complicated history.",
+      "releaseInfo": "2012",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lyQnsiycoPWQbh3BGG4qbH7LQ1M.jpg",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt2210236",
@@ -1024,6 +1009,22 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt2005225",
+      "type": "movie",
+      "name": "From the Back of the Room",
+      "poster": "https://image.tmdb.org/t/p/w780/pMPM9rLaWWuNhYcF9zjgxg9COxh.jpg",
+      "posterShape": "poster",
+      "description": "Although it is often credited with spurring the \"third wave\" of feminism, Riot Grrrl seemed to many to be a blip in the media. Riot Grrrl paved the way for the more mainstream \"girl power\" phenomenon, but was ultimately forgotten until recently. This film tackles the past thirty years of female involvement in Do It Yourself music, and aims to give a more complete picture of how women have participated in the D.I.Y. community, and how it affects their daily lives.",
+      "releaseInfo": "2011",
+      "runtime": "105 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "imdbRating": "4.0"
+    },
+    {
       "id": "tt1398949",
       "type": "movie",
       "name": "Blank City",
@@ -1039,6 +1040,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/w2JSPj40o64vpoc7MqvLnDo7tY.jpg",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt1546381",
+      "type": "movie",
+      "name": "Color Me Obsessed: A Film About The Replacements",
+      "poster": "https://image.tmdb.org/t/p/w780/4XGaqMrrB2gU6CBcPF5zYrD7xOm.jpg",
+      "posterShape": "poster",
+      "description": "For some aging music fans and kids with a passion for musical history, The Replacements are rock and roll defined. Gorman Bechard's remarkable history of the 'Mats takes us from their first show as the Impediments to their 1991 onstage breakup in Chicago, and everywhere in between. Bechard bravely eschews including the band's music, photos, and live footage, instead relying solely on the fans: their well-kept memories, hilarious anecdotes, and differing points of views about the foursome's wildly varied discography and infamous antics.",
+      "releaseInfo": "2011",
+      "runtime": "123 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4w3LcSxjRuYk89F2w1MCTKTk2iG.jpg",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt5872466",
@@ -1107,22 +1125,6 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt1395164",
-      "type": "movie",
-      "name": "Burning Down the House: The Story of CBGB",
-      "poster": "https://image.tmdb.org/t/p/w780/4EQ3qQFTxgBDUSwrdRdRhZ8Sz2z.jpg",
-      "posterShape": "poster",
-      "description": "An East Village performance space fought against the Bowery homeless shelter who threatened to shut them down. Some of the most iconic figures in music have performed here.",
-      "releaseInfo": "2009",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt1160424",
       "type": "movie",
       "name": "Who Killed Nancy?",
@@ -1188,21 +1190,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9H238fST6cNkq2y1oRRQrs2Igb1.jpg",
       "imdbRating": "6.1"
-    },
-    {
-      "id": "tt1340142",
-      "type": "movie",
-      "name": "You Weren't There: A History of Chicago Punk 1977–1984",
-      "poster": "https://image.tmdb.org/t/p/w780/4UiyWA0yixqbWoAayYw1KQBNar0.jpg",
-      "posterShape": "poster",
-      "description": "Often overshadowed by the stars of the New York scene, Chicago punk gets its day in the limelight in this raw documentary that captures the noisemakers and tastemakers who left their mark at venues like La Mere Vipere and Oz.",
-      "releaseInfo": "2007",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ]
     },
     {
       "id": "tt1080761",
@@ -1518,6 +1505,22 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt0379162",
+      "type": "movie",
+      "name": "Afro-Punk",
+      "poster": "https://image.tmdb.org/t/p/w780/43jWAoPMJAjV5sD4qaZGfT0IWRV.jpg",
+      "posterShape": "poster",
+      "description": "This film, which many may assume is a historical punk documentary, actually is an honest and needed treatment of race and identity. Punk and Hardcore music is simply the microcosm in which it is told. First time Director, James Spooner, in telling this story, has opened new dialogues on these crucial subject both intra and interracially. Many times funny, sometimes sobering, a wake up call to America. An examination of the duality of racial identity that DuBois called \"double consciousness.\" What could have been \"The Bad Brains Story\" is a story about kids, alienated by two cultures and two communities. Many of these punk and hardcore kids have never questioned their role in the punk scene or the black community until their interviews, and it's obvious as they struggle on camera to reconcile a fragmented self.",
+      "releaseInfo": "2003",
+      "runtime": "66 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "imdbRating": "5.6"
+    },
+    {
       "id": "tt0370694",
       "type": "movie",
       "name": "Hey! Is Dee Dee Home?",
@@ -1549,23 +1552,6 @@
         "Punk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/vs4TxhEW6A9wMt3GRqJgjfYkzpe.jpg",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt0366227",
-      "type": "movie",
-      "name": "Betty Blowtorch: And Her Amazing True Life Adventures",
-      "poster": "https://image.tmdb.org/t/p/w780/dAK5LMwG9Ql2ymjbDpyiq69vTEz.jpg",
-      "posterShape": "poster",
-      "description": "For two years, filmmaker and music video director Anthony Scarpa followed the all-girl punk rock band Betty Blowtorch, documenting their ferocious sound and dangerously low-tech pyrotechnic shows, unaware of the turmoil and tragedy that he will ultimately capture. From their near rise to the top of the major labels, to their ultimate sad end, this critically-acclaimed rock n roll tragedy features the band Betty Blowtorch, as well as other rockers such as Duff McKagan (Guns N Roses, Velvet Revolver), Vanilla Ice, Dez Cadena (Black Flag), Jennifer Finch (L7), Kevin Baldes (LiT), and many others.",
-      "releaseInfo": "2003",
-      "runtime": "98 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ggCtE5xtadtIwcCgT1ZcYc5HvVr.jpg",
       "imdbRating": "9.0"
     },
     {
@@ -1684,7 +1670,7 @@
         "Punk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/loBoMl5j8gxiuOvMB2EJRoIIJDa.jpg",
-      "imdbRating": "6.9"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt8358314",
@@ -1782,23 +1768,6 @@
         "Punk"
       ],
       "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0285510",
-      "type": "movie",
-      "name": "Dead Kennedys: DMPO's on Broadway",
-      "poster": "https://image.tmdb.org/t/p/w780/q3UdNuyencMX2P5rSJVKgWVZKeS.jpg",
-      "posterShape": "poster",
-      "description": "This 58 minute DVD video is one of the Dead Kennedy's last ever live concerts, captured on film just months before their breakup in 1984. This 14-song performance at San Francisco's On Broadway catches Jello and company at the height of their punk powers.",
-      "releaseInfo": "1985",
-      "runtime": "58 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eKgglqwtzoZFcaOgZoyNdT6vVVq.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0198307",
