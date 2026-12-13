@@ -633,22 +633,6 @@
       "imdbRating": "5.1"
     },
     {
-      "id": "tt3458236",
-      "type": "movie",
-      "name": "Lambert & Stamp",
-      "poster": "https://image.tmdb.org/t/p/w780/e983eWlwSjTEMAPV8WboStCq34E.jpg",
-      "posterShape": "poster",
-      "description": "In this crazy, chaotic gospel of chance, aspiring filmmakers Chris Stamp and Kit Lambert set out to search for a subject for their underground movie, leading them to discover, mentor, and manage the iconic band the Who and create rock 'n' roll history.",
-      "releaseInfo": "2014",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Genres & Eras"
-      ],
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt2306745",
       "type": "movie",
       "name": "Sound City",

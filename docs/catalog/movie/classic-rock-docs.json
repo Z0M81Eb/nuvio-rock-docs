@@ -32,7 +32,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/jFG4BHWbkISWxK6zs3ionv06cgV.jpg",
-      "imdbRating": "7.2"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt40210973",
@@ -1853,23 +1853,6 @@
       "imdbRating": "5.0"
     },
     {
-      "id": "tt8080268",
-      "type": "movie",
-      "name": "Rock 'n' Roll Guns for Hire: The Story of the Sidemen",
-      "poster": "https://image.tmdb.org/t/p/w780/ojiAcFL5bZ4JypY8ATFjEqXqu3l.jpg",
-      "posterShape": "poster",
-      "description": "Film shining a spotlight on the untold story of The Sidemen, the musicians behind some of the greatest artists of all time. The Sidemen are the forgotten 'guns for hire' that changed musical history. Featuring interviews with Mick Jagger, Billy Joel and Keith Richards, this film takes viewers from the 1960s to today, via global stars such as Prince, David Bowie, The Rolling Stones and Beyoncé.",
-      "releaseInfo": "2017",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kXqRyVKID3EUKWNuBeOAQxxgUSV.jpg",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt4143508",
       "type": "series",
       "name": "Long Strange Trip",
@@ -2106,6 +2089,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt5465814",
+      "type": "movie",
+      "name": "Fats Domino and The Birth of Rock ‘n’ Roll",
+      "poster": "https://image.tmdb.org/t/p/w780/d5ZL7L56nSBLEXk9zuSODcSe4pj.jpg",
+      "posterShape": "poster",
+      "description": "One of the most popular rockers of the 1950s and early 60s, Fats Domino and his record sales were rivaled then only by Elvis Presley. With his boogie-woogie piano playing rooted in blues, rhythm & blues, and jazz, he became one of the inventors, along with Presley, Chuck Berry, Jerry Lee Lewis and Little Richard, of rock ‘n’ roll, a revolutionary genre that united young black and white audiences.",
+      "releaseInfo": "2016",
+      "runtime": "85 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mJkCcBlPXMBszbXWmVEhWXE0cdV.jpg",
+      "imdbRating": "5.0"
+    },
+    {
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
@@ -2121,6 +2121,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9zsPFvDFDfAGO4301T0zcWVTlOF.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt6583110",
+      "type": "movie",
+      "name": "Queen: From Rags to Rhapsody",
+      "poster": "https://image.tmdb.org/t/p/w780/tZ9XUiNSRp0i3F7a6T74t77sLzj.jpg",
+      "posterShape": "poster",
+      "description": "To mark the 40th anniversary of Bohemian Rhapsody, this documentary digs deep into archive to tell the story of Queen as it follows their journey from a struggling band gigging at pubs and colleges to the moment they captured the UK's hearts and minds with what was to become one of - if not the - greatest song of all time.  Queen's formative years have never been explored in such detail. With a wealth of unseen interviews, recently unearthed rushes of Queen's first ever video and outtakes from the recording sessions of Bohemian Rhapsody itself, this is the unique story of early Queen, told by the band themselves.  This documentary completes the final part of the trilogy alongside Days of Our Lives and Freddie Mercury: The Great Pretender.  It's simple. It's real. It's raw. It's what happened.",
+      "releaseInfo": "2015",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/q4ZbzmfzbLLQ79MpcCgpaWxGHgS.jpg",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt5172570",
@@ -2225,6 +2242,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt4384070",
+      "type": "movie",
+      "name": "Eric Clapton - Planes, Trains and Eric",
+      "poster": "https://image.tmdb.org/t/p/w780/mUw9v1XLa3ZDkVL9vkzbuNlWiwG.jpg",
+      "posterShape": "poster",
+      "description": "“Planes, Trains And Eric” follows Eric Clapton and his band on the Far and Middle Eastern leg of his 2014 World Tour. The film features 13 full length performances from the tour intercut with interviews with Eric Clapton and the band members, rehearsal and soundcheck footage, travel by trains and planes, presentations and “fly on the wall” filming of all the many aspects of being on the road with Eric Clapton.",
+      "releaseInfo": "2014",
+      "runtime": "155 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3tlj0qW1aEOkmPBRaWDkpqcMBUn.jpg",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt3966500",
       "type": "movie",
       "name": "Genesis: Together and Apart",
@@ -2291,6 +2325,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/okjr9ruKkneLG67e9pLnI3VcpUi.jpg",
       "imdbRating": "5.0"
+    },
+    {
+      "id": "tt3458236",
+      "type": "movie",
+      "name": "Lambert & Stamp",
+      "poster": "https://image.tmdb.org/t/p/w780/e983eWlwSjTEMAPV8WboStCq34E.jpg",
+      "posterShape": "poster",
+      "description": "The film narrates how aspiring filmmakers Chris Stamp and Kit Lambert, searching a subject for their underground movie, wound up discovering, mentoring and co-managing the English rock band the Who. The film includes never before seen footage of the band from Stamp's personal archive, including film from the 1966 Windsor festival, which was not known to exist.",
+      "releaseInfo": "2014",
+      "runtime": "120 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.3"
     },
     {
       "id": "tt3181314",
@@ -2530,23 +2580,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt1919404",
-      "type": "movie",
-      "name": "Produced by George Martin",
-      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
-      "posterShape": "poster",
-      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
-      "releaseInfo": "2012",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2596,23 +2629,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -2915,6 +2931,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rVFqKHyl6VgnOIhDqXlQhbsKSTe.jpg",
       "imdbRating": "6.4"
+    },
+    {
+      "id": "tt1236244",
+      "type": "movie",
+      "name": "Neil Young Trunk Show",
+      "poster": "https://image.tmdb.org/t/p/w780/gDXwULyr9TIpgjY26LCrycIEuOw.jpg",
+      "posterShape": "poster",
+      "description": "The second of Jonathan Demme's three Neil Young performance docs.",
+      "releaseInfo": "2009",
+      "runtime": "82 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "6.2"
     },
     {
       "id": "tt8269310",
@@ -3388,23 +3420,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt0321744",
-      "type": "movie",
-      "name": "Come Together: A Night for John Lennon's Words & Music",
-      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
-      "posterShape": "poster",
-      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
-      "releaseInfo": "2001",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt0281372",
       "type": "movie",
       "name": "Wingspan",
@@ -3669,22 +3684,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1ZpaNEBH41IPxBFH0sjpZOaIVkN.jpg",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",
@@ -4175,6 +4174,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5dJ8t6CljwZ1NUXwW1nsmEpMf8x.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0061149",
+      "type": "movie",
+      "name": "The Velvet Underground and Nico: A Symphony of Sound",
+      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
+      "posterShape": "poster",
+      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
+      "releaseInfo": "1966",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt0060167",
