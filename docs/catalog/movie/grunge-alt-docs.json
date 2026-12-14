@@ -388,23 +388,6 @@
       "imdbRating": "5.6"
     },
     {
-      "id": "tt6140044",
-      "type": "movie",
-      "name": "The American Epic Sessions",
-      "poster": "https://image.tmdb.org/t/p/w780/u7CJZMGlfSW60LhtJRPhumKTtsW.jpg",
-      "posterShape": "poster",
-      "description": "Jack White and T Bone Burnett invite today’s greatest artists to test their skills against the long-lost machine that recorded their musical idols and forebears. The producers have, over a decade rebuilt, a 1920s recording system, timed by a weight-driven system of clockwork gears. Stripped of the comforts and security of modern technology, Nas, Elton John, Alabama Shakes, Steve Martin Willie Nelson and Merle Haggard, are among the artists who have three minutes and one chance to get their music etched into a revolving wax disc, before the weight hits the floor. The results are career defining performances and the very definition of \"Lighting In A Bottle\".",
-      "releaseInfo": "2016",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ffcxmaxhEQkJ2YPqIF2TwNLHz5X.jpg",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt4229236",
       "type": "movie",
       "name": "Cobain: Montage of Heck",
@@ -757,6 +740,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zhDbSCUWnZ6BQAIY9deot2DArBw.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0391159",
+      "type": "movie",
+      "name": "Foo Fighters - Everywhere But Home",
+      "poster": "https://image.tmdb.org/t/p/w780/ti49R9ilSLEkgVYNuRieMs2yRfO.jpg",
+      "posterShape": "poster",
+      "description": "Foo Fighters have established themselves as a premier alternative rock band, offering a mixture of bittersweet harmonies and full-on rock anthems. Their formidable live act is second to none, and EVERYWHERE BUT HOME cements their reputation with a combination of stadium shows, festival appearances, and intimate acoustic performances. Endearing behind the scenes footage illustrates the goofy nature",
+      "releaseInfo": "2003",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9jeuUkHlGegwANusrPK9sofjlC0.jpg",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0304081",

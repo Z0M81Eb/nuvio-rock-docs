@@ -744,23 +744,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt3512486",
-      "type": "movie",
-      "name": "The Damned: Don't You Wish That We Were Dead",
-      "poster": "https://image.tmdb.org/t/p/w780/4rYaJzmX8AltVQLEfF7nEB1VcZB.jpg",
-      "posterShape": "poster",
-      "description": "From Lemmy filmmaker Wes Orshoski comes the story of the long-ignored pioneers of punk: The Damned, the first U.K. punks on wax and the first to cross the Atlantic. This authorized film includes appearances from Chrissie Hynde, Mick Jones (The Clash), Lemmy and members of Pink Floyd, Black Flag, GNR, the Sex Pistols, Blondie, Buzzcocks, and more. Shot around the globe over three years, the film charts the band's complex history and infighting, as it celebrated its 35th anniversary and found its estranged former members striking out on their own anniversary tour, while still others battle cancer.",
-      "releaseInfo": "2015",
-      "runtime": "107 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oGjAePO1ANqcrW44wQjG4dMQ0tr.jpg",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt3004624",
       "type": "movie",
       "name": "Life After Death from Above 1979",
@@ -961,6 +944,23 @@
       "imdbRating": "5.0"
     },
     {
+      "id": "tt2243163",
+      "type": "movie",
+      "name": "Bad Brains: A Band in DC",
+      "poster": "https://image.tmdb.org/t/p/w780/djgAaUNXmajvSEm2FXnlpq4ZraC.jpg",
+      "posterShape": "poster",
+      "description": "Bad Brains are one of the most important and influential American bands still working today. They melded punk and reggae into an innovative style that has yet to be copied. Their impact and influence can be heard in groups like Beastie Boys, No Doubt, Nirvana, Jane's Addiction and countless more. Despite the troubles of an eccentric front man they have stayed together for 30 years without ever reaching the level of success so many think they deserve. Using rare archival footage and original comic illustrations the film re-constructs Bad Brains' rich and complicated history.",
+      "releaseInfo": "2012",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lyQnsiycoPWQbh3BGG4qbH7LQ1M.jpg",
+      "imdbRating": "6.6"
+    },
+    {
       "id": "tt2210236",
       "type": "series",
       "name": "Punk Britannia",
@@ -1025,22 +1025,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt2005225",
-      "type": "movie",
-      "name": "From the Back of the Room",
-      "poster": "https://image.tmdb.org/t/p/w780/pMPM9rLaWWuNhYcF9zjgxg9COxh.jpg",
-      "posterShape": "poster",
-      "description": "Although it is often credited with spurring the \"third wave\" of feminism, Riot Grrrl seemed to many to be a blip in the media. Riot Grrrl paved the way for the more mainstream \"girl power\" phenomenon, but was ultimately forgotten until recently. This film tackles the past thirty years of female involvement in Do It Yourself music, and aims to give a more complete picture of how women have participated in the D.I.Y. community, and how it affects their daily lives.",
-      "releaseInfo": "2011",
-      "runtime": "105 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "imdbRating": "4.0"
-    },
-    {
       "id": "tt1398949",
       "type": "movie",
       "name": "Blank City",
@@ -1056,23 +1040,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/w2JSPj40o64vpoc7MqvLnDo7tY.jpg",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt1546381",
-      "type": "movie",
-      "name": "Color Me Obsessed: A Film About The Replacements",
-      "poster": "https://image.tmdb.org/t/p/w780/4XGaqMrrB2gU6CBcPF5zYrD7xOm.jpg",
-      "posterShape": "poster",
-      "description": "For some aging music fans and kids with a passion for musical history, The Replacements are rock and roll defined. Gorman Bechard's remarkable history of the 'Mats takes us from their first show as the Impediments to their 1991 onstage breakup in Chicago, and everywhere in between. Bechard bravely eschews including the band's music, photos, and live footage, instead relying solely on the fans: their well-kept memories, hilarious anecdotes, and differing points of views about the foursome's wildly varied discography and infamous antics.",
-      "releaseInfo": "2011",
-      "runtime": "123 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4w3LcSxjRuYk89F2w1MCTKTk2iG.jpg",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt5872466",
@@ -1222,22 +1189,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9H238fST6cNkq2y1oRRQrs2Igb1.jpg",
       "imdbRating": "6.1"
-    },
-    {
-      "id": "tt0853157",
-      "type": "movie",
-      "name": "The Upsetter: The Life and Music of Lee Scratch Perry",
-      "poster": "https://image.tmdb.org/t/p/w780/hDwOGxZ40R3UsUB5SoIHSuHAx5A.jpg",
-      "posterShape": "poster",
-      "description": "The Upsetter tells the fascinating story of Lee Scratch Perry a visionary musician and artist from poor rural Jamaica who journeyed to the big city of Kingston in the late 1950’s with dreams of making it in the burgeoning record industry. He burst upon the scene with a brand new sound, inventing a genre of music that would come to be called Reggae, discovering a young Bob Marley and gaining international recognition as a record producer and solo artist. Soon he was being called upon by artists as diverse as The Clash and Paul McCartney to provide his unique sound.",
-      "releaseInfo": "2008",
-      "runtime": "95 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "imdbRating": "6.5"
     },
     {
       "id": "tt1340142",
@@ -1566,6 +1517,22 @@
         "Punk"
       ],
       "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0379162",
+      "type": "movie",
+      "name": "Afro-Punk",
+      "poster": "https://image.tmdb.org/t/p/w780/43jWAoPMJAjV5sD4qaZGfT0IWRV.jpg",
+      "posterShape": "poster",
+      "description": "This film, which many may assume is a historical punk documentary, actually is an honest and needed treatment of race and identity. Punk and Hardcore music is simply the microcosm in which it is told. First time Director, James Spooner, in telling this story, has opened new dialogues on these crucial subject both intra and interracially. Many times funny, sometimes sobering, a wake up call to America. An examination of the duality of racial identity that DuBois called \"double consciousness.\" What could have been \"The Bad Brains Story\" is a story about kids, alienated by two cultures and two communities. Many of these punk and hardcore kids have never questioned their role in the punk scene or the black community until their interviews, and it's obvious as they struggle on camera to reconcile a fragmented self.",
+      "releaseInfo": "2003",
+      "runtime": "66 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "imdbRating": "5.6"
     },
     {
       "id": "tt0370694",
