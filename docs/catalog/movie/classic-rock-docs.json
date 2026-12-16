@@ -1583,6 +1583,23 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt7808498",
+      "type": "movie",
+      "name": "Creem: America's Only Rock 'n' Roll Magazine",
+      "poster": "https://image.tmdb.org/t/p/w780/1rRqgQTcUClCju0PdFqZmvA4ipd.jpg",
+      "posterShape": "poster",
+      "description": "Explores the seminal music magazine from its 1969 launch in Detroit to the untimely death of its publisher Barry Kramer in 1981.",
+      "releaseInfo": "2019",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/domE8foNaO1RJUPBVapkL9cF8DA.jpg",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt9144476",
       "type": "movie",
       "name": "David Bowie: Finding Fame",
@@ -1886,6 +1903,23 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt8705760",
+      "type": "movie",
+      "name": "Classic Albums: Carly Simon - No Secrets",
+      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
+      "posterShape": "poster",
+      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
+      "releaseInfo": "2017",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt6740234",
       "type": "series",
       "name": "Brian Johnson's A Life on the Road",
@@ -2087,6 +2121,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
       "imdbRating": "5.2"
+    },
+    {
+      "id": "tt5465814",
+      "type": "movie",
+      "name": "Fats Domino and The Birth of Rock ‘n’ Roll",
+      "poster": "https://image.tmdb.org/t/p/w780/d5ZL7L56nSBLEXk9zuSODcSe4pj.jpg",
+      "posterShape": "poster",
+      "description": "One of the most popular rockers of the 1950s and early 60s, Fats Domino and his record sales were rivaled then only by Elvis Presley. With his boogie-woogie piano playing rooted in blues, rhythm & blues, and jazz, he became one of the inventors, along with Presley, Chuck Berry, Jerry Lee Lewis and Little Richard, of rock ‘n’ roll, a revolutionary genre that united young black and white audiences.",
+      "releaseInfo": "2016",
+      "runtime": "85 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mJkCcBlPXMBszbXWmVEhWXE0cdV.jpg",
+      "imdbRating": "5.0"
     },
     {
       "id": "tt3807496",
@@ -2597,23 +2648,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/X6Wyvgf2TiL5yuWLdusdySh4CA.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
-    },
-    {
       "id": "tt10085000",
       "type": "movie",
       "name": "Romantic Warriors II: A Progressive Music Saga About Rock in Opposition",
@@ -2914,6 +2948,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rVFqKHyl6VgnOIhDqXlQhbsKSTe.jpg",
       "imdbRating": "6.4"
+    },
+    {
+      "id": "tt1236244",
+      "type": "movie",
+      "name": "Neil Young Trunk Show",
+      "poster": "https://image.tmdb.org/t/p/w780/gDXwULyr9TIpgjY26LCrycIEuOw.jpg",
+      "posterShape": "poster",
+      "description": "The second of Jonathan Demme's three Neil Young performance docs.",
+      "releaseInfo": "2009",
+      "runtime": "82 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "6.2"
     },
     {
       "id": "tt8269310",
@@ -3337,22 +3387,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt0237343",
-      "type": "movie",
-      "name": "It's Black Entertainment",
-      "poster": "https://image.tmdb.org/t/p/w780/7PhMfopjGaVcTDbNUM7F86o1fsr.jpg",
-      "posterShape": "poster",
-      "description": "A star-studded tribute (from the creators of That's Entertainment) to the contributions of Afro-Americans in film over the last century. Vanessa Williams traces the struggles and triumphs of the superstars of music and film. Among the many artists featured are: Whitney Houston, Ella Fitzgerald, Sammy Davis Jr., Diana Ross, Michael Jackson, Cab Calloway, Bill \"Bojangles\" Robinson, Ella Fitzgerald, and Little Richard, Also included are today's contemporary superstars: Snoop Dogg, Ice T, Quincy Jones, Spike Lee, Russell Simmons, and many, more! 80 minutes plus DVD bonus features.",
-      "releaseInfo": "2002",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt0829122",
       "type": "movie",
       "name": "Elton John - Goodbye Yellow Brick Road",
@@ -3368,23 +3402,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3X3Jxt2KGsfT0YmEPtmlSX9pBes.jpg",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0321744",
-      "type": "movie",
-      "name": "Come Together: A Night for John Lennon's Words & Music",
-      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
-      "posterShape": "poster",
-      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
-      "releaseInfo": "2001",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
-      "imdbRating": "6.5"
     },
     {
       "id": "tt0281372",
@@ -4073,6 +4090,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
       "imdbRating": "5.9"
+    },
+    {
+      "id": "tt0498719",
+      "type": "movie",
+      "name": "Sweet Toronto",
+      "poster": "https://image.tmdb.org/t/p/w780/dBlzEoVH7AvOOiinZ96t0jGnrJh.jpg",
+      "posterShape": "poster",
+      "description": "Sweet Toronto is a documentary by D.A. Pennebaker of the Toronto Rock and Roll Revival, a one day festival held September 13, 1969 at Varsity Stadium on the campus of the University of Toronto and attended by some 20,000 people. John Lennon played as part of the Plastic Ono Band, whose members also included Yoko Ono, Klaus Voorman, Alan White, and Eric Clapton. The video also features a selection of other acts: Jerry Lee Lewis, Little Richard, and Bo Diddley.",
+      "releaseInfo": "1971",
+      "runtime": "51 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vwRPX2hje8xfeDz1xpVkOgU4Gof.jpg",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt0067275",

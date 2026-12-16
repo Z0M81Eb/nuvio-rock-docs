@@ -944,23 +944,6 @@
       "imdbRating": "5.0"
     },
     {
-      "id": "tt2243163",
-      "type": "movie",
-      "name": "Bad Brains: A Band in DC",
-      "poster": "https://image.tmdb.org/t/p/w780/djgAaUNXmajvSEm2FXnlpq4ZraC.jpg",
-      "posterShape": "poster",
-      "description": "Bad Brains are one of the most important and influential American bands still working today. They melded punk and reggae into an innovative style that has yet to be copied. Their impact and influence can be heard in groups like Beastie Boys, No Doubt, Nirvana, Jane's Addiction and countless more. Despite the troubles of an eccentric front man they have stayed together for 30 years without ever reaching the level of success so many think they deserve. Using rare archival footage and original comic illustrations the film re-constructs Bad Brains' rich and complicated history.",
-      "releaseInfo": "2012",
-      "runtime": "104 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lyQnsiycoPWQbh3BGG4qbH7LQ1M.jpg",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt2210236",
       "type": "series",
       "name": "Punk Britannia",
@@ -1006,23 +989,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/bX4j8F1uGnKttKLM7zKmWr2C64F.jpg",
       "imdbRating": "6.1"
-    },
-    {
-      "id": "tt2015298",
-      "type": "movie",
-      "name": "Autoluminescent: Rowland S. Howard",
-      "poster": "https://image.tmdb.org/t/p/w780/rrkT2XFLZZe8fO8Xdlcpbl1znGJ.jpg",
-      "posterShape": "poster",
-      "description": "From myth to legend Rowland Howard appeared on the early Melbourne punk scene like a phantom out of Kafkaesque Prague or Bram Stoker’s Dracula. A beautifully gaunt and gothic aristocrat, the unique distinctive fury of his guitar style shot him directly into the imagination of a generation. He was impeccable, the austerity of his artistry embodied in his finely wrought form, his obscure tastes and his intelligently wry wit. He radiated a searing personal integrity that never seemed to tarnish. Despite the trials and tribulations of his career, in an age of makeover and reinvention, Rowland Howard never ‘sold out’. With recent and moving interviews, archival interviews and other fascinating and original footage, AUTOLUMINESCENT traces the life of Rowland S Howard. Capturing moments with the man himself and intimate missives from those who knew him behind closed doors; words and images etch light into what has always been the mysterious dark.",
-      "releaseInfo": "2011",
-      "runtime": "110 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3LGfbbyMgoFVu3YCAdvPlpKZTEN.jpg",
-      "imdbRating": "7.5"
     },
     {
       "id": "tt1398949",
@@ -1236,7 +1202,7 @@
         "Punk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xOogAfICU29sbTWvY2KtEHGjjFK.jpg",
-      "imdbRating": "7.2"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt0831363",
