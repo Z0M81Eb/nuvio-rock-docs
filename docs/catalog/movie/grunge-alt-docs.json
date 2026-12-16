@@ -891,6 +891,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eAyVDKMf8Gg2DWLqpzrVxgrrQ0s.jpg",
       "imdbRating": "6.0"
+    },
+    {
+      "id": "tt0156171",
+      "type": "movie",
+      "name": "The Smashing Pumpkins: Vieuphoria",
+      "poster": "https://image.tmdb.org/t/p/w780/e67yeLCewC5NvCncB0UW14prIOa.jpg",
+      "posterShape": "poster",
+      "description": "The video consists of various Smashing Pumpkins performances, mostly from the Siamese Dream tour, interspersed with comedy bits (including \"Meet the Frogs\"), interviews, featurettes, and other short videos.",
+      "releaseInfo": "1994",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/A1ktjyDZsCo66mkUfsili7wZbrk.jpg",
+      "imdbRating": "8.5"
     }
   ]
 }

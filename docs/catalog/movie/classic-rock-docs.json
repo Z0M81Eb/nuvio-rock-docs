@@ -234,7 +234,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/pV3BtaHjZjwFa22rS5jYW9kntS8.jpg",
-      "imdbRating": "6.6"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt34280353",
@@ -1583,23 +1583,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt7808498",
-      "type": "movie",
-      "name": "Creem: America's Only Rock 'n' Roll Magazine",
-      "poster": "https://image.tmdb.org/t/p/w780/1rRqgQTcUClCju0PdFqZmvA4ipd.jpg",
-      "posterShape": "poster",
-      "description": "Explores the seminal music magazine from its 1969 launch in Detroit to the untimely death of its publisher Barry Kramer in 1981.",
-      "releaseInfo": "2019",
-      "runtime": "75 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/domE8foNaO1RJUPBVapkL9cF8DA.jpg",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt9144476",
       "type": "movie",
       "name": "David Bowie: Finding Fame",
@@ -1718,6 +1701,23 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt8235056",
+      "type": "movie",
+      "name": "Steven Tyler: Out on a Limb",
+      "poster": "https://image.tmdb.org/t/p/w780/oUpLs1trmjU3iPY5VmVzLaXXFWT.jpg",
+      "posterShape": "poster",
+      "description": "Intimate portrait of rock icon Steven Tyler performing his first ever solo material as he searches for personal and creative fulfillment.",
+      "releaseInfo": "2018",
+      "runtime": "95 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uCotmnomedZ75Qrz8K6mTxF5x5j.jpg",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt8264268",
       "type": "movie",
       "name": "Elton John: I'm Still Standing - A Grammy Salute",
@@ -1767,6 +1767,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hGOzmChV7cq4q7HdDtJOJCJj86B.jpg",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt7586752",
+      "type": "movie",
+      "name": "Tower of Song: A Memorial Tribute to Leonard Cohen",
+      "poster": "https://image.tmdb.org/t/p/w780/oRmEcpFZHZTt6yqUoNQUEagDRYC.jpg",
+      "posterShape": "poster",
+      "description": "A star-studded musical celebration in tribute to Leonard Cohen—the Montreal-born writer, composer, performer and man of letters—that took place in November 2017 at the Bell Centre.",
+      "releaseInfo": "2018",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3ZbJ4wsgHvooDxHUmhhMuaZCLk0.jpg",
+      "imdbRating": "10.0"
     },
     {
       "id": "tt8267204",
@@ -2104,23 +2121,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/upqSM1JgV8PifjIYI6RbMCCMOEd.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt5191938",
-      "type": "movie",
-      "name": "Sidemen: Long Road To Glory",
-      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
-      "posterShape": "poster",
-      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
-      "releaseInfo": "2016",
-      "runtime": "77 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
-      "imdbRating": "5.2"
     },
     {
       "id": "tt5465814",
@@ -2933,6 +2933,22 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt1515155",
+      "type": "movie",
+      "name": "How the Beatles Rocked the Kremlin",
+      "poster": "https://image.tmdb.org/t/p/w780/duBUDfixQY4FwMzqCLSWIKpevKt.jpg",
+      "posterShape": "poster",
+      "description": "In August 1962, director Leslie Woodhead made a two-minute film in Liverpool's Cavern Club with a raw and unrecorded group of rockers called the Beatles. He arranged their first live TV appearances on a local show in Manchester and watched as the Fab Four phenomenon swept the world.  Twenty-five years later while making films in Russia, Woodhead became aware of how, even though they were never able to play in the Soviet Union, the Beatles' legend had soaked into the lives of a generation of kids. This film meets the Soviet Beatles generation and hears their stories about how the Fab Four changed their lives, including Putin's deputy premier Sergei Ivanov, who explains how the Beatles helped him learn English and showed him another life. (Storyville)",
+      "releaseInfo": "2009",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "6.5"
+    },
+    {
       "id": "tt1512238",
       "type": "movie",
       "name": "The Beatles on Record",
@@ -3200,23 +3216,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0994889",
-      "type": "movie",
-      "name": "Paul McCartney: The Space Within Us",
-      "poster": "https://image.tmdb.org/t/p/w780/lsHJay0gea7zEb22oC8CqPnAyaG.jpg",
-      "posterShape": "poster",
-      "description": "In 2005, rock legend Paul McCartney crossed America with his record-breaking, sold-out US tour. Better than a front-row seat, this feature-length concert film takes viewers onto this stage and beyond, capturing Paul's out-of-this-world performance.",
-      "releaseInfo": "2006",
-      "runtime": "115 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zcepmiDZUrAQA3KkCe6gDdDaKls.jpg",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt0800081",
       "type": "movie",
       "name": "I Trust You to Kill Me",
@@ -3385,6 +3384,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cceYdNDXpoOm6RgNooTUnl7EuDb.jpg",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0237343",
+      "type": "movie",
+      "name": "It's Black Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w780/7PhMfopjGaVcTDbNUM7F86o1fsr.jpg",
+      "posterShape": "poster",
+      "description": "A star-studded tribute (from the creators of That's Entertainment) to the contributions of Afro-Americans in film over the last century. Vanessa Williams traces the struggles and triumphs of the superstars of music and film. Among the many artists featured are: Whitney Houston, Ella Fitzgerald, Sammy Davis Jr., Diana Ross, Michael Jackson, Cab Calloway, Bill \"Bojangles\" Robinson, Ella Fitzgerald, and Little Richard, Also included are today's contemporary superstars: Snoop Dogg, Ice T, Quincy Jones, Spike Lee, Russell Simmons, and many, more! 80 minutes plus DVD bonus features.",
+      "releaseInfo": "2002",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.7"
     },
     {
       "id": "tt0829122",
@@ -3559,7 +3574,7 @@
       "name": "Elton John: Tantrums & Tiaras",
       "poster": "https://image.tmdb.org/t/p/w780/e377HQKpgrO42fbGloqkhDMyTk3.jpg",
       "posterShape": "poster",
-      "description": "Unprecedented access into one of the world's greatest musical talents and his larger than life lifestyle: Elton John. With frank, funny, and touching filmmaking, this documentary is a fascinating and honest look at the complex character of a modern day composer and performing artist.",
+      "description": "Unprecedented access into one of the world’s greatest musical talents and his larger than life lifestyle: Elton John. With frank, funny, and touching filmmaking, this documentary is a fascinating and honest look at the complex character of a modern day composer and performing artist.",
       "releaseInfo": "1997",
       "runtime": "74 min",
       "genres": [
@@ -3736,6 +3751,23 @@
       "imdbRating": "8.6"
     },
     {
+      "id": "tt0364012",
+      "type": "movie",
+      "name": "Lou Reed and John Cale: Songs for Drella",
+      "poster": "https://image.tmdb.org/t/p/w780/advdrJTZTmK3qBwfv8MDBVPqsDx.jpg",
+      "posterShape": "poster",
+      "description": "Songs for Drella is a concept album by Lou Reed and John Cale, both formerly of The Velvet Underground, and is dedicated to the memory of Andy Warhol, their mentor, who had died unexpectedly in 1987. Drella was a nickname for Warhol coined by Warhol Superstar Ondine, a contraction of Dracula and Cinderella, used by Warhol's crowd. The song cycle focuses on Warhol's interpersonal relations and experiences, with songs falling roughly into three categories: Warhol's first-person perspective (which makes up the vast majority of the album), third-person narratives chronicling events and affairs, and first-person commentaries on Warhol by Reed and Cale themselves. The songs on the album are, to some extent, in chronological order.",
+      "releaseInfo": "1990",
+      "runtime": "57 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lpBOK5uVA3ptoeXcV8Zz4LCpxec.jpg",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt0094743",
       "type": "movie",
       "name": "Tom Waits: Big Time",
@@ -3787,6 +3819,23 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt0381210",
+      "type": "movie",
+      "name": "David Bowie: Glass Spider",
+      "poster": "https://image.tmdb.org/t/p/w780/fnE8y3lwNVMKfkq4WOsvERZW8Mg.jpg",
+      "posterShape": "poster",
+      "description": "A chronicle of the eight shows held by the British singer David Bowie at the Sydney Entertainment Centre, Australia, in November 1987, during the Glass Spider Tour, in promotion of his album Never Let Me Down.",
+      "releaseInfo": "1988",
+      "runtime": "105 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fVQkuIDJ1mr3ZWzJ8a2JyDctEUV.jpg",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tt0092758",
       "type": "movie",
       "name": "Chuck Berry: Hail! Hail! Rock 'n' Roll",
@@ -3834,6 +3883,7 @@
         "Music",
         "Classic Rock"
       ],
+      "background": "https://image.tmdb.org/t/p/w1280/xqAtUKnLW1bi5a6vuOHQr2ObRDS.jpg",
       "imdbRating": "5.2"
     },
     {
@@ -4090,23 +4140,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
       "imdbRating": "5.9"
-    },
-    {
-      "id": "tt0498719",
-      "type": "movie",
-      "name": "Sweet Toronto",
-      "poster": "https://image.tmdb.org/t/p/w780/dBlzEoVH7AvOOiinZ96t0jGnrJh.jpg",
-      "posterShape": "poster",
-      "description": "Sweet Toronto is a documentary by D.A. Pennebaker of the Toronto Rock and Roll Revival, a one day festival held September 13, 1969 at Varsity Stadium on the campus of the University of Toronto and attended by some 20,000 people. John Lennon played as part of the Plastic Ono Band, whose members also included Yoko Ono, Klaus Voorman, Alan White, and Eric Clapton. The video also features a selection of other acts: Jerry Lee Lewis, Little Richard, and Bo Diddley.",
-      "releaseInfo": "1971",
-      "runtime": "51 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vwRPX2hje8xfeDz1xpVkOgU4Gof.jpg",
-      "imdbRating": "7.1"
     },
     {
       "id": "tt0067275",
