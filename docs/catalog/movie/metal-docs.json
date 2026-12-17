@@ -973,23 +973,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt0350815",
-      "type": "movie",
-      "name": "Slipknot: Disasterpieces",
-      "poster": "https://image.tmdb.org/t/p/w780/chcZTl6Mjgusu1WdQOnFFXpdN7V.jpg",
-      "posterShape": "poster",
-      "description": "Slipknot performs live at the London Arena, summer 2002, in support of their Iowa album.",
-      "releaseInfo": "2002",
-      "runtime": "100 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/YKTmryB8Fd6BT7zpq8nh66S3mr.jpg",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt0280898",
       "type": "movie",
       "name": "Iron Maiden: Rock In Rio",
