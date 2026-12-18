@@ -487,6 +487,23 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt4267610",
+      "type": "movie",
+      "name": "Slash: Raised On the Sunset Strip",
+      "poster": "https://image.tmdb.org/t/p/w780/6pjg3Pp4PZnzCslAZhBgtPsZ05l.jpg",
+      "posterShape": "poster",
+      "description": "A Directv and Guitar Center documentary highlighting the iconic rock guitarist, Slash. Featuring interviews with Dave Grohl, Joe Perry, Alice Cooper, Duff Mckagan, Nikki Sixx, and many more...",
+      "releaseInfo": "2014",
+      "runtime": "71 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bWtYJ1Z8bHmjMt2uezuL8Bj748R.jpg",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt4035798",
       "type": "movie",
       "name": "Made in Japan: The Rise of Deep Purple Mk II",
@@ -623,7 +640,7 @@
       "id": "tt2179073",
       "type": "movie",
       "name": "Hello Quo",
-      "poster": "https://image.tmdb.org/t/p/w780/lGzyjk3CvHRGEBbadQR8TJFSXLl.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/kEZ9qN9nNxjENE5C9jfg67WZHbL.jpg",
       "posterShape": "poster",
       "description": "Collecting hours of previously unseen footage and classic live material with full exclusive access to all band members this is the definitive story of a band that has done and seen it all. As well as full access to the band, Hello Quo! Also features input from a host of the biggest names in rock including: Brian May of Queen, Joe Elliott of Def Leppard, Thin Lizzy, Buzzcocks, Slade, Paul Weller, Sir Cliff Richard and Midge Ure. The documentary also exclusively features the moment when the original line up of the band met again for the first time in over 30 years. A truly poignant reunion, after years of legal wrangling, saw the band clear the air but also plug in and play together once again... This Access All Areas Collector s Edition includes 3 hours of astonishing never seen before Quo footage!",
       "releaseInfo": "2012",
@@ -893,7 +910,7 @@
       "id": "tt0780524",
       "type": "movie",
       "name": "Get Thrashed",
-      "poster": "https://image.tmdb.org/t/p/w780/hl3c0l9jeEe6hZSZOG4mBaXPk8T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/gaG94vdcyRQOgF2JhFoHuWedTE3.jpg",
       "posterShape": "poster",
       "description": "Get Thrashed traces the rise, fall and impact of thrash metal; from its early years, through its influence on grunge, nu metal and today's heavy metal scene. It is the story of the heaviest, hardest music of the 80s and early 90s as told by the bands who lived it, the fans and bands that grew up on it and by the artists that carry the \"thrash metal\" flag today.",
       "releaseInfo": "2006",
