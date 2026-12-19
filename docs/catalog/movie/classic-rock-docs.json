@@ -4,7 +4,7 @@
       "id": "tt40851760",
       "type": "movie",
       "name": "McCartney: The Hunt for the Lost Bass",
-      "poster": "https://image.tmdb.org/t/p/w780/uC6Zx4uy4C4eGcrJZk7iN34G8Uv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/sELbAQRd3hkZzGTqqXddLARXCJl.jpg",
       "posterShape": "poster",
       "description": "For over fifty years, the disappearance of Paul McCartney’s original Höfner bass has been one of rock ‘n’ roll’s enduring mysteries. The Hunt for the Lost Bass tells the extraordinary story of this iconic instrument, and the fan powered quest to find it.",
       "releaseInfo": "2026",
@@ -38,7 +38,7 @@
       "id": "tt40210973",
       "type": "movie",
       "name": "Gregg Allman: The Music of My Soul",
-      "poster": "https://image.tmdb.org/t/p/w780/ayshNAjQqvWVv15THBiA74S9LL2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/l4gVDiwzpg2GlApqqQkhVgmptEk.jpg",
       "posterShape": "poster",
       "description": "This visionary music documentary traces the turbulent, transcendent life of Gregg Allman — from a childhood ruptured by his father’s murder to the soulful emergence that reshaped American music. Through archival recordings, candid interviews, and electric performances, the film follows Gregg’s musical awakening amid the blues he worshipped, the creation of the Allman Brothers Band with his brother.",
       "releaseInfo": "2026",
@@ -404,23 +404,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/pjiSDvCYg0QjOy7Eh3DPKOyGMh0.jpg",
       "imdbRating": "6.0"
-    },
-    {
-      "id": "tt30973483",
-      "type": "movie",
-      "name": "Queen Rock Montreal",
-      "poster": "https://image.tmdb.org/t/p/w780/8IZOtAvF9lxLh25FNeJZxw94oD1.jpg",
-      "posterShape": "poster",
-      "description": "The iconic rock band Queen performs their best hits like \"We Will Rock You, \" \"Somebody To Love, \" and \"Bohemian Rhapsody\" in an unforgettable live concert.",
-      "releaseInfo": "2024",
-      "runtime": "95 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dCDAHct2uYXXzpmM3cIaRo6juEJ.jpg",
-      "imdbRating": "8.4"
     },
     {
       "id": "tt27696645",
@@ -897,7 +880,7 @@
       "id": "tt19365078",
       "type": "movie",
       "name": "Bruce Springsteen & The E Street Band: The Legendary 1979 No Nukes Concerts",
-      "poster": "https://image.tmdb.org/t/p/w780/g11LGBKupwduatOjdBqODIdU9Ay.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/8gxrrK3aMdH7NMbdAqS6HKHkeo3.jpg",
       "posterShape": "poster",
       "description": "“The Legendary 1979 No Nukes Concerts,” a Bruce Springsteen and The E Street Band film featuring ten never-before released performances from the Madison Square Garden MUSE benefit concerts, and full footage of the band’s entire setlist, will be released worldwide for the first time. Edited by Bruce’s longtime collaborator Thom Zimny from the original 16mm film alongside remixed audio from Bob Clearmountain, “The Legendary 1979 No Nukes Concerts” represent the highest quality and best recorded Bruce performances from an explosive, ascendant and rarely-filmed era of the E Street Band.A composite of two performances captured during the multi-day ‘No Nukes’ concerts, the film packs the intensity of a marathon show into a crackling 90 minute run-time.",
       "releaseInfo": "2021",
@@ -914,7 +897,7 @@
       "id": "tt14030266",
       "type": "movie",
       "name": "Tom Petty, Somewhere You Feel Free",
-      "poster": "https://image.tmdb.org/t/p/w780/orNWDuMBq7w4zIFX2dnqCmHL0W2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/q3sqKCDzDzJahtBSw213w5CWvY2.jpg",
       "posterShape": "poster",
       "description": "Drawn from a newly discovered archive of 16mm film showing Tom Petty at work on his 1994 record Wildflowers, considered by many including Rolling Stone to be his greatest album ever, Somewhere You Feel Free is an intimate view of a musical icon.",
       "releaseInfo": "2021",
@@ -1317,7 +1300,7 @@
       "id": "tt11464046",
       "type": "movie",
       "name": "Days of Rage: The Rolling Stones' Road to Altamont",
-      "poster": "https://image.tmdb.org/t/p/w780/jwnTkfu9GPS9bUnkG92OZHhuE4D.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/qRuvDbTgDduFneRrtA9OaKhrzja.jpg",
       "posterShape": "poster",
       "description": "The decade that began with peace and love was shattered in the late 1960s amidst riots, assassinations and a war that wouldn't end. The Rolling Stones became the voice of this new era, which came to a horrific end at the Altamont festival.",
       "releaseInfo": "2020",
@@ -1886,23 +1869,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt8705760",
-      "type": "movie",
-      "name": "Classic Albums: Carly Simon - No Secrets",
-      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
-      "posterShape": "poster",
-      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
-      "releaseInfo": "2017",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt6740234",
       "type": "series",
       "name": "Brian Johnson's A Life on the Road",
@@ -2109,7 +2075,7 @@
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
-      "poster": "https://image.tmdb.org/t/p/w780/tMOYjVeAAafABdUT03S3rnD5ig6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/iUrtNVyFxw3GkoQDHXOkTkFROZz.jpg",
       "posterShape": "poster",
       "description": "The history of legendary rock band Chicago is chronicled from their inception in 1967 all the way to the present.",
       "releaseInfo": "2016",
@@ -3285,23 +3251,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt0413108",
-      "type": "movie",
-      "name": "Peter Gabriel: Growing Up Live",
-      "poster": "https://image.tmdb.org/t/p/w780/tNxG9lyy0AW5NMCNsGQ18CCawlD.jpg",
-      "posterShape": "poster",
-      "description": "Peter Gabriel: Growing Up Live presents the complete 2003 Milan concert from Peter Gabriel's tour based around the album Up, featuring 17 tracks across 134 minutes. Literally central to a memorable show is a revolving stage that sees Gabriel going for a cycle ride in an exuberant \"Solsbury Hill,\" performing \"Growing Up\" inside a Zorb ball, and delivering a gravity-defying sky walk in \"Downside Up\" with daughter Melanie. Accompanied by regular sidemen David Rhodes (guitar) and Tony Levin (bass), Gabriel is joined by the legendary Blind Boys of Alabama for the spine-tingling \"Sky Blue,\" throughout mixing recent tracks like the abrasive \"Darkness\" and \"The Barry Williams Show\" with established crowd pleasers such as \"Red Rain,\" \"In Your Eyes,\" and \"Sledgehammer.",
-      "releaseInfo": "2003",
-      "runtime": "134 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ybOvQDqcZPsHHkn3ywGiWnzIOrZ.jpg",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt0390441",
       "type": "movie",
       "name": "Rush in Rio",
@@ -3370,6 +3319,23 @@
       "imdbRating": "6.9"
     },
     {
+      "id": "tt0321744",
+      "type": "movie",
+      "name": "Come Together: A Night for John Lennon's Words & Music",
+      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
+      "posterShape": "poster",
+      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
+      "releaseInfo": "2001",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
+      "imdbRating": "6.5"
+    },
+    {
       "id": "tt0281372",
       "type": "movie",
       "name": "Wingspan",
@@ -3385,22 +3351,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/fz4kae4b8pClilyKkZcq3cGDD7B.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0444753",
-      "type": "movie",
-      "name": "An All-Star Tribute to Joni Mitchell",
-      "poster": "https://image.tmdb.org/t/p/w780/nIQjkWhSHkIYiLpNQXFnwkhmdlY.jpg",
-      "posterShape": "poster",
-      "description": "Joni attended as various musicians paid tribute to her and her music. Among the performers were Cyndi Lauper, James Taylor, Cassandra Wilson, Richard Thompson, Shawn Colvin and Elton John. Joni also performed accompanied by a full orchestra.",
-      "releaseInfo": "2000",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0243925",
@@ -3484,6 +3434,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt0180965",
+      "type": "movie",
+      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
+      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
+      "posterShape": "poster",
+      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
+      "releaseInfo": "1997",
+      "runtime": "120 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0310013",
@@ -3669,6 +3636,22 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3699,22 +3682,6 @@
         "Classic Rock"
       ],
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0268765",
-      "type": "movie",
-      "name": "Yardbirds",
-      "poster": "https://image.tmdb.org/t/p/w780/mU26Hqa08oQDDeXMYtoRzDxnQO7.jpg",
-      "posterShape": "poster",
-      "description": "With Eric Clapton, Jeff Beck, and Jimmy Page as successive lead guitarists, The Yardbirds were one of rock's greatest bands. Kicking into high gear in 1964 behind Eric Clapton's blistering lead guitar, the led the British blues revival, becoming the prototype for late-'60s psychedelia. When Clapton left, soon joining John Mayall's Bluesbreakers, Jeff Beck stepped in. Then Jimmy Page joined, and he and Beck shared lead guitar in what was potentially the best rock band in the world. When Beck departed in 1966 (forming the Jeff Beck Group the following year), Page took the band into a heavier, more experimental direction that eventually became the genesis of Led Zeppelin. In this definitive documentary, the band performs all their classic tracks, and the members recall the explosive beginning of rock's second wave--when they were the most blues-wailing band in the land.",
-      "releaseInfo": "1992",
-      "runtime": "52 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0101945",
@@ -3783,6 +3750,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uwNyHyxfk1a8hfw58I3MFCB4ya1.jpg",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0819672",
+      "type": "movie",
+      "name": "Songs from the Life of Leonard Cohen",
+      "poster": "https://image.tmdb.org/t/p/w780/qESfN99HATzHhrNehnQJGPq9QAG.jpg",
+      "posterShape": "poster",
+      "description": "Portrait of Canadian singer, songwriter, poet and novelist Leonard Cohen, recorded in 1988. Featuring interviews, archive film and live performances from London, Paris, Athens and New York.",
+      "releaseInfo": "1988",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.2"
     },
     {
       "id": "tt0381210",
@@ -4040,6 +4023,22 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt0191483",
+      "type": "movie",
+      "name": "Sound of the City: London 1964-73",
+      "poster": "https://image.tmdb.org/t/p/w780/5CXV3baWa6ZpGrRsLxmUMIxratx.jpg",
+      "posterShape": "poster",
+      "description": "Vintage film footage from the hey-day of the London's rock and roll scene. Interviews with rock artists and London's hippies and flower children.",
+      "releaseInfo": "1973",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt0167923",
       "type": "movie",
       "name": "Elvis - Aloha from Hawaii",
@@ -4108,6 +4107,23 @@
       "imdbRating": "5.9"
     },
     {
+      "id": "tt0067275",
+      "type": "movie",
+      "name": "Joe Cocker: Mad Dogs & Englishmen",
+      "poster": "https://image.tmdb.org/t/p/w780/mV0CSLNLQNhP4QU99JTbSi21kXB.jpg",
+      "posterShape": "poster",
+      "description": "\"Joe Cocker - the Rotating Rocker - and his 42 member communal touring company Mad Dogs & Englishmen with the Master of Space and Time Leon Russell - see them perform in the pleasure palaces of America - it's a moving picture\" says the classic film poster.  See this spectacular rock 'n' roll tour documentary and get a dramatic visual record that captures the spirit of the hippie era with mind-blowing performances, crazy backstage footage, and spaced-out interviews. Supporting cast includes Claudia Lennear, Rita Coolidge, Sherman Jones reciting \"Face on the Barroom Floor,\" and Canina the dog.",
+      "releaseInfo": "1971",
+      "runtime": "117 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/deRmanOSVBImDicIVqNGtzU85wN.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0065687",
       "type": "movie",
       "name": "Elvis: That's the Way It Is",
@@ -4174,23 +4190,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5dJ8t6CljwZ1NUXwW1nsmEpMf8x.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0061149",
-      "type": "movie",
-      "name": "The Velvet Underground and Nico: A Symphony of Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
-      "posterShape": "poster",
-      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
-      "releaseInfo": "1966",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt0060167",

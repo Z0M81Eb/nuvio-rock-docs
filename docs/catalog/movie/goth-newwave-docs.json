@@ -275,7 +275,7 @@
       "id": "tt11023922",
       "type": "movie",
       "name": "Spirits in the Forest",
-      "poster": "https://image.tmdb.org/t/p/w780/b5TxqFcqQ6eyAOp4i3hgUY2BLiY.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/idexLoYTFrxL4Kdpmj3aFIujA7q.jpg",
       "posterShape": "poster",
       "description": "A look at Depeche Mode's final moments of their 2017 Global Spirit Tour, featuring intimate stories from select fans.",
       "releaseInfo": "2019",
@@ -340,23 +340,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt6794466",
-      "type": "movie",
-      "name": "The Public Image Is Rotten",
-      "poster": "https://image.tmdb.org/t/p/w780/9uhE8hoyTjjkyq4vwsSbMdwbUuS.jpg",
-      "posterShape": "poster",
-      "description": "British rock icon John Lydon and fellow bandmates recall the years they spent performing as Public Image Ltd.",
-      "releaseInfo": "2017",
-      "runtime": "103 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gdfdDdng5eT5UhgoiVbDbmStcuz.jpg",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt5847760",
       "type": "movie",
       "name": "Liberation Day",
@@ -411,7 +394,7 @@
       "id": "tt2920540",
       "type": "movie",
       "name": "20,000 Days on Earth",
-      "poster": "https://image.tmdb.org/t/p/w780/pUmYsh07P2Bq6ip2RZmOq6mr2vF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/k6nawI9jKKgTKIdDmCxFcPPUyzO.jpg",
       "posterShape": "poster",
       "description": "A semi-fictionalized documentary about a day in the life of Australian musician Nick Cave's persona.",
       "releaseInfo": "2014",
@@ -421,7 +404,7 @@
         "Music",
         "Goth, New Wave & Industrial"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vHRbyJFN2bgFsMeVJVJdvQwmyB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/JkK2tUEARPYZm8sWC1XajTiqk7.jpg",
       "imdbRating": "7.1"
     },
     {

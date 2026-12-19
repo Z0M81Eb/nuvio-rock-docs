@@ -487,23 +487,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt4267610",
-      "type": "movie",
-      "name": "Slash: Raised On the Sunset Strip",
-      "poster": "https://image.tmdb.org/t/p/w780/6pjg3Pp4PZnzCslAZhBgtPsZ05l.jpg",
-      "posterShape": "poster",
-      "description": "A Directv and Guitar Center documentary highlighting the iconic rock guitarist, Slash. Featuring interviews with Dave Grohl, Joe Perry, Alice Cooper, Duff Mckagan, Nikki Sixx, and many more...",
-      "releaseInfo": "2014",
-      "runtime": "71 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bWtYJ1Z8bHmjMt2uezuL8Bj748R.jpg",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt4035798",
       "type": "movie",
       "name": "Made in Japan: The Rise of Deep Purple Mk II",
@@ -573,7 +556,7 @@
       "id": "tt3228830",
       "type": "movie",
       "name": "Super Duper Alice Cooper",
-      "poster": "https://image.tmdb.org/t/p/w780/A72W2mvQ5EZ4pzx96RjKyHYAfGJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w780/iolZCXoyd4vaKqMrRYINhqpjwk.jpg",
       "posterShape": "poster",
       "description": "Emerging from the Detroit music scene of the 1970s in a flurry of long hair and sequins, Alice Cooper restored hard rock with a sense of showmanship, while simultaneously striking fear into the hearts of Middle America with the chicken-slaughtering, dead-baby-eating theatrics that would cement his identity as a glam metal icon. Meticulously crafted from rare archival footage, Super Duper Alice Cooper tells the story of the man behind the makeup, Vincent Furnier, the son of a preacher, who got caught in the grip of his own monster.",
       "releaseInfo": "2014",
