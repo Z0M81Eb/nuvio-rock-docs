@@ -1869,6 +1869,23 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt8705760",
+      "type": "movie",
+      "name": "Classic Albums: Carly Simon - No Secrets",
+      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
+      "posterShape": "poster",
+      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
+      "releaseInfo": "2017",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt6740234",
       "type": "series",
       "name": "Brian Johnson's A Life on the Road",
@@ -2036,23 +2053,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/upqSM1JgV8PifjIYI6RbMCCMOEd.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt5191938",
-      "type": "movie",
-      "name": "Sidemen: Long Road To Glory",
-      "poster": "https://image.tmdb.org/t/p/w780/7Di6W7yaBUHsADd9sQGqiXF5Vo3.jpg",
-      "posterShape": "poster",
-      "description": "An intimate look at the lives and legacies of piano player Pinetop Perkins, drummer Willie 'Big Eyes' Smith and guitarist Hubert Sumlin, all Muddy Waters and Howlin' Wolf sidemen. The film captures some of the last interviews and their final live performances together, before their deaths in 2011. The historic live shows are accompanied by performances and personal insights from many of the blues and rock stars these legendary sidemen inspired including; Bonnie Raitt, Gregg Allman, Derek Trucks, Shemekia Copeland, Kenny Wayne Shepherd, Joe Perry, Joe Bonamassa and Johnny Winter.",
-      "releaseInfo": "2016",
-      "runtime": "77 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7weTau2XsP7UXX0LGBa3Pnd2BI6.jpg",
-      "imdbRating": "5.2"
     },
     {
       "id": "tt5465814",
@@ -2529,6 +2529,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1919404",
+      "type": "movie",
+      "name": "Produced by George Martin",
+      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
+      "posterShape": "poster",
+      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
+      "releaseInfo": "2012",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2781,6 +2798,23 @@
       "imdbRating": "6.3"
     },
     {
+      "id": "tt3314154",
+      "type": "movie",
+      "name": "Leonard Cohen: Bird on a Wire",
+      "poster": "https://image.tmdb.org/t/p/w780/8Bzrd4KEPGAcPLMTHfJ5VTKNn3O.jpg",
+      "posterShape": "poster",
+      "description": "Celebrated filmmaker Tony Palmer follows Leonard Cohen on his 1972 European tour. The film, after extensive re-editing from its initial version, opened in London in 1974. It was shown on German television, but it disappeared for decades and was considered a lost film. Its original version, restored by the director, was released on DVD in 2010 and had its first theatrical release in 2017.",
+      "releaseInfo": "2010",
+      "runtime": "106 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oMLuVF3QqUYTUECSPwn8wv6duFa.jpg",
+      "imdbRating": "5.6"
+    },
+    {
       "id": "tt1545103",
       "type": "movie",
       "name": "Rush: Beyond the Lighted Stage",
@@ -2880,6 +2914,22 @@
         "Classic Rock"
       ],
       "imdbRating": "6.8"
+    },
+    {
+      "id": "tt1515155",
+      "type": "movie",
+      "name": "How the Beatles Rocked the Kremlin",
+      "poster": "https://image.tmdb.org/t/p/w780/duBUDfixQY4FwMzqCLSWIKpevKt.jpg",
+      "posterShape": "poster",
+      "description": "In August 1962, director Leslie Woodhead made a two-minute film in Liverpool's Cavern Club with a raw and unrecorded group of rockers called the Beatles. He arranged their first live TV appearances on a local show in Manchester and watched as the Fab Four phenomenon swept the world.  Twenty-five years later while making films in Russia, Woodhead became aware of how, even though they were never able to play in the Soviet Union, the Beatles' legend had soaked into the lives of a generation of kids. This film meets the Soviet Beatles generation and hears their stories about how the Fab Four changed their lives, including Putin's deputy premier Sergei Ivanov, who explains how the Beatles helped him learn English and showed him another life. (Storyville)",
+      "releaseInfo": "2009",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "6.5"
     },
     {
       "id": "tt1512238",
@@ -3251,6 +3301,22 @@
       "imdbRating": "8.5"
     },
     {
+      "id": "tt0404380",
+      "type": "movie",
+      "name": "The Rolling Stones: Tip of the Tongue",
+      "poster": "https://image.tmdb.org/t/p/w780/rzW1SOsdD1x21F1BjI7uF9nK7TJ.jpg",
+      "posterShape": "poster",
+      "description": "What's it like being on the road with the Rolling Stones? Check out this behind the scenes documentary from the 2003 Licks Tour.",
+      "releaseInfo": "2003",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "5.3"
+    },
+    {
       "id": "tt0390441",
       "type": "movie",
       "name": "Rush in Rio",
@@ -3317,23 +3383,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3X3Jxt2KGsfT0YmEPtmlSX9pBes.jpg",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0321744",
-      "type": "movie",
-      "name": "Come Together: A Night for John Lennon's Words & Music",
-      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
-      "posterShape": "poster",
-      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
-      "releaseInfo": "2001",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
-      "imdbRating": "6.5"
     },
     {
       "id": "tt0281372",
@@ -3434,23 +3483,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0180965",
-      "type": "movie",
-      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
-      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
-      "posterShape": "poster",
-      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
-      "releaseInfo": "1997",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
-      "imdbRating": "7.4"
     },
     {
       "id": "tt0310013",
@@ -3684,6 +3716,22 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt0319003",
+      "type": "movie",
+      "name": "Aretha Franklin: Duets",
+      "poster": "https://image.tmdb.org/t/p/w780/yj0AnRTNMGkh1qAKDHX0ad27mKv.jpg",
+      "posterShape": "poster",
+      "description": "A chance to hear admirers including Elton John, Gloria Estefan, Smokey Robinson, PM Dawn, Bonnie Raitt and Rod Stewart sharing a stage with the Queen of Soul herself.  The concert took place at New York City's Neederlander Theatre in 1993, as an Aids benefit. Elton, Smokey and Rod provide backing vocals on the first number Chain of Fools.",
+      "releaseInfo": "1993",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt0101945",
       "type": "movie",
       "name": "Paul McCartney's Get Back",
@@ -3699,6 +3747,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/6wU74B79ALOTf5MaHwpbVP1spN5.jpg",
       "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0241496",
+      "type": "movie",
+      "name": "Grateful Dead: Downhill from Here",
+      "poster": "https://image.tmdb.org/t/p/w780/leLYBVmS5Yh2fE6iGBwmDLViIf8.jpg",
+      "posterShape": "poster",
+      "description": "Grateful Dead show on July 17, 1989 at Alpine Valley.",
+      "releaseInfo": "1989",
+      "runtime": "151 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nvxLfmPkQn9RN5mN7hHz96GLSg8.jpg",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0094743",
@@ -4021,22 +4086,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9O5FiACeyUnzPTIEUTNHbKfi7pu.jpg",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0191483",
-      "type": "movie",
-      "name": "Sound of the City: London 1964-73",
-      "poster": "https://image.tmdb.org/t/p/w780/5CXV3baWa6ZpGrRsLxmUMIxratx.jpg",
-      "posterShape": "poster",
-      "description": "Vintage film footage from the hey-day of the London's rock and roll scene. Interviews with rock artists and London's hippies and flower children.",
-      "releaseInfo": "1973",
-      "runtime": "104 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "7.0"
     },
     {
       "id": "tt0167923",

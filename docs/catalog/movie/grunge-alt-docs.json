@@ -675,6 +675,23 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt1236247",
+      "type": "movie",
+      "name": "Smashing Pumpkins: If All Goes Wrong",
+      "poster": "https://image.tmdb.org/t/p/w780/xlUEqOQsAPle5OAXzYmUrPO6dl6.jpg",
+      "posterShape": "poster",
+      "description": "In June of 2007, the re-united Smashing Pumpkins eschewed a traditional US tour and opted for an experimental art installation in the form of two residencies in Asheville, NC and San Francisco, CA. The documentary \"If All Goes Wrong\" traces the band over this period from the opening note to the final chord.",
+      "releaseInfo": "2008",
+      "runtime": "102 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zok88JCWoNcv80ToVWqSb14YvHA.jpg",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt1229360",
       "type": "movie",
       "name": "It Might Get Loud",
@@ -757,6 +774,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/zhDbSCUWnZ6BQAIY9deot2DArBw.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0391159",
+      "type": "movie",
+      "name": "Foo Fighters - Everywhere But Home",
+      "poster": "https://image.tmdb.org/t/p/w780/ti49R9ilSLEkgVYNuRieMs2yRfO.jpg",
+      "posterShape": "poster",
+      "description": "Foo Fighters have established themselves as a premier alternative rock band, offering a mixture of bittersweet harmonies and full-on rock anthems. Their formidable live act is second to none, and EVERYWHERE BUT HOME cements their reputation with a combination of stadium shows, festival appearances, and intimate acoustic performances. Endearing behind the scenes footage illustrates the goofy nature",
+      "releaseInfo": "2003",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9jeuUkHlGegwANusrPK9sofjlC0.jpg",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0304081",
