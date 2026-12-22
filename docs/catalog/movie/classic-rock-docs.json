@@ -774,7 +774,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/8sv8FU8nDYT7sUifbpQlvHxwuEI.jpg",
-      "imdbRating": "7.6"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt11764342",
@@ -1583,23 +1583,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt11461118",
-      "type": "movie",
-      "name": "It All Begins with a Song: The Story of the Nashville Songwriter",
-      "poster": "https://image.tmdb.org/t/p/w780/RiLaxoG4HuYifyHs3cIxOj3CWz.jpg",
-      "posterShape": "poster",
-      "description": "Everyone knows Elvis Presley’s In the Ghetto and A Little Less Conversation. But who wrote those songs? That was Mac Davis, and almost no one has heard of him. He shares this fate with dozens of other songwriters who have been responsible for massive hits. Coincidentally, many of them live in Nashville, Tennessee – though this documentary reveals that isn’t quite as accidental as it seems.",
-      "releaseInfo": "2019",
-      "runtime": "80 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6ei4Sj0I9AU6kB0z8sXTXG1HLnO.jpg",
-      "imdbRating": "5.0"
-    },
-    {
       "id": "tt8965432",
       "type": "movie",
       "name": "John & Yoko: Above Us Only Sky",
@@ -1867,6 +1850,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rohaNXEhLDAqRUqHgnKf7j9xM3A.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt8705760",
+      "type": "movie",
+      "name": "Classic Albums: Carly Simon - No Secrets",
+      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
+      "posterShape": "poster",
+      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
+      "releaseInfo": "2017",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt6740234",
@@ -2865,22 +2865,6 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt1515155",
-      "type": "movie",
-      "name": "How the Beatles Rocked the Kremlin",
-      "poster": "https://image.tmdb.org/t/p/w780/duBUDfixQY4FwMzqCLSWIKpevKt.jpg",
-      "posterShape": "poster",
-      "description": "In August 1962, director Leslie Woodhead made a two-minute film in Liverpool's Cavern Club with a raw and unrecorded group of rockers called the Beatles. He arranged their first live TV appearances on a local show in Manchester and watched as the Fab Four phenomenon swept the world.  Twenty-five years later while making films in Russia, Woodhead became aware of how, even though they were never able to play in the Soviet Union, the Beatles' legend had soaked into the lives of a generation of kids. This film meets the Soviet Beatles generation and hears their stories about how the Fab Four changed their lives, including Putin's deputy premier Sergei Ivanov, who explains how the Beatles helped him learn English and showed him another life. (Storyville)",
-      "releaseInfo": "2009",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt1512238",
       "type": "movie",
       "name": "The Beatles on Record",
@@ -2945,23 +2929,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/lgUB8NGvHMkJEP3uQY4vTdQfn7v.jpg",
       "imdbRating": "8.2"
-    },
-    {
-      "id": "tt1047007",
-      "type": "movie",
-      "name": "Young at Heart",
-      "poster": "https://image.tmdb.org/t/p/w780/yxBmL96MrP0OQLXXMIsmSi6urGe.jpg",
-      "posterShape": "poster",
-      "description": "Documents the true story of the final weeks of rehearsal for the Young at Heart Chorus in Northampton, MA, and many of whom must overcome health adversities to participate. Their music goes against the stereotype of their age group. Although they have toured Europe and sang for royalty, this account focuses on preparing new songs for a concert in their hometown.",
-      "releaseInfo": "2008",
-      "runtime": "107 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/a0pWbtHTNzo2VbLgF6MtfwH5bLd.jpg",
-      "imdbRating": "7.3"
     },
     {
       "id": "tt1423354",
@@ -3199,6 +3166,23 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt0446689",
+      "type": "movie",
+      "name": "Elvis by the Presleys",
+      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
+      "posterShape": "poster",
+      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
+      "releaseInfo": "2005",
+      "runtime": "98 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
+      "imdbRating": "5.6"
+    },
+    {
       "id": "tt0343107",
       "type": "movie",
       "name": "Tom Dowd & The Language of Music",
@@ -3248,6 +3232,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xG5mmyVAb3zztsBGG3A77ufza9W.jpg",
       "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0404380",
+      "type": "movie",
+      "name": "The Rolling Stones: Tip of the Tongue",
+      "poster": "https://image.tmdb.org/t/p/w780/rzW1SOsdD1x21F1BjI7uF9nK7TJ.jpg",
+      "posterShape": "poster",
+      "description": "What's it like being on the road with the Rolling Stones? Check out this behind the scenes documentary from the 2003 Licks Tour.",
+      "releaseInfo": "2003",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "5.3"
     },
     {
       "id": "tt0390441",
@@ -3316,23 +3316,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3X3Jxt2KGsfT0YmEPtmlSX9pBes.jpg",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0321744",
-      "type": "movie",
-      "name": "Come Together: A Night for John Lennon's Words & Music",
-      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
-      "posterShape": "poster",
-      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
-      "releaseInfo": "2001",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
-      "imdbRating": "6.5"
     },
     {
       "id": "tt0281372",
@@ -3616,6 +3599,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1ZpaNEBH41IPxBFH0sjpZOaIVkN.jpg",
       "imdbRating": "7.5"
+    },
+    {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
     },
     {
       "id": "tt0306922",

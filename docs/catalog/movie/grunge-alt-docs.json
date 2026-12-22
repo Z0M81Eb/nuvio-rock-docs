@@ -776,6 +776,23 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt0391159",
+      "type": "movie",
+      "name": "Foo Fighters - Everywhere But Home",
+      "poster": "https://image.tmdb.org/t/p/w780/ti49R9ilSLEkgVYNuRieMs2yRfO.jpg",
+      "posterShape": "poster",
+      "description": "Foo Fighters have established themselves as a premier alternative rock band, offering a mixture of bittersweet harmonies and full-on rock anthems. Their formidable live act is second to none, and EVERYWHERE BUT HOME cements their reputation with a combination of stadium shows, festival appearances, and intimate acoustic performances. Endearing behind the scenes footage illustrates the goofy nature",
+      "releaseInfo": "2003",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9jeuUkHlGegwANusrPK9sofjlC0.jpg",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt0304081",
       "type": "movie",
       "name": "Gigantic (A Tale of Two Johns)",
@@ -924,6 +941,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eAyVDKMf8Gg2DWLqpzrVxgrrQ0s.jpg",
       "imdbRating": "6.0"
+    },
+    {
+      "id": "tt0156171",
+      "type": "movie",
+      "name": "The Smashing Pumpkins: Vieuphoria",
+      "poster": "https://image.tmdb.org/t/p/w780/e67yeLCewC5NvCncB0UW14prIOa.jpg",
+      "posterShape": "poster",
+      "description": "The video consists of various Smashing Pumpkins performances, mostly from the Siamese Dream tour, interspersed with comedy bits (including \"Meet the Frogs\"), interviews, featurettes, and other short videos.",
+      "releaseInfo": "1994",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/A1ktjyDZsCo66mkUfsili7wZbrk.jpg",
+      "imdbRating": "8.5"
     }
   ]
 }
