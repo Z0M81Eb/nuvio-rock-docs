@@ -303,7 +303,7 @@
         "Goth, New Wave & Industrial"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/aPYIfF4hjgjxNPomP0bfcEWX9lu.jpg",
-      "imdbRating": "7.6"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt5938950",
@@ -591,23 +591,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mvYNmnbU6cDw5MhvY0KhSswaXE.jpg",
       "imdbRating": "8.8"
-    },
-    {
-      "id": "tt0479409",
-      "type": "movie",
-      "name": "Herbie Hancock: Possibilities",
-      "poster": "https://image.tmdb.org/t/p/w780/qXCRF5qDcUMA4Rmf8SKo0Xz6iuE.jpg",
-      "posterShape": "poster",
-      "description": "Imagine the possibilities….. \"Possibilities\" is the musical event of the year. The album is a series of inspired encounters between Herbie Hancock and world-renowned musicians – including John Mayer, Sting, Trey Anastasio, Annie Lennox, Damien Rice and Lisa Hannigan, Santana and Angelique Kidjo, Paul Simon, Christina Aguilera, Jonny Lang, Joss Stone, and Raul Midon. Herbie Hancock describes \"Poss",
-      "releaseInfo": "2006",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gRkIk8fbgDdhXy21u5i4MDkXliW.jpg",
-      "imdbRating": "5.9"
     },
     {
       "id": "tt0402406",

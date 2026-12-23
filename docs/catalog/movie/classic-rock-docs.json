@@ -149,7 +149,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/pPCADwiwGU2yMnSrxU5MvLObVSu.jpg",
-      "imdbRating": "8.0"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt33029955",
@@ -1667,23 +1667,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt8264268",
-      "type": "movie",
-      "name": "Elton John: I'm Still Standing - A Grammy Salute",
-      "poster": "https://image.tmdb.org/t/p/w780/6dyNvikni2kltUjtNjJ0q6w1JdZ.jpg",
-      "posterShape": "poster",
-      "description": "Elton John: I'm Still Standing – A Grammy Salute. Taped at the Theater at Madison Square Garden shortly after the 2018 Grammys and broadcast on CBS this week, the evening saw Elton John and husband David Furnish seated front row for a tribute to the works of Elton John and Bernie Taupin from Ed Sheeran, Kesha, Sam Smith, Shawn Mendes & SZA, Little Big Town and more. The whole thing ended with a stellar performance from the man himself, with the majority of his all-star guests joining him for a rollicking \"I'm Still Standing.\"",
-      "releaseInfo": "2018",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mamkWg6K5hpsloTKh67uGKMLcRm.jpg",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt6498644",
       "type": "movie",
       "name": "Eric Clapton: Life in 12 Bars",
@@ -1850,23 +1833,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rohaNXEhLDAqRUqHgnKf7j9xM3A.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt8705760",
-      "type": "movie",
-      "name": "Classic Albums: Carly Simon - No Secrets",
-      "poster": "https://image.tmdb.org/t/p/w780/7VvY5LuH4Hb0GcWRqaCnMr468UE.jpg",
-      "posterShape": "poster",
-      "description": "Carly Simon is one of the most influential singer-songwriters of her generation. The classic album that made her a global star was No Secrets, which included the enigmatic song You're So Vain. The album spent five weeks at number one in the US chart.",
-      "releaseInfo": "2017",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/AgB87KJSTj9HWTKSfRGZjZmdWRI.jpg",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt6740234",
@@ -2089,6 +2055,23 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt5161392",
+      "type": "movie",
+      "name": "The Ties That Bind: The Making of The River",
+      "poster": "https://image.tmdb.org/t/p/w780/dfCV4CNOtCNNbBEHgVDIoXWCDHP.jpg",
+      "posterShape": "poster",
+      "description": "Employing an intimate interview style, Grammy- and Emmy®-winning filmmaker Thom Zimny showcases Bruce Springsteen’s first-person take on his writing process. Offering an in-depth discussion on the origins of key tracks from his first double album, The River, Springsteen shares how they were developed, from the notebook page to the studio to, most viscerally, the concert stage. Interspersed throughout the interview are his acoustic versions of several defining tracks from The River, including “Two Hearts,” “The River,” “Independence Day,” “Hungry Heart,” “Point Blank” and “Wreck on the Highway.”",
+      "releaseInfo": "2015",
+      "runtime": "57 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/im78S8rKqFB3yaH4haFGfNwWqOQ.jpg",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt5172570",
       "type": "movie",
       "name": "David Gilmour: Wider Horizons",
@@ -2307,6 +2290,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/wuEI05YD0i1Pc6p2cd3eYKibSoP.jpg",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt3291738",
+      "type": "movie",
+      "name": "The Who: Sensation - The Making of Tommy",
+      "poster": "https://image.tmdb.org/t/p/w780/n20zI0NLXopZPAFZQmA8FKufIx4.jpg",
+      "posterShape": "poster",
+      "description": "1968 was a time of soul searching for the band - with three badly performing singles behind them they needed a big new idea to put them back at the top and crucially to hold them together as a band. Inspired by Indian spiritual master Meher Baba, Pete Townshend created the character of Tommy, the 'deaf, dumb and blind boy'. Broke and fragmenting when they started recording, the album went on to sell over 20 million copies. In this film, the Who speak for the first time about the making of the iconic album and how its success changed their lives.",
+      "releaseInfo": "2013",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "9.0"
     },
     {
       "id": "tt2505938",
@@ -2561,23 +2560,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/bXOfkdAd1aI1uowgo6jOxE5Zb0f.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3166,23 +3148,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0446689",
-      "type": "movie",
-      "name": "Elvis by the Presleys",
-      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
-      "posterShape": "poster",
-      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
-      "releaseInfo": "2005",
-      "runtime": "98 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
-      "imdbRating": "5.6"
-    },
-    {
       "id": "tt0343107",
       "type": "movie",
       "name": "Tom Dowd & The Language of Music",
@@ -3267,23 +3232,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0347751",
-      "type": "movie",
-      "name": "Paul McCartney: Back in the U.S.",
-      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
-      "posterShape": "poster",
-      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
-      "releaseInfo": "2002",
-      "runtime": "121 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3316,6 +3264,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/3X3Jxt2KGsfT0YmEPtmlSX9pBes.jpg",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0321744",
+      "type": "movie",
+      "name": "Come Together: A Night for John Lennon's Words & Music",
+      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
+      "posterShape": "poster",
+      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
+      "releaseInfo": "2001",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt0281372",
@@ -3416,6 +3381,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt0180965",
+      "type": "movie",
+      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
+      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
+      "posterShape": "poster",
+      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
+      "releaseInfo": "1997",
+      "runtime": "120 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0310013",
@@ -3601,22 +3583,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3680,6 +3646,39 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/6wU74B79ALOTf5MaHwpbVP1spN5.jpg",
       "imdbRating": "8.6"
+    },
+    {
+      "id": "tt2677532",
+      "type": "movie",
+      "name": "Legends of Rock 'n' Roll",
+      "poster": "https://image.tmdb.org/t/p/w780/1tPDyLyAfwuBIbC6xbzt8LyLjot.jpg",
+      "posterShape": "poster",
+      "description": "Are you ready for some old-time rock and roll?! Then you are ready for the masters, the originators, the men who made the music, the \"Legends of Rock 'n' Roll Live.\" Join the \"Godfather of Soul\" James Brown, \"The Killer\" Jerry Lee Lewis, \"Mr. Blueberry Hill\" Fats Domino, \"Hey\" Bo Diddley, the \"Genius\" Ray Charles, \"King of the Blues\" B.B. King and \"Tutti Frutti\" Little Richard as they raise the roof \"old school style.\" There's nothing like the originals, and this concert proves it once and for all! Songs: Papa's Got a Brand New Bag, I Feel Good [I Got You] (James Brown), Bo Diddley, I'm a Man (Bo Diddley), Mess Around, I'm a Fool For You (Ray Charles), Great Gosh a' Mighty (Little Richard), The Wild One [Real Wild Child], Great Balls of Fire, Whole Lotta Shakin' Goin' On (Jerry Lee Lewis), I'm Ready, Blueberry Hill (Fats Domino), Let the Good Times Roll, How Blue Can You Get? (B.B. King), All-Star Jam (Company).",
+      "releaseInfo": "1989",
+      "runtime": "59 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt0241496",
+      "type": "movie",
+      "name": "Grateful Dead: Downhill from Here",
+      "poster": "https://image.tmdb.org/t/p/w780/leLYBVmS5Yh2fE6iGBwmDLViIf8.jpg",
+      "posterShape": "poster",
+      "description": "Grateful Dead show on July 17, 1989 at Alpine Valley.",
+      "releaseInfo": "1989",
+      "runtime": "151 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nvxLfmPkQn9RN5mN7hHz96GLSg8.jpg",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0094743",
@@ -3815,23 +3814,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xqAtUKnLW1bi5a6vuOHQr2ObRDS.jpg",
       "imdbRating": "5.2"
-    },
-    {
-      "id": "tt0260768",
-      "type": "movie",
-      "name": "The Real Buddy Holly Story",
-      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
-      "posterShape": "poster",
-      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
-      "releaseInfo": "1985",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
-      "imdbRating": "6.3"
     },
     {
       "id": "tt0089035",
@@ -4155,6 +4137,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eNKqAIKKyCT2RNeoGEYflUb7p9w.jpg",
       "imdbRating": "6.3"
+    },
+    {
+      "id": "tt0200358",
+      "type": "series",
+      "name": "Omnibus",
+      "poster": "https://image.tmdb.org/t/p/w780/ncdryVvfdGLjNRhV9Jm0lXJ2W1D.jpg",
+      "posterShape": "poster",
+      "description": "Omnibus was an arts-based BBC television documentary series, broadcast mainly on BBC1 in the United Kingdom. The programme was the successor to the long-running arts-based series 'Monitor'.  It ran from 1967 until 2003, usually being transmitted on Sunday evenings. During its 35-year history, the programme won 12 Bafta awards.  Among the series' best remembered documentaries are Cracked Actor, a profile of David Bowie, and Rene Magritte, a graduate film by David Wheatley, 'Madonna: Behind the American dream', a film produced by Nadia Hagger, and a profile of the British film director Ridley Scott.  For a season in 1982, the series was in a magazine format presented by Barry Norman.  The series was replaced by 'Imagine' hosted by Alan Yentob.",
+      "releaseInfo": "1967-2003",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/76aBJPjJBfZV2mAAvGlGpGMwyc3.jpg",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt0061589",
