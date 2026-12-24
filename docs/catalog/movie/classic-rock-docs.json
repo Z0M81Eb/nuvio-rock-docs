@@ -2038,23 +2038,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt6583110",
-      "type": "movie",
-      "name": "Queen: From Rags to Rhapsody",
-      "poster": "https://image.tmdb.org/t/p/w780/tZ9XUiNSRp0i3F7a6T74t77sLzj.jpg",
-      "posterShape": "poster",
-      "description": "To mark the 40th anniversary of Bohemian Rhapsody, this documentary digs deep into archive to tell the story of Queen as it follows their journey from a struggling band gigging at pubs and colleges to the moment they captured the UK's hearts and minds with what was to become one of - if not the - greatest song of all time.  Queen's formative years have never been explored in such detail. With a wealth of unseen interviews, recently unearthed rushes of Queen's first ever video and outtakes from the recording sessions of Bohemian Rhapsody itself, this is the unique story of early Queen, told by the band themselves.  This documentary completes the final part of the trilogy alongside Days of Our Lives and Freddie Mercury: The Great Pretender.  It's simple. It's real. It's raw. It's what happened.",
-      "releaseInfo": "2015",
-      "runtime": "60 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/q4ZbzmfzbLLQ79MpcCgpaWxGHgS.jpg",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt5161392",
       "type": "movie",
       "name": "The Ties That Bind: The Making of The River",
@@ -2511,6 +2494,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1919404",
+      "type": "movie",
+      "name": "Produced by George Martin",
+      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
+      "posterShape": "poster",
+      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
+      "releaseInfo": "2012",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2913,6 +2913,23 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt1047007",
+      "type": "movie",
+      "name": "Young at Heart",
+      "poster": "https://image.tmdb.org/t/p/w780/yxBmL96MrP0OQLXXMIsmSi6urGe.jpg",
+      "posterShape": "poster",
+      "description": "Documents the true story of the final weeks of rehearsal for the Young at Heart Chorus in Northampton, MA, and many of whom must overcome health adversities to participate. Their music goes against the stereotype of their age group. Although they have toured Europe and sang for royalty, this account focuses on preparing new songs for a concert in their hometown.",
+      "releaseInfo": "2008",
+      "runtime": "107 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a0pWbtHTNzo2VbLgF6MtfwH5bLd.jpg",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt1423354",
       "type": "movie",
       "name": "DFW Punk",
@@ -3148,6 +3165,23 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt0446689",
+      "type": "movie",
+      "name": "Elvis by the Presleys",
+      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
+      "posterShape": "poster",
+      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
+      "releaseInfo": "2005",
+      "runtime": "98 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
+      "imdbRating": "5.6"
+    },
+    {
       "id": "tt0343107",
       "type": "movie",
       "name": "Tom Dowd & The Language of Music",
@@ -3317,23 +3351,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0325312",
-      "type": "movie",
-      "name": "The Beach Boys: Endless Harmony",
-      "poster": "https://image.tmdb.org/t/p/w780/b2CETq0qTKnRLLhs9APzKeWhGRN.jpg",
-      "posterShape": "poster",
-      "description": "These archetypal Southern Californians, who transmuted their experiences growing up in suburban Hawthorne into a potent teen iconography orbiting surfing, cars, and girls, tackle the underlying personal and cultural upheavals beneath their discography. Intelligently assembled with over 40 songs dispersed throughout, ENDLESS HARMONY works not just as a rockumentary but as an important historical document of American music.",
-      "releaseInfo": "2000",
-      "runtime": "101 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1s5m79VAJELbWBuShPXwFGm9hRV.jpg",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt0219142",
       "type": "movie",
       "name": "Louis Prima: The Wildest!",
@@ -3381,23 +3398,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1yWZGUsACagWTgIPowrIAj8xMuk.jpg",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0180965",
-      "type": "movie",
-      "name": "The Rolling Stones: Bridges to Babylon Tour '97-98",
-      "poster": "https://image.tmdb.org/t/p/w780/aUgGOXLOSKd3tosw6JGp01uVH5n.jpg",
-      "posterShape": "poster",
-      "description": "Bridges to Babylon Tour '97–98 by The Rolling Stones is a video from a concert which was filmed in St. Louis, Missouri 12-December-1997 during the Bridges to Babylon Tour 1997-1998. It features a single, massive oval video screen behind the band on the main stage, a stripped-down set on a small stage in the middle of the arena floor, and guest appearances by Dave Matthews (\"Wild Horses\") and Josh Redman.",
-      "releaseInfo": "1997",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/c3bc4AmGqG1LsKbLXJGokTfUBog.jpg",
-      "imdbRating": "7.4"
     },
     {
       "id": "tt0310013",
@@ -3648,39 +3648,6 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt2677532",
-      "type": "movie",
-      "name": "Legends of Rock 'n' Roll",
-      "poster": "https://image.tmdb.org/t/p/w780/1tPDyLyAfwuBIbC6xbzt8LyLjot.jpg",
-      "posterShape": "poster",
-      "description": "Are you ready for some old-time rock and roll?! Then you are ready for the masters, the originators, the men who made the music, the \"Legends of Rock 'n' Roll Live.\" Join the \"Godfather of Soul\" James Brown, \"The Killer\" Jerry Lee Lewis, \"Mr. Blueberry Hill\" Fats Domino, \"Hey\" Bo Diddley, the \"Genius\" Ray Charles, \"King of the Blues\" B.B. King and \"Tutti Frutti\" Little Richard as they raise the roof \"old school style.\" There's nothing like the originals, and this concert proves it once and for all! Songs: Papa's Got a Brand New Bag, I Feel Good [I Got You] (James Brown), Bo Diddley, I'm a Man (Bo Diddley), Mess Around, I'm a Fool For You (Ray Charles), Great Gosh a' Mighty (Little Richard), The Wild One [Real Wild Child], Great Balls of Fire, Whole Lotta Shakin' Goin' On (Jerry Lee Lewis), I'm Ready, Blueberry Hill (Fats Domino), Let the Good Times Roll, How Blue Can You Get? (B.B. King), All-Star Jam (Company).",
-      "releaseInfo": "1989",
-      "runtime": "59 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt0241496",
-      "type": "movie",
-      "name": "Grateful Dead: Downhill from Here",
-      "poster": "https://image.tmdb.org/t/p/w780/leLYBVmS5Yh2fE6iGBwmDLViIf8.jpg",
-      "posterShape": "poster",
-      "description": "Grateful Dead show on July 17, 1989 at Alpine Valley.",
-      "releaseInfo": "1989",
-      "runtime": "151 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nvxLfmPkQn9RN5mN7hHz96GLSg8.jpg",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt0094743",
       "type": "movie",
       "name": "Tom Waits: Big Time",
@@ -3782,6 +3749,22 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt0093285",
+      "type": "movie",
+      "name": "It Was Twenty Years Ago Today",
+      "poster": "https://image.tmdb.org/t/p/w780/eQmxC1W9oFxfG79f1d4gr4A0uLV.jpg",
+      "posterShape": "poster",
+      "description": "An examination of the classic rock album, Sgt. Pepper's Lonely Hearts Club Band, and the year of its debut, 1967.",
+      "releaseInfo": "1987",
+      "runtime": "105 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0091172",
       "type": "movie",
       "name": "Hard to Handle: Bob Dylan in Concert",
@@ -3816,6 +3799,23 @@
       "imdbRating": "5.2"
     },
     {
+      "id": "tt0260768",
+      "type": "movie",
+      "name": "The Real Buddy Holly Story",
+      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
+      "posterShape": "poster",
+      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
+      "releaseInfo": "1985",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
+      "imdbRating": "6.3"
+    },
+    {
       "id": "tt0089035",
       "type": "movie",
       "name": "Frank Zappa: Does Humor Belong in Music?",
@@ -3848,6 +3848,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uiHdrkKCoyyLciTe9coBqEu8QFt.jpg",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt0133697",
+      "type": "movie",
+      "name": "Cool Cats: 25 Years of Rock 'n' Roll Style",
+      "poster": "https://image.tmdb.org/t/p/w780/a30eH7BgnhhSncew1WDOZ3UTJEj.jpg",
+      "posterShape": "poster",
+      "description": "A fascinating story of rock n roll told through the clothes of those who lived it! From Elvis to Bowie, ducktails to Mohawks, this is the definitive look at Rock n Roll fashion.",
+      "releaseInfo": "1983",
+      "runtime": "76 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.2"
     },
     {
       "id": "tt0083752",
@@ -4069,6 +4085,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oLXVSSvaghazH48eaXsca5FYgbM.jpg",
       "imdbRating": "5.9"
+    },
+    {
+      "id": "tt0498719",
+      "type": "movie",
+      "name": "Sweet Toronto",
+      "poster": "https://image.tmdb.org/t/p/w780/dBlzEoVH7AvOOiinZ96t0jGnrJh.jpg",
+      "posterShape": "poster",
+      "description": "Sweet Toronto is a documentary by D.A. Pennebaker of the Toronto Rock and Roll Revival, a one day festival held September 13, 1969 at Varsity Stadium on the campus of the University of Toronto and attended by some 20,000 people. John Lennon played as part of the Plastic Ono Band, whose members also included Yoko Ono, Klaus Voorman, Alan White, and Eric Clapton. The video also features a selection of other acts: Jerry Lee Lewis, Little Richard, and Bo Diddley.",
+      "releaseInfo": "1971",
+      "runtime": "51 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vwRPX2hje8xfeDz1xpVkOgU4Gof.jpg",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt0067275",

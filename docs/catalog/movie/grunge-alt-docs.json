@@ -776,23 +776,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0304081",
-      "type": "movie",
-      "name": "Gigantic (A Tale of Two Johns)",
-      "poster": "https://image.tmdb.org/t/p/w780/60IYVtefFwoTSvVM4FTVCdh9ax8.jpg",
-      "posterShape": "poster",
-      "description": "John Flansburgh & John Linnell met in the 1970s as junior high students in Lincoln, Massachusetts. A decade later, their band—They Might Be Giants—would stand at the forefront of a burgeoning East Village NYC performance art scene as well as the college music revolution of the late 1980s. Filmed in 2001, ‘Gigantic (A Tale of Two Johns)’ is the acclaimed true story, tracing their independent and sometimes hilarious path through two decades in the pop music wilderness. From their legendary Dial-a-Song answering machine, to their Grammy Award-winning theme song for ‘Malcolm in the Middle’, fans and friends gather to tell the oral history of Brooklyn's finest alternative rock band.",
-      "releaseInfo": "2003",
-      "runtime": "102 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/qJt53Lw7GFa9y7OekBMkuXxHhB0.jpg",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt0358631",
       "type": "movie",
       "name": "Pavement: Slow Century",
@@ -923,6 +906,22 @@
         "Grunge & Alternative"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eAyVDKMf8Gg2DWLqpzrVxgrrQ0s.jpg",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt0296474",
+      "type": "movie",
+      "name": "1996 VH1 Honors",
+      "poster": "https://image.tmdb.org/t/p/w780/5Xhq0Int3PnQlkejUjtnWLEKgA1.jpg",
+      "posterShape": "poster",
+      "description": "In 1996, VH1 organized a benefit concert for Witness with Human Rights First. Robin Williams filmed a moving message for the concert on the power of individuals and video to document and impact important human rights issues.  The global activist organization Witness provides video cameras to human rights groups to document abuses, so it was fitting that rocker Rod Stewart launched Sunday's 'VH1 Honors' tertainment world, with performances by Witness co-founder Peter Gabriel, Bryan Adams, Don Henley, R.E.M. lead singer Michael Stipe (also a Witness co-founder), Natalie Merchant, Gloria Estefan and Pete Townshend. Celebrity presenters included Academy Award-winning actress (and Robbins mate  The concert raised $350,000 for Witness, formed in 1992",
+      "releaseInfo": "1996",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
       "imdbRating": "6.0"
     }
   ]

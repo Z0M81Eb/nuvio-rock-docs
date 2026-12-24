@@ -340,6 +340,23 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt8217244",
+      "type": "movie",
+      "name": "Distant Sky",
+      "poster": "https://image.tmdb.org/t/p/w780/8Pg4AbtZ9LR6c0NYwMBJ2b71X9m.jpg",
+      "posterShape": "poster",
+      "description": "Recorded at Copenhagen’s Royal Arena in October 2017, Distant Sky captures an extraordinary and triumphant live concert from Nick Cave & The Bad Seeds. Performing new album Skeleton Tree’s exquisite compositions alongside their essential catalogue, the band’s first shows in 3 years provoked an ecstatic response in fans, critics and band alike, renewing a profound and intimate relationship wherever they played. The band’s acclaimed tour started in Australia in January 2017 before tearing across the USA and ending in Europe, with some of the best reviews of their decorated career.",
+      "releaseInfo": "2018",
+      "runtime": "135 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/z4HDCLQGzXhEKevicknBIRU2cPM.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt6794466",
       "type": "movie",
       "name": "The Public Image Is Rotten",
@@ -591,6 +608,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mvYNmnbU6cDw5MhvY0KhSswaXE.jpg",
       "imdbRating": "8.8"
+    },
+    {
+      "id": "tt0479409",
+      "type": "movie",
+      "name": "Herbie Hancock: Possibilities",
+      "poster": "https://image.tmdb.org/t/p/w780/qXCRF5qDcUMA4Rmf8SKo0Xz6iuE.jpg",
+      "posterShape": "poster",
+      "description": "Imagine the possibilities….. \"Possibilities\" is the musical event of the year. The album is a series of inspired encounters between Herbie Hancock and world-renowned musicians – including John Mayer, Sting, Trey Anastasio, Annie Lennox, Damien Rice and Lisa Hannigan, Santana and Angelique Kidjo, Paul Simon, Christina Aguilera, Jonny Lang, Joss Stone, and Raul Midon. Herbie Hancock describes \"Poss",
+      "releaseInfo": "2006",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Goth, New Wave & Industrial"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gRkIk8fbgDdhXy21u5i4MDkXliW.jpg",
+      "imdbRating": "5.9"
     },
     {
       "id": "tt0402406",

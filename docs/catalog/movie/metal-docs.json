@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt46055956",
-      "type": "movie",
-      "name": "Back to the Beginning: Ozzy's Final Bow",
-      "poster": "https://image.tmdb.org/t/p/w780/iO8vwdtmOivoyUguheJtDLXp2Gq.jpg",
-      "posterShape": "poster",
-      "description": "A powerful return to roots, this concert captures Black Sabbath in peak form - reuniting to deliver classic hits with raw energy and legendary precision.",
-      "releaseInfo": "2026",
-      "runtime": "147 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hFIhPUW8oO2EJYXLAuWFMJBzjsR.jpg",
-      "imdbRating": "10.0"
-    },
-    {
       "id": "tt36163614",
       "type": "movie",
       "name": "Iron Maiden: Burning Ambition",
@@ -82,6 +65,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/7aaxAZBNDLsXD35fgFxCztrTKVa.jpg",
       "imdbRating": "9.6"
+    },
+    {
+      "id": "tt46055956",
+      "type": "movie",
+      "name": "Back to the Beginning: Ozzy's Final Bow",
+      "poster": "https://image.tmdb.org/t/p/w780/iO8vwdtmOivoyUguheJtDLXp2Gq.jpg",
+      "posterShape": "poster",
+      "description": "A powerful return to roots, this concert captures Black Sabbath in peak form - reuniting to deliver classic hits with raw energy and legendary precision.",
+      "releaseInfo": "2025",
+      "runtime": "147 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hFIhPUW8oO2EJYXLAuWFMJBzjsR.jpg",
+      "imdbRating": "10.0"
     },
     {
       "id": "tt33210825",
@@ -922,6 +922,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5OCyFTkimdTef3Y3S6MbuTJyNMo.jpg",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt2343507",
+      "type": "movie",
+      "name": "Sonata Arctica - For the Sake of Revenge",
+      "poster": "https://image.tmdb.org/t/p/w780/8sNoKo5tRIrN1S8FURzcK1UY8b0.jpg",
+      "posterShape": "poster",
+      "description": "A live album and DVD recorded by the Finnish power metal band Sonata Arctica. It was recorded at Shibuya AX, Tokyo, Japan on February 5, 2005.",
+      "releaseInfo": "2006",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h55gKp6H1wwnKhZR4g8QLzT6eIa.jpg",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt0982864",

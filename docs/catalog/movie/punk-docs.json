@@ -238,6 +238,23 @@
       "imdbRating": "5.6"
     },
     {
+      "id": "tt10404910",
+      "type": "movie",
+      "name": "Wake Up Punk",
+      "poster": "https://image.tmdb.org/t/p/w780/aVagEL3QUzg3ETdKh7kVHWcXzz5.jpg",
+      "posterShape": "poster",
+      "description": "Joe Corré, son of punk visionaries Vivienne Westwood and Malcolm McLaren, burns an estimated £5M worth of punk memorabilia protesting the commodification of punk. The film takes this incendiary act of ‘cultural terrorism’ and the questions it raised to explore the lifespan and true worth of punk - the 20th century's most volatile movement.",
+      "releaseInfo": "2022",
+      "runtime": "85 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1gqWx8LCcWzieEYXrRY9JDpnmPw.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt9174746",
       "type": "movie",
       "name": "Rebel Dread",
@@ -693,23 +710,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt1018728",
-      "type": "movie",
-      "name": "Green Day: Heart Like a Hand Grenade",
-      "poster": "https://image.tmdb.org/t/p/w780/hS98MyHGKTQpzbYizna8U0h6T9z.jpg",
-      "posterShape": "poster",
-      "description": "More than 10 years after the release of Green Day's American Idiot, the 2015 Rock and Roll Hall of Fame Inductees present this time capsule rock doc that takes us inside the making of their award-winning punk rock opera.",
-      "releaseInfo": "2015",
-      "runtime": "96 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pwaBgutC9IAjwUNwIbksPEiSunQ.jpg",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt4135094",
       "type": "movie",
       "name": "Never Get Tired: The Bomb the Music Industry! Story",
@@ -793,6 +793,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/7O0yvw9tApjEuO1m02ZyCAqwwgk.jpg",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt2191618",
+      "type": "movie",
+      "name": "Every Everything: The Music, Life & Times of Grant Hart",
+      "poster": "https://image.tmdb.org/t/p/w780/5h601lOxUHLmgJ2Y9ajag68Vz07.jpg",
+      "posterShape": "poster",
+      "description": "A rock & roll Fog of War about Hüsker Dü's legendary singer/songwriter Grant Hart.",
+      "releaseInfo": "2013",
+      "runtime": "97 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4F4RJjSQpHH7PjOYP74zvOIpzCJ.jpg"
     },
     {
       "id": "tt2417154",
@@ -893,6 +909,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xlGO2CNbIEtcP43QpChzuvR6y8o.jpg",
       "imdbRating": "4.2"
+    },
+    {
+      "id": "tt2553800",
+      "type": "movie",
+      "name": "Green Day: ¡Cuatro!",
+      "poster": "https://image.tmdb.org/t/p/w780/k0HwOwAWubFGm9slG5h72jamk7H.jpg",
+      "posterShape": "poster",
+      "description": "\"¡Cuatro!\" is a unique, raw and unprecedented look inside the world of the multi platinum rock band Green Day. From the band’s home studio in Oakland CA, to various intimate live performances in New York City, Austin TX, Newport Beach and Los Angeles, the ﬁlm chronicles the band's year and a half long journey writing and recording their recent musical trilogy.",
+      "releaseInfo": "2012",
+      "runtime": "75 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xWUbImytGjczdZcp0GWR8YJx56A.jpg",
+      "imdbRating": "7.2"
     },
     {
       "id": "tt2034085",
@@ -1139,23 +1172,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/wYhEfYT8SaCJ17yTtUssB1icYMA.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt1260649",
-      "type": "movie",
-      "name": "Angels & Airwaves: Start the Machine",
-      "poster": "https://image.tmdb.org/t/p/w780/fYYewWzxo1KoucJ5uE4DKxsRmaH.jpg",
-      "posterShape": "poster",
-      "description": "Featuring an interview with frontman Tom DeLonge discussing the high-profile breakup of his ex-band, blink-182, this documentary takes viewers into the studio as supergroup Angels & Airwaves records their debut album, \"We Don't Need to Whisper.\" The video also includes Angels & Airwaves onstage at their blistering best during stops on their 2006 tour, along with insights into the lives of the band members.",
-      "releaseInfo": "2008",
-      "runtime": "79 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mHh4KAL6vhF1yuInXoXLXbboOEQ.jpg",
-      "imdbRating": "6.4"
     },
     {
       "id": "tt1274725",
@@ -1517,22 +1533,6 @@
         "Punk"
       ],
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0379162",
-      "type": "movie",
-      "name": "Afro-Punk",
-      "poster": "https://image.tmdb.org/t/p/w780/43jWAoPMJAjV5sD4qaZGfT0IWRV.jpg",
-      "posterShape": "poster",
-      "description": "This film, which many may assume is a historical punk documentary, actually is an honest and needed treatment of race and identity. Punk and Hardcore music is simply the microcosm in which it is told. First time Director, James Spooner, in telling this story, has opened new dialogues on these crucial subject both intra and interracially. Many times funny, sometimes sobering, a wake up call to America. An examination of the duality of racial identity that DuBois called \"double consciousness.\" What could have been \"The Bad Brains Story\" is a story about kids, alienated by two cultures and two communities. Many of these punk and hardcore kids have never questioned their role in the punk scene or the black community until their interviews, and it's obvious as they struggle on camera to reconcile a fragmented self.",
-      "releaseInfo": "2003",
-      "runtime": "66 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "imdbRating": "5.6"
     },
     {
       "id": "tt0370694",
