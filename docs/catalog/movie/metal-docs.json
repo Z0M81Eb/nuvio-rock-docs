@@ -688,6 +688,23 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt3356550",
+      "type": "movie",
+      "name": "Slipknot: Goat",
+      "poster": "https://image.tmdb.org/t/p/w780/Adz99ZCRyWNFEjmArLIc6Q5e13g.jpg",
+      "posterShape": "poster",
+      "description": "The 10th Anniversary Special Edition features 2 CDs and 1 DVD. It includes the original Iowa album plus a bonus remix, the audio from the legendary \"Disasterpieces\" concert filmed in London in 2002. The DVD includes a brand new hour long film by the M. Shawn \"Clown\" Crahan that documents the chaotic Iowa cycle.",
+      "releaseInfo": "2011",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/teYJvkBR8q7qAlwgoXSUqomyiUT.jpg",
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt1646898",
       "type": "movie",
       "name": "Fix: The Ministry Movie",
@@ -702,7 +719,7 @@
         "Metal"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hoRxCRf4P1bXvpTk9JKRVsplEyo.jpg",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt1723126",
