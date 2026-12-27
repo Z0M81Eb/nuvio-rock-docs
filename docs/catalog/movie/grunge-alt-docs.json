@@ -907,6 +907,40 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eAyVDKMf8Gg2DWLqpzrVxgrrQ0s.jpg",
       "imdbRating": "6.0"
+    },
+    {
+      "id": "tt8937118",
+      "type": "movie",
+      "name": "Nirvana: Live and Loud",
+      "poster": "https://image.tmdb.org/t/p/w780/5kyp4pVHhfDwDuBkO2HQUdzVNBC.jpg",
+      "posterShape": "poster",
+      "description": "Just under a month after the taping of the legendary 'Unplugged', Nirvana would go on to record a concert for MTV during their 'In Utero' tour........it would be their last.",
+      "releaseInfo": "1993",
+      "runtime": "77 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/r5kwLcSGNrlUHi8iTuNPRI48cpL.jpg",
+      "imdbRating": "8.9"
+    },
+    {
+      "id": "tt3098958",
+      "type": "movie",
+      "name": "Video Macumba",
+      "poster": "https://image.tmdb.org/t/p/w780/lUhAmK0Zpj7yaFgX3hH1rKOQ3bG.jpg",
+      "posterShape": "poster",
+      "description": "Video compilation by Mike Patton featuring various shocking film clips such as coprophagia, BDSM, Budd Dwyer's suicide, a young boy drowning, Mr. Bungle's music video for “Travolta”, skits starring Mike Patton, and much, much more.",
+      "releaseInfo": "1991",
+      "runtime": "66 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/y99QcpZ5DxiUcJFN4ZeVTcSkFhn.jpg",
+      "imdbRating": "4.0"
     }
   ]
 }

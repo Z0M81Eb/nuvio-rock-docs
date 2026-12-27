@@ -85,6 +85,23 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt36219543",
+      "type": "movie",
+      "name": "Evolver 62",
+      "poster": "https://image.tmdb.org/t/p/w780/upTY7PuYeRSlugyIVHylutr5CRE.jpg",
+      "posterShape": "poster",
+      "description": "Globally-renowned historian Mark Lewisohn weaves an array of short, sharp stories into a savvy and surprising reveal of a band that's remained both cutting-edge and massively popular. Drawing from his extraordinary archive, Lewisohn zips through a galaxy of real lives and times, weaving curated artifacts into an entertaining narrative. Celebrating The Beatles' seminal year — 1962, the year that changed everything — the film explores the band's evolution through the very places and artifacts that shaped their story. Extending his celebrated stage show, Lewisohn takes the camera out of the theatre and onto the streets of Liverpool and London, to the sites where history unfolded. A compelling, surprising, and unmissable treat, EVOLVER:62 delivers unique viewing for Beatles fans, music lovers, and anyone curious about the moments that reshaped modern culture.",
+      "releaseInfo": "2026",
+      "runtime": "108 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2iF50igtFaY9Sy4sBizMwaNd5Pu.jpg",
+      "imdbRating": "6.0"
+    },
+    {
       "id": "tt36458116",
       "type": "series",
       "name": "Billy Joel: And So It Goes",
@@ -1516,23 +1533,6 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt15048772",
-      "type": "movie",
-      "name": "Elton John: Becoming Rocketman",
-      "poster": "https://image.tmdb.org/t/p/w780/j1d7evzv9C5bPKyj97SPGbWPJ53.jpg",
-      "posterShape": "poster",
-      "description": "2019 is the year of Elton John, with the release of the box office hit 'Rocketman', his autobiography and his final farewell tour all eyes are on the musical genius. We take a glimpse into his incredible journey and uncover the truth behind the turbulent and eccentric life of a superstar. Find out what it took for this shy young man to become 'Rocketman'.",
-      "releaseInfo": "2019",
-      "runtime": "58 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iwuGJCp9NWkt5R2z3OXDNttckYx.jpg",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt5666750",
       "type": "movie",
       "name": "WITCH: We Intend to Cause Havoc",
@@ -2529,6 +2529,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt1800669",
+      "type": "movie",
+      "name": "Better Than Something: Jay Reatard",
+      "poster": "https://image.tmdb.org/t/p/w780/bXOfkdAd1aI1uowgo6jOxE5Zb0f.jpg",
+      "posterShape": "poster",
+      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
+      "releaseInfo": "2012",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
+      "imdbRating": "5.1"
+    },
+    {
       "id": "tt10085000",
       "type": "movie",
       "name": "Romantic Warriors II: A Progressive Music Saga About Rock in Opposition",
@@ -3184,6 +3201,22 @@
       "imdbRating": "8.5"
     },
     {
+      "id": "tt0386752",
+      "type": "movie",
+      "name": "Rocket Brothers",
+      "poster": "https://image.tmdb.org/t/p/w780/oJivrpRbgWWGdjnm2gBtA0vbnsp.jpg",
+      "posterShape": "poster",
+      "description": "Rocket Brothers is a 2003 documentary film directed by photographer Kasper Torsting. It explores the ambitions, anxieties and joys of a creative process in the Danish rock band Kashmir. Torsting followed the band over a period of four years starting just after the success of their album The Good Life. In the documentary we follow the daily lives of the band members and come to witness their struggle against the expectations from both themselves and other people. We see the difficulties in overcoming amongst others writer's block, witness the conflicts amongst the group members and discover the profound respect and love with which they treat each other - all in the process of making the album Zitilites. Besides seeing the band writing the Zitilities album, we also witness their failed break-through in America, and lead singer Kasper Eistrup's audition for Roger Waters Pink Floyd tour. Eistrup auditioned as the lead singer and guitarist.",
+      "releaseInfo": "2003",
+      "runtime": "87 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt0404380",
       "type": "movie",
       "name": "The Rolling Stones: Tip of the Tongue",
@@ -3217,6 +3250,23 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt0347751",
+      "type": "movie",
+      "name": "Paul McCartney: Back in the U.S.",
+      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
+      "posterShape": "poster",
+      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
+      "releaseInfo": "2002",
+      "runtime": "121 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3232,6 +3282,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cceYdNDXpoOm6RgNooTUnl7EuDb.jpg",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0237343",
+      "type": "movie",
+      "name": "It's Black Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w780/7PhMfopjGaVcTDbNUM7F86o1fsr.jpg",
+      "posterShape": "poster",
+      "description": "A star-studded tribute (from the creators of That's Entertainment) to the contributions of Afro-Americans in film over the last century. Vanessa Williams traces the struggles and triumphs of the superstars of music and film. Among the many artists featured are: Whitney Houston, Ella Fitzgerald, Sammy Davis Jr., Diana Ross, Michael Jackson, Cab Calloway, Bill \"Bojangles\" Robinson, Ella Fitzgerald, and Little Richard, Also included are today's contemporary superstars: Snoop Dogg, Ice T, Quincy Jones, Spike Lee, Russell Simmons, and many, more! 80 minutes plus DVD bonus features.",
+      "releaseInfo": "2002",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.7"
     },
     {
       "id": "tt0829122",
@@ -3534,6 +3600,22 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3633,21 +3715,21 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt0381210",
+      "id": "tt0289701",
       "type": "movie",
-      "name": "David Bowie: Glass Spider",
-      "poster": "https://image.tmdb.org/t/p/w780/fnE8y3lwNVMKfkq4WOsvERZW8Mg.jpg",
+      "name": "Elvis '56",
+      "poster": "https://image.tmdb.org/t/p/w780/dP8adkp88JfOPPRXaMUZwqKlSno.jpg",
       "posterShape": "poster",
-      "description": "A chronicle of the eight shows held by the British singer David Bowie at the Sydney Entertainment Centre, Australia, in November 1987, during the Glass Spider Tour, in promotion of his album Never Let Me Down.",
+      "description": "The year Elvis Presley went from rising star to pop culture sensation is chronicled through rare footage, interviews and that pelvis-gyrating music.",
       "releaseInfo": "1988",
-      "runtime": "105 min",
+      "runtime": "61 min",
       "genres": [
         "Documentary",
         "Music",
         "Classic Rock"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fVQkuIDJ1mr3ZWzJ8a2JyDctEUV.jpg",
-      "imdbRating": "8.4"
+      "background": "https://image.tmdb.org/t/p/w1280/2acl0Jkte8KNffXNHt2lLm7blnV.jpg",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt0092758",
@@ -3989,23 +4071,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt0067275",
-      "type": "movie",
-      "name": "Joe Cocker: Mad Dogs & Englishmen",
-      "poster": "https://image.tmdb.org/t/p/w780/mV0CSLNLQNhP4QU99JTbSi21kXB.jpg",
-      "posterShape": "poster",
-      "description": "\"Joe Cocker - the Rotating Rocker - and his 42 member communal touring company Mad Dogs & Englishmen with the Master of Space and Time Leon Russell - see them perform in the pleasure palaces of America - it's a moving picture\" says the classic film poster.  See this spectacular rock 'n' roll tour documentary and get a dramatic visual record that captures the spirit of the hippie era with mind-blowing performances, crazy backstage footage, and spaced-out interviews. Supporting cast includes Claudia Lennear, Rita Coolidge, Sherman Jones reciting \"Face on the Barroom Floor,\" and Canina the dog.",
-      "releaseInfo": "1971",
-      "runtime": "117 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/deRmanOSVBImDicIVqNGtzU85wN.jpg",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0065687",
       "type": "movie",
       "name": "Elvis: That's the Way It Is",
@@ -4090,23 +4155,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0061149",
-      "type": "movie",
-      "name": "The Velvet Underground and Nico: A Symphony of Sound",
-      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
-      "posterShape": "poster",
-      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
-      "releaseInfo": "1966",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt0060167",
       "type": "movie",
       "name": "The Big T.N.T. Show",
@@ -4139,6 +4187,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/u0roLAK5EXC1JnGGMggasPojpj1.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0058744",
+      "type": "movie",
+      "name": "What's Happening! The Beatles in the USA",
+      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
+      "posterShape": "poster",
+      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
+      "releaseInfo": "1964",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
+      "imdbRating": "7.5"
     }
   ]
 }

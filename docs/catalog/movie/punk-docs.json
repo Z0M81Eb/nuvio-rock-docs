@@ -238,6 +238,23 @@
       "imdbRating": "5.6"
     },
     {
+      "id": "tt10404910",
+      "type": "movie",
+      "name": "Wake Up Punk",
+      "poster": "https://image.tmdb.org/t/p/w780/aVagEL3QUzg3ETdKh7kVHWcXzz5.jpg",
+      "posterShape": "poster",
+      "description": "Joe Corré, son of punk visionaries Vivienne Westwood and Malcolm McLaren, burns an estimated £5M worth of punk memorabilia protesting the commodification of punk. The film takes this incendiary act of ‘cultural terrorism’ and the questions it raised to explore the lifespan and true worth of punk - the 20th century's most volatile movement.",
+      "releaseInfo": "2022",
+      "runtime": "85 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1gqWx8LCcWzieEYXrRY9JDpnmPw.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt9174746",
       "type": "movie",
       "name": "Rebel Dread",
@@ -795,6 +812,22 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt2191618",
+      "type": "movie",
+      "name": "Every Everything: The Music, Life & Times of Grant Hart",
+      "poster": "https://image.tmdb.org/t/p/w780/5h601lOxUHLmgJ2Y9ajag68Vz07.jpg",
+      "posterShape": "poster",
+      "description": "A rock & roll Fog of War about Hüsker Dü's legendary singer/songwriter Grant Hart.",
+      "releaseInfo": "2013",
+      "runtime": "97 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4F4RJjSQpHH7PjOYP74zvOIpzCJ.jpg"
+    },
+    {
       "id": "tt2417154",
       "type": "movie",
       "name": "Filmage: The Story of Descendents/All",
@@ -912,21 +945,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt2461726",
-      "type": "movie",
-      "name": "Circle Jerks: My Career as a Jerk",
-      "poster": "https://image.tmdb.org/t/p/w780/oJyWGPPhbvAyBxPv3iDCuWz2Oif.jpg",
-      "posterShape": "poster",
-      "description": "From the beginning, LA punk band the Circle Jerks were rooted in controversy. Formed by ex members of Black Flag and Red Cross (now Redd Kross) in late 1979, the band came to encapsulate the image, sound and energy of California Hardcore Punk. Filmmaker David Markey (1991: The Year Punk Broke, The Slog Movie) mixes in-depth interviews, rare live footage and historical perspective to illustrate the story of one of the most influential bands in the American underground. My Career as a Jerk follows the band from their early days and classic debut to navigating the independent label and touring scene of the 80s to the addictions, fights and injuries that forced their break up. Of course the story doesn't quite end there.",
-      "releaseInfo": "2012",
-      "runtime": "96 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ]
-    },
-    {
       "id": "tt5645388",
       "type": "movie",
       "name": "Punk Revolution NYC",
@@ -942,6 +960,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/oneVE700lcgGgZHHvw0B76heopa.jpg",
       "imdbRating": "5.0"
+    },
+    {
+      "id": "tt2243163",
+      "type": "movie",
+      "name": "Bad Brains: A Band in DC",
+      "poster": "https://image.tmdb.org/t/p/w780/djgAaUNXmajvSEm2FXnlpq4ZraC.jpg",
+      "posterShape": "poster",
+      "description": "Bad Brains are one of the most important and influential American bands still working today. They melded punk and reggae into an innovative style that has yet to be copied. Their impact and influence can be heard in groups like Beastie Boys, No Doubt, Nirvana, Jane's Addiction and countless more. Despite the troubles of an eccentric front man they have stayed together for 30 years without ever reaching the level of success so many think they deserve. Using rare archival footage and original comic illustrations the film re-constructs Bad Brains' rich and complicated history.",
+      "releaseInfo": "2012",
+      "runtime": "104 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lyQnsiycoPWQbh3BGG4qbH7LQ1M.jpg",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt2210236",
@@ -1124,22 +1159,6 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt1395164",
-      "type": "movie",
-      "name": "Burning Down the House: The Story of CBGB",
-      "poster": "https://image.tmdb.org/t/p/w780/4EQ3qQFTxgBDUSwrdRdRhZ8Sz2z.jpg",
-      "posterShape": "poster",
-      "description": "An East Village performance space fought against the Bowery homeless shelter who threatened to shut them down. Some of the most iconic figures in music have performed here.",
-      "releaseInfo": "2009",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt1160424",
       "type": "movie",
       "name": "Who Killed Nancy?",
@@ -1174,23 +1193,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt1260649",
-      "type": "movie",
-      "name": "Angels & Airwaves: Start the Machine",
-      "poster": "https://image.tmdb.org/t/p/w780/fYYewWzxo1KoucJ5uE4DKxsRmaH.jpg",
-      "posterShape": "poster",
-      "description": "Featuring an interview with frontman Tom DeLonge discussing the high-profile breakup of his ex-band, blink-182, this documentary takes viewers into the studio as supergroup Angels & Airwaves records their debut album, \"We Don't Need to Whisper.\" The video also includes Angels & Airwaves onstage at their blistering best during stops on their 2006 tour, along with insights into the lives of the band members.",
-      "releaseInfo": "2008",
-      "runtime": "79 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mHh4KAL6vhF1yuInXoXLXbboOEQ.jpg",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt1274725",
       "type": "movie",
       "name": "I Need That Record!",
@@ -1222,21 +1224,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9H238fST6cNkq2y1oRRQrs2Igb1.jpg",
       "imdbRating": "6.1"
-    },
-    {
-      "id": "tt1340142",
-      "type": "movie",
-      "name": "You Weren't There: A History of Chicago Punk 1977–1984",
-      "poster": "https://image.tmdb.org/t/p/w780/4UiyWA0yixqbWoAayYw1KQBNar0.jpg",
-      "posterShape": "poster",
-      "description": "Often overshadowed by the stars of the New York scene, Chicago punk gets its day in the limelight in this raw documentary that captures the noisemakers and tastemakers who left their mark at venues like La Mere Vipere and Oz.",
-      "releaseInfo": "2007",
-      "runtime": "120 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ]
     },
     {
       "id": "tt1080761",
@@ -1552,6 +1539,22 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt0379162",
+      "type": "movie",
+      "name": "Afro-Punk",
+      "poster": "https://image.tmdb.org/t/p/w780/43jWAoPMJAjV5sD4qaZGfT0IWRV.jpg",
+      "posterShape": "poster",
+      "description": "This film, which many may assume is a historical punk documentary, actually is an honest and needed treatment of race and identity. Punk and Hardcore music is simply the microcosm in which it is told. First time Director, James Spooner, in telling this story, has opened new dialogues on these crucial subject both intra and interracially. Many times funny, sometimes sobering, a wake up call to America. An examination of the duality of racial identity that DuBois called \"double consciousness.\" What could have been \"The Bad Brains Story\" is a story about kids, alienated by two cultures and two communities. Many of these punk and hardcore kids have never questioned their role in the punk scene or the black community until their interviews, and it's obvious as they struggle on camera to reconcile a fragmented self.",
+      "releaseInfo": "2003",
+      "runtime": "66 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "imdbRating": "5.6"
+    },
+    {
       "id": "tt0370694",
       "type": "movie",
       "name": "Hey! Is Dee Dee Home?",
@@ -1583,23 +1586,6 @@
         "Punk"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/vs4TxhEW6A9wMt3GRqJgjfYkzpe.jpg",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt0366227",
-      "type": "movie",
-      "name": "Betty Blowtorch: And Her Amazing True Life Adventures",
-      "poster": "https://image.tmdb.org/t/p/w780/dAK5LMwG9Ql2ymjbDpyiq69vTEz.jpg",
-      "posterShape": "poster",
-      "description": "For two years, filmmaker and music video director Anthony Scarpa followed the all-girl punk rock band Betty Blowtorch, documenting their ferocious sound and dangerously low-tech pyrotechnic shows, unaware of the turmoil and tragedy that he will ultimately capture. From their near rise to the top of the major labels, to their ultimate sad end, this critically-acclaimed rock n roll tragedy features the band Betty Blowtorch, as well as other rockers such as Duff McKagan (Guns N Roses, Velvet Revolver), Vanilla Ice, Dez Cadena (Black Flag), Jennifer Finch (L7), Kevin Baldes (LiT), and many others.",
-      "releaseInfo": "2003",
-      "runtime": "98 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ggCtE5xtadtIwcCgT1ZcYc5HvVr.jpg",
       "imdbRating": "9.0"
     },
     {
@@ -1816,23 +1802,6 @@
         "Punk"
       ],
       "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0285510",
-      "type": "movie",
-      "name": "Dead Kennedys: DMPO's on Broadway",
-      "poster": "https://image.tmdb.org/t/p/w780/q3UdNuyencMX2P5rSJVKgWVZKeS.jpg",
-      "posterShape": "poster",
-      "description": "This 58 minute DVD video is one of the Dead Kennedy's last ever live concerts, captured on film just months before their breakup in 1984. This 14-song performance at San Francisco's On Broadway catches Jello and company at the height of their punk powers.",
-      "releaseInfo": "1985",
-      "runtime": "58 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Punk"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eKgglqwtzoZFcaOgZoyNdT6vVVq.jpg",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0198307",
