@@ -487,6 +487,23 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt4267610",
+      "type": "movie",
+      "name": "Slash: Raised On the Sunset Strip",
+      "poster": "https://image.tmdb.org/t/p/w780/6pjg3Pp4PZnzCslAZhBgtPsZ05l.jpg",
+      "posterShape": "poster",
+      "description": "A Directv and Guitar Center documentary highlighting the iconic rock guitarist, Slash. Featuring interviews with Dave Grohl, Joe Perry, Alice Cooper, Duff Mckagan, Nikki Sixx, and many more...",
+      "releaseInfo": "2014",
+      "runtime": "71 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bWtYJ1Z8bHmjMt2uezuL8Bj748R.jpg",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt4035798",
       "type": "movie",
       "name": "Made in Japan: The Rise of Deep Purple Mk II",
@@ -922,23 +939,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5OCyFTkimdTef3Y3S6MbuTJyNMo.jpg",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt2343507",
-      "type": "movie",
-      "name": "Sonata Arctica - For the Sake of Revenge",
-      "poster": "https://image.tmdb.org/t/p/w780/8sNoKo5tRIrN1S8FURzcK1UY8b0.jpg",
-      "posterShape": "poster",
-      "description": "A live album and DVD recorded by the Finnish power metal band Sonata Arctica. It was recorded at Shibuya AX, Tokyo, Japan on February 5, 2005.",
-      "releaseInfo": "2006",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Metal"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/h55gKp6H1wwnKhZR4g8QLzT6eIa.jpg",
-      "imdbRating": "7.5"
     },
     {
       "id": "tt0982864",

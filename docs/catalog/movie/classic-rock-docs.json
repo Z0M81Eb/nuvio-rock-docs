@@ -115,7 +115,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/iFAZ89ziLF6oLChvGid1I9pZo7E.jpg",
-      "imdbRating": "8.6"
+      "imdbRating": "8.5"
     },
     {
       "id": "tt35931046",
@@ -2004,23 +2004,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt5465814",
-      "type": "movie",
-      "name": "Fats Domino and The Birth of Rock ‘n’ Roll",
-      "poster": "https://image.tmdb.org/t/p/w780/d5ZL7L56nSBLEXk9zuSODcSe4pj.jpg",
-      "posterShape": "poster",
-      "description": "One of the most popular rockers of the 1950s and early 60s, Fats Domino and his record sales were rivaled then only by Elvis Presley. With his boogie-woogie piano playing rooted in blues, rhythm & blues, and jazz, he became one of the inventors, along with Presley, Chuck Berry, Jerry Lee Lewis and Little Richard, of rock ‘n’ roll, a revolutionary genre that united young black and white audiences.",
-      "releaseInfo": "2016",
-      "runtime": "85 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mJkCcBlPXMBszbXWmVEhWXE0cdV.jpg",
-      "imdbRating": "5.0"
-    },
-    {
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
@@ -2478,6 +2461,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1919404",
+      "type": "movie",
+      "name": "Produced by George Martin",
+      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
+      "posterShape": "poster",
+      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
+      "releaseInfo": "2012",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2527,23 +2527,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/bXOfkdAd1aI1uowgo6jOxE5Zb0f.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3250,23 +3233,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0347751",
-      "type": "movie",
-      "name": "Paul McCartney: Back in the U.S.",
-      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
-      "posterShape": "poster",
-      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
-      "releaseInfo": "2002",
-      "runtime": "121 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3349,6 +3315,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/fz4kae4b8pClilyKkZcq3cGDD7B.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0268908",
+      "type": "movie",
+      "name": "Ali Farka Touré: Springing from the Roots",
+      "poster": "https://image.tmdb.org/t/p/w780/64Du1unoBSQI3Qi8XvXgnpveDTM.jpg",
+      "posterShape": "poster",
+      "description": "Ali Farka Touré, the gifted musician and farmer, came from Timbuktu. Yes, there is a place called Timbuktu and it’s in Africa, in the loop of the Niger to be precise. As a child Ali never learned to read or write, but his early passion for a home-made one-string, violin-like instrument led him away from his humble roots to the music festivals of Europe in the 60’s. Critics and fans alike have compared his music to the Soul-Blues magic of greats like B.B. King, John Lee Hooker...even Eric Clapton. Ironically he had never heard their “sound” before creating his music. Amazingly, his sound is authentic Blues....and through it, we can hear the native roots, the origins of the Afro-centric rhythms found in Soul, Blues and Jazz! These Afro-centric sounds, which found their way across the seas to America during the era of slavery, preserved and transformed into modern Jazz, are the essence of Ali’s music.",
+      "releaseInfo": "2000",
+      "runtime": "52 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3SqcW51uSyw0VLyPeSnIOxoBgXo.jpg",
+      "imdbRating": "9.0"
     },
     {
       "id": "tt0243925",
@@ -3600,22 +3583,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3662,6 +3629,22 @@
         "Classic Rock"
       ],
       "imdbRating": "8.3"
+    },
+    {
+      "id": "tt0268765",
+      "type": "movie",
+      "name": "Yardbirds",
+      "poster": "https://image.tmdb.org/t/p/w780/mU26Hqa08oQDDeXMYtoRzDxnQO7.jpg",
+      "posterShape": "poster",
+      "description": "With Eric Clapton, Jeff Beck, and Jimmy Page as successive lead guitarists, The Yardbirds were one of rock's greatest bands. Kicking into high gear in 1964 behind Eric Clapton's blistering lead guitar, the led the British blues revival, becoming the prototype for late-'60s psychedelia. When Clapton left, soon joining John Mayall's Bluesbreakers, Jeff Beck stepped in. Then Jimmy Page joined, and he and Beck shared lead guitar in what was potentially the best rock band in the world. When Beck departed in 1966 (forming the Jeff Beck Group the following year), Page took the band into a heavier, more experimental direction that eventually became the genesis of Led Zeppelin. In this definitive documentary, the band performs all their classic tracks, and the members recall the explosive beginning of rock's second wave--when they were the most blues-wailing band in the land.",
+      "releaseInfo": "1992",
+      "runtime": "52 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
     },
     {
       "id": "tt0094743",
@@ -3780,23 +3763,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xqAtUKnLW1bi5a6vuOHQr2ObRDS.jpg",
       "imdbRating": "5.2"
-    },
-    {
-      "id": "tt0260768",
-      "type": "movie",
-      "name": "The Real Buddy Holly Story",
-      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
-      "posterShape": "poster",
-      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
-      "releaseInfo": "1985",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
-      "imdbRating": "6.3"
     },
     {
       "id": "tt0089035",
@@ -4155,6 +4121,23 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt0061149",
+      "type": "movie",
+      "name": "The Velvet Underground and Nico: A Symphony of Sound",
+      "poster": "https://image.tmdb.org/t/p/w780/jk6kZUhHmrJYIqQoUlghKtZozCm.jpg",
+      "posterShape": "poster",
+      "description": "The film depicts a rehearsal of The Velvet Underground including Nico, and is essentially one long loose improvisation.",
+      "releaseInfo": "1966",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4ZdXjwTGTdblhjiOGgRaK1XHqT1.jpg",
+      "imdbRating": "7.1"
+    },
+    {
       "id": "tt0060167",
       "type": "movie",
       "name": "The Big T.N.T. Show",
@@ -4187,23 +4170,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/u0roLAK5EXC1JnGGMggasPojpj1.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0058744",
-      "type": "movie",
-      "name": "What's Happening! The Beatles in the USA",
-      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
-      "posterShape": "poster",
-      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
-      "releaseInfo": "1964",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
-      "imdbRating": "7.5"
     }
   ]
 }
