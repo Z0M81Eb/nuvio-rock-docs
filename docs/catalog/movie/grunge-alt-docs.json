@@ -793,14 +793,14 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt0326598",
+      "id": "tt0310168",
       "type": "movie",
-      "name": "Lightning Bolt: The Power of Salad & Milkshakes",
-      "poster": "https://image.tmdb.org/t/p/w780/bJFCTCpbIPtBWuxaxOmelVgRioH.jpg",
+      "name": "Rising Low",
+      "poster": "https://image.tmdb.org/t/p/w780/3OECEz7ZOgBwlws6tMzM83Sgs4J.jpg",
       "posterShape": "poster",
-      "description": "This documentary film follows the avant-garde duo of the Providence, Rhode Island noise rock band Lightning Bolt, Brian Gibson and Brian Chippendale, through a tour of the states, along with interviews of the band and their friends and family.",
+      "description": "Based on the life and death of Gov't Mule bassist Allen Woody, and the making of a double-disc tribute album (Gov't Mule's The Deep End , Volumes 1 &amp; 2) featuring a host of legendary bass players. Throughout the film, director Mike Gordon (of Phish, who also plays on the album) interviews Woody's family and bandmates and also discusses the philosophy and technique of bass playing with a number of the instrument's legends, including Chris Squire, Les Claypool, John Entwistle, Flea, Bootsy Collins, Mike Watt, Roger Glover and others.",
       "releaseInfo": "2002",
-      "runtime": "71 min",
+      "runtime": "88 min",
       "genres": [
         "Documentary",
         "Music",
@@ -906,6 +906,22 @@
         "Grunge & Alternative"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eAyVDKMf8Gg2DWLqpzrVxgrrQ0s.jpg",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt0296474",
+      "type": "movie",
+      "name": "1996 VH1 Honors",
+      "poster": "https://image.tmdb.org/t/p/w780/5Xhq0Int3PnQlkejUjtnWLEKgA1.jpg",
+      "posterShape": "poster",
+      "description": "In 1996, VH1 organized a benefit concert for Witness with Human Rights First. Robin Williams filmed a moving message for the concert on the power of individuals and video to document and impact important human rights issues.  The global activist organization Witness provides video cameras to human rights groups to document abuses, so it was fitting that rocker Rod Stewart launched Sunday's 'VH1 Honors' tertainment world, with performances by Witness co-founder Peter Gabriel, Bryan Adams, Don Henley, R.E.M. lead singer Michael Stipe (also a Witness co-founder), Natalie Merchant, Gloria Estefan and Pete Townshend. Celebrity presenters included Academy Award-winning actress (and Robbins mate  The concert raised $350,000 for Witness, formed in 1992",
+      "releaseInfo": "1996",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
       "imdbRating": "6.0"
     },
     {

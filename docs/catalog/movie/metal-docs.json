@@ -941,6 +941,23 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt2343507",
+      "type": "movie",
+      "name": "Sonata Arctica - For the Sake of Revenge",
+      "poster": "https://image.tmdb.org/t/p/w780/8sNoKo5tRIrN1S8FURzcK1UY8b0.jpg",
+      "posterShape": "poster",
+      "description": "A live album and DVD recorded by the Finnish power metal band Sonata Arctica. It was recorded at Shibuya AX, Tokyo, Japan on February 5, 2005.",
+      "releaseInfo": "2006",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Metal"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h55gKp6H1wwnKhZR4g8QLzT6eIa.jpg",
+      "imdbRating": "7.5"
+    },
+    {
       "id": "tt0982864",
       "type": "movie",
       "name": "Classic Albums: Motörhead - Ace of Spades",

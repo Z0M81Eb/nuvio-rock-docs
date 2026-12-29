@@ -2021,23 +2021,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt5161392",
-      "type": "movie",
-      "name": "The Ties That Bind: The Making of The River",
-      "poster": "https://image.tmdb.org/t/p/w780/dfCV4CNOtCNNbBEHgVDIoXWCDHP.jpg",
-      "posterShape": "poster",
-      "description": "Employing an intimate interview style, Grammy- and Emmy®-winning filmmaker Thom Zimny showcases Bruce Springsteen’s first-person take on his writing process. Offering an in-depth discussion on the origins of key tracks from his first double album, The River, Springsteen shares how they were developed, from the notebook page to the studio to, most viscerally, the concert stage. Interspersed throughout the interview are his acoustic versions of several defining tracks from The River, including “Two Hearts,” “The River,” “Independence Day,” “Hungry Heart,” “Point Blank” and “Wreck on the Highway.”",
-      "releaseInfo": "2015",
-      "runtime": "57 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/im78S8rKqFB3yaH4haFGfNwWqOQ.jpg",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt5172570",
       "type": "movie",
       "name": "David Gilmour: Wider Horizons",
@@ -2527,6 +2510,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1800669",
+      "type": "movie",
+      "name": "Better Than Something: Jay Reatard",
+      "poster": "https://image.tmdb.org/t/p/w780/bXOfkdAd1aI1uowgo6jOxE5Zb0f.jpg",
+      "posterShape": "poster",
+      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
+      "releaseInfo": "2012",
+      "runtime": "89 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
+      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3233,6 +3233,23 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt0347751",
+      "type": "movie",
+      "name": "Paul McCartney: Back in the U.S.",
+      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
+      "posterShape": "poster",
+      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
+      "releaseInfo": "2002",
+      "runtime": "121 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3315,23 +3332,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/fz4kae4b8pClilyKkZcq3cGDD7B.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0268908",
-      "type": "movie",
-      "name": "Ali Farka Touré: Springing from the Roots",
-      "poster": "https://image.tmdb.org/t/p/w780/64Du1unoBSQI3Qi8XvXgnpveDTM.jpg",
-      "posterShape": "poster",
-      "description": "Ali Farka Touré, the gifted musician and farmer, came from Timbuktu. Yes, there is a place called Timbuktu and it’s in Africa, in the loop of the Niger to be precise. As a child Ali never learned to read or write, but his early passion for a home-made one-string, violin-like instrument led him away from his humble roots to the music festivals of Europe in the 60’s. Critics and fans alike have compared his music to the Soul-Blues magic of greats like B.B. King, John Lee Hooker...even Eric Clapton. Ironically he had never heard their “sound” before creating his music. Amazingly, his sound is authentic Blues....and through it, we can hear the native roots, the origins of the Afro-centric rhythms found in Soul, Blues and Jazz! These Afro-centric sounds, which found their way across the seas to America during the era of slavery, preserved and transformed into modern Jazz, are the essence of Ali’s music.",
-      "releaseInfo": "2000",
-      "runtime": "52 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3SqcW51uSyw0VLyPeSnIOxoBgXo.jpg",
-      "imdbRating": "9.0"
     },
     {
       "id": "tt0243925",
@@ -3583,6 +3583,22 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt1609165",
+      "type": "movie",
+      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
+      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
+      "posterShape": "poster",
+      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
+      "releaseInfo": "1993",
+      "runtime": "92 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3730,22 +3746,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/hYbzLECmri38TIIeVrWoARTHWbg.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0093285",
-      "type": "movie",
-      "name": "It Was Twenty Years Ago Today",
-      "poster": "https://image.tmdb.org/t/p/w780/eQmxC1W9oFxfG79f1d4gr4A0uLV.jpg",
-      "posterShape": "poster",
-      "description": "An examination of the classic rock album, Sgt. Pepper's Lonely Hearts Club Band, and the year of its debut, 1967.",
-      "releaseInfo": "1987",
-      "runtime": "105 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
     },
     {
       "id": "tt0175471",
