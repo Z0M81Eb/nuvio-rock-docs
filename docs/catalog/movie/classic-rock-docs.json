@@ -1028,23 +1028,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt11811310",
-      "type": "movie",
-      "name": "The Pedal Movie",
-      "poster": "https://image.tmdb.org/t/p/w780/2ykbFE2YRhuZUs8RxS7qGzQ2nrE.jpg",
-      "posterShape": "poster",
-      "description": "For the first time ever, the story of guitar pedals and effects will be told by the people who make them and the artists that use them. Coming in 2021, The Pedal Movie, Reverb's first-ever feature-length film, will dive into the culture of pedals and tell the story of how a small industry grew from a handful of companies into the galaxy of different makers building pedals today.",
-      "releaseInfo": "2021",
-      "runtime": "142 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vAR0QTnTCDInkVEkS9s62Bm1ieF.jpg",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt14450630",
       "type": "movie",
       "name": "What Drives Us",
@@ -1060,6 +1043,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/jJGNnLBgCgp5jlSJnbo2Z0PVEx9.jpg",
       "imdbRating": "6.8"
+    },
+    {
+      "id": "tt11811310",
+      "type": "movie",
+      "name": "The Pedal Movie",
+      "poster": "https://image.tmdb.org/t/p/w780/2ykbFE2YRhuZUs8RxS7qGzQ2nrE.jpg",
+      "posterShape": "poster",
+      "description": "For the first time ever, the story of guitar pedals and effects will be told by the people who make them and the artists that use them. Coming in 2021, The Pedal Movie, Reverb's first-ever feature-length film, will dive into the culture of pedals and tell the story of how a small industry grew from a handful of companies into the galaxy of different makers building pedals today.",
+      "releaseInfo": "2021",
+      "runtime": "142 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vAR0QTnTCDInkVEkS9s62Bm1ieF.jpg",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt14314826",
@@ -2004,6 +2004,23 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt5465814",
+      "type": "movie",
+      "name": "Fats Domino and The Birth of Rock ‘n’ Roll",
+      "poster": "https://image.tmdb.org/t/p/w780/d5ZL7L56nSBLEXk9zuSODcSe4pj.jpg",
+      "posterShape": "poster",
+      "description": "One of the most popular rockers of the 1950s and early 60s, Fats Domino and his record sales were rivaled then only by Elvis Presley. With his boogie-woogie piano playing rooted in blues, rhythm & blues, and jazz, he became one of the inventors, along with Presley, Chuck Berry, Jerry Lee Lewis and Little Richard, of rock ‘n’ roll, a revolutionary genre that united young black and white audiences.",
+      "releaseInfo": "2016",
+      "runtime": "85 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mJkCcBlPXMBszbXWmVEhWXE0cdV.jpg",
+      "imdbRating": "5.0"
+    },
+    {
       "id": "tt3807496",
       "type": "movie",
       "name": "Now More than Ever: The History of Chicago",
@@ -2444,23 +2461,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt1919404",
-      "type": "movie",
-      "name": "Produced by George Martin",
-      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
-      "posterShape": "poster",
-      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
-      "releaseInfo": "2012",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2510,23 +2510,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/bXOfkdAd1aI1uowgo6jOxE5Zb0f.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3116,23 +3099,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0446689",
-      "type": "movie",
-      "name": "Elvis by the Presleys",
-      "poster": "https://image.tmdb.org/t/p/w780/rdYML6V994npU7RKcnjijLIJ8Fj.jpg",
-      "posterShape": "poster",
-      "description": "Priscilla Presley, her daughter, their family and their friends open their hearts in the backdrop of Graceland's memories with much modesty and emotion.",
-      "releaseInfo": "2005",
-      "runtime": "98 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/h7Cj8MnFVj9ite3NAqBrqFajuy8.jpg",
-      "imdbRating": "5.6"
-    },
-    {
       "id": "tt0343107",
       "type": "movie",
       "name": "Tom Dowd & The Language of Music",
@@ -3233,23 +3199,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0347751",
-      "type": "movie",
-      "name": "Paul McCartney: Back in the U.S.",
-      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
-      "posterShape": "poster",
-      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
-      "releaseInfo": "2002",
-      "runtime": "121 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3300,23 +3249,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt0321744",
-      "type": "movie",
-      "name": "Come Together: A Night for John Lennon's Words & Music",
-      "poster": "https://image.tmdb.org/t/p/w780/pOsYHtHddxv62WqbJHhGrTNp5Kn.jpg",
-      "posterShape": "poster",
-      "description": "Come Together: A Night for John Lennon's Words and Music was a 2001 television program tribute to John Lennon. It aired on TNT and The WB.  Originally planned to celebrate Lennon's accomplishments, the concert took place on October 2, 2001 at Radio City Music Hall in New York City, shortly after 9/11, and exactly one week before the 61st anniversary of Lennon's birth. It was dedicated to \"New York City and its people\" and presented as a fundraiser for the Robin Hood Foundation.[1]  The concert was named for Lennon's Beatles song, \"Come Together\".",
-      "releaseInfo": "2001",
-      "runtime": "90 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kOfa60LUu7TcPBQ3tODkjk3bFlj.jpg",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt0281372",
       "type": "movie",
       "name": "Wingspan",
@@ -3332,6 +3264,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/fz4kae4b8pClilyKkZcq3cGDD7B.jpg",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0268908",
+      "type": "movie",
+      "name": "Ali Farka Touré: Springing from the Roots",
+      "poster": "https://image.tmdb.org/t/p/w780/64Du1unoBSQI3Qi8XvXgnpveDTM.jpg",
+      "posterShape": "poster",
+      "description": "Ali Farka Touré, the gifted musician and farmer, came from Timbuktu. Yes, there is a place called Timbuktu and it’s in Africa, in the loop of the Niger to be precise. As a child Ali never learned to read or write, but his early passion for a home-made one-string, violin-like instrument led him away from his humble roots to the music festivals of Europe in the 60’s. Critics and fans alike have compared his music to the Soul-Blues magic of greats like B.B. King, John Lee Hooker...even Eric Clapton. Ironically he had never heard their “sound” before creating his music. Amazingly, his sound is authentic Blues....and through it, we can hear the native roots, the origins of the Afro-centric rhythms found in Soul, Blues and Jazz! These Afro-centric sounds, which found their way across the seas to America during the era of slavery, preserved and transformed into modern Jazz, are the essence of Ali’s music.",
+      "releaseInfo": "2000",
+      "runtime": "52 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3SqcW51uSyw0VLyPeSnIOxoBgXo.jpg",
+      "imdbRating": "9.0"
     },
     {
       "id": "tt0243925",
@@ -3583,22 +3532,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3814,23 +3747,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uoTyRYXDGOxMW0OwNw8ni4rJVuE.jpg",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0495236",
-      "type": "movie",
-      "name": "The Police: Around The World",
-      "poster": "https://image.tmdb.org/t/p/w780/3kno9bcIlVnjv7Zgb634axg6XxG.jpg",
-      "posterShape": "poster",
-      "description": "During 1977-1981 The Police went on a truly global tour which took them through more than a dozen countries, including many that most Rock bands of the period would fail to reach. This film features highlights of the tour which include stops in Japan, Hong Kong, India, Egypt, Australia and Latin America.  Recorded live during the tour are 16 songs featured in this film, However this is more than a video rock concert - including many humourous off-stage shots that show the band sampling some of the sights, customs and culture of the lands their fans call home",
-      "releaseInfo": "1982",
-      "runtime": "76 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/g5qD2kpDECpmExEHBpam3z1Z2QV.jpg",
-      "imdbRating": "8.3"
     },
     {
       "id": "tt0083193",
