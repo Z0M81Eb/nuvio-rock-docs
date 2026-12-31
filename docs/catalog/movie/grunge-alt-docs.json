@@ -793,22 +793,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt0310168",
-      "type": "movie",
-      "name": "Rising Low",
-      "poster": "https://image.tmdb.org/t/p/w780/3OECEz7ZOgBwlws6tMzM83Sgs4J.jpg",
-      "posterShape": "poster",
-      "description": "Based on the life and death of Gov't Mule bassist Allen Woody, and the making of a double-disc tribute album (Gov't Mule's The Deep End , Volumes 1 &amp; 2) featuring a host of legendary bass players. Throughout the film, director Mike Gordon (of Phish, who also plays on the album) interviews Woody's family and bandmates and also discusses the philosophy and technique of bass playing with a number of the instrument's legends, including Chris Squire, Les Claypool, John Entwistle, Flea, Bootsy Collins, Mike Watt, Roger Glover and others.",
-      "releaseInfo": "2002",
-      "runtime": "88 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt0351127",
       "type": "movie",
       "name": "Jeff Buckley: Everybody Here Wants You",
@@ -924,40 +908,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/r5kwLcSGNrlUHi8iTuNPRI48cpL.jpg",
       "imdbRating": "8.9"
-    },
-    {
-      "id": "tt3098958",
-      "type": "movie",
-      "name": "Video Macumba",
-      "poster": "https://image.tmdb.org/t/p/w780/lUhAmK0Zpj7yaFgX3hH1rKOQ3bG.jpg",
-      "posterShape": "poster",
-      "description": "Video compilation by Mike Patton featuring various shocking film clips such as coprophagia, BDSM, Budd Dwyer's suicide, a young boy drowning, Mr. Bungle's music video for “Travolta”, skits starring Mike Patton, and much, much more.",
-      "releaseInfo": "1991",
-      "runtime": "66 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/y99QcpZ5DxiUcJFN4ZeVTcSkFhn.jpg",
-      "imdbRating": "4.0"
-    },
-    {
-      "id": "tt0163349",
-      "type": "movie",
-      "name": "R.E.M.: Tourfilm",
-      "poster": "https://image.tmdb.org/t/p/w780/wkOnrlESq8PvjljQyuj8E2qhxgl.jpg",
-      "posterShape": "poster",
-      "description": "Tourfilm (1990) is a documentary-style concert film by American rock band R.E.M. The film chronicles the band's 1989 Green tour of North America. Produced by frontman Michael Stipe and director Jim McKay, the black-and-white film features aspects of avant-garde and experimental filmmaking, including handheld camera shots and stock footage.",
-      "releaseInfo": "1990",
-      "runtime": "83 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eeWJpIW5B5mt04SN4COXdcWCDj1.jpg",
-      "imdbRating": "8.0"
     }
   ]
 }
