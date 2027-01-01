@@ -893,6 +893,22 @@
       "imdbRating": "6.0"
     },
     {
+      "id": "tt0296474",
+      "type": "movie",
+      "name": "1996 VH1 Honors",
+      "poster": "https://image.tmdb.org/t/p/w780/5Xhq0Int3PnQlkejUjtnWLEKgA1.jpg",
+      "posterShape": "poster",
+      "description": "In 1996, VH1 organized a benefit concert for Witness with Human Rights First. Robin Williams filmed a moving message for the concert on the power of individuals and video to document and impact important human rights issues.  The global activist organization Witness provides video cameras to human rights groups to document abuses, so it was fitting that rocker Rod Stewart launched Sunday's 'VH1 Honors' tertainment world, with performances by Witness co-founder Peter Gabriel, Bryan Adams, Don Henley, R.E.M. lead singer Michael Stipe (also a Witness co-founder), Natalie Merchant, Gloria Estefan and Pete Townshend. Celebrity presenters included Academy Award-winning actress (and Robbins mate  The concert raised $350,000 for Witness, formed in 1992",
+      "releaseInfo": "1996",
+      "runtime": "90 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "imdbRating": "6.0"
+    },
+    {
       "id": "tt8937118",
       "type": "movie",
       "name": "Nirvana: Live and Loud",
@@ -908,6 +924,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/r5kwLcSGNrlUHi8iTuNPRI48cpL.jpg",
       "imdbRating": "8.9"
+    },
+    {
+      "id": "tt3098958",
+      "type": "movie",
+      "name": "Video Macumba",
+      "poster": "https://image.tmdb.org/t/p/w780/lUhAmK0Zpj7yaFgX3hH1rKOQ3bG.jpg",
+      "posterShape": "poster",
+      "description": "Video compilation by Mike Patton featuring various shocking film clips such as coprophagia, BDSM, Budd Dwyer's suicide, a young boy drowning, Mr. Bungle's music video for “Travolta”, skits starring Mike Patton, and much, much more.",
+      "releaseInfo": "1991",
+      "runtime": "66 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Grunge & Alternative"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/y99QcpZ5DxiUcJFN4ZeVTcSkFhn.jpg",
+      "imdbRating": "4.0"
     }
   ]
 }

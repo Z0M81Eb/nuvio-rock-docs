@@ -1752,6 +1752,23 @@
       "imdbRating": "6.4"
     },
     {
+      "id": "tt0285510",
+      "type": "movie",
+      "name": "Dead Kennedys: DMPO's on Broadway",
+      "poster": "https://image.tmdb.org/t/p/w780/q3UdNuyencMX2P5rSJVKgWVZKeS.jpg",
+      "posterShape": "poster",
+      "description": "This 58 minute DVD video is one of the Dead Kennedy's last ever live concerts, captured on film just months before their breakup in 1984. This 14-song performance at San Francisco's On Broadway catches Jello and company at the height of their punk powers.",
+      "releaseInfo": "1985",
+      "runtime": "58 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Punk"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eKgglqwtzoZFcaOgZoyNdT6vVVq.jpg",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0198307",
       "type": "movie",
       "name": "Another State of Mind",

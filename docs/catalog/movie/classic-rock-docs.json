@@ -82,7 +82,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "imdbRating": "8.2"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt36219543",
@@ -2055,6 +2055,22 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt5181590",
+      "type": "movie",
+      "name": "... Sings Dylan II",
+      "poster": "https://image.tmdb.org/t/p/w780/jeRKjYQrrBZB4JqHjIA1CeSvNCs.jpg",
+      "posterShape": "poster",
+      "description": "A feast of cover versions of Bob Dylan songs from the BBC archives, with classic tracks old and new and some surprises from the 1960s to the present.",
+      "releaseInfo": "2015",
+      "runtime": "59 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "7.8"
+    },
+    {
       "id": "tt5645196",
       "type": "movie",
       "name": "Gone with the Wind: The Remarkable Rise and Tragic Fall of Lynyrd Skynyrd",
@@ -2627,6 +2643,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/35Hl78ce7q8UUgOugFkSANaHgXG.jpg",
       "imdbRating": "10.0"
+    },
+    {
+      "id": "tt2529170",
+      "type": "movie",
+      "name": "Mark Knopfler: A Life in Songs",
+      "poster": "https://image.tmdb.org/t/p/w780/uJPhZk9iAXNNUwvZVC9Q7WkGRjz.jpg",
+      "posterShape": "poster",
+      "description": "Mark Knopfler is one of the most successful musicians in the world. During the past 30 years he has written and recorded over 300 songs including some of the most famous in popular music.  In this in-depth documentary he talks about how these songs have defined him and how they have been influenced by his own life and roots. It features previously unseen photographs from his personal collection and comprehensive footage spanning his career from a struggling musician playing in pubs in Leeds in the 1970s, to the record-breaking success with Dire Straits and his world tour as a solo artist.  Looking back over the 25 years since he wrote the iconic Brothers In Arms album, the film takes an affectionate look at how this formidable, creative man has operated as a musician for three decades and how he continues to do so as a solo artist who is as much in demand as ever.",
+      "releaseInfo": "2011",
+      "runtime": "60 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "5.6"
     },
     {
       "id": "tt3679238",
@@ -3233,6 +3265,23 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt0347751",
+      "type": "movie",
+      "name": "Paul McCartney: Back in the U.S.",
+      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
+      "posterShape": "poster",
+      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
+      "releaseInfo": "2002",
+      "runtime": "121 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3282,23 +3331,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/fz4kae4b8pClilyKkZcq3cGDD7B.jpg",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0268908",
-      "type": "movie",
-      "name": "Ali Farka Touré: Springing from the Roots",
-      "poster": "https://image.tmdb.org/t/p/w780/64Du1unoBSQI3Qi8XvXgnpveDTM.jpg",
-      "posterShape": "poster",
-      "description": "Ali Farka Touré, the gifted musician and farmer, came from Timbuktu. Yes, there is a place called Timbuktu and it’s in Africa, in the loop of the Niger to be precise. As a child Ali never learned to read or write, but his early passion for a home-made one-string, violin-like instrument led him away from his humble roots to the music festivals of Europe in the 60’s. Critics and fans alike have compared his music to the Soul-Blues magic of greats like B.B. King, John Lee Hooker...even Eric Clapton. Ironically he had never heard their “sound” before creating his music. Amazingly, his sound is authentic Blues....and through it, we can hear the native roots, the origins of the Afro-centric rhythms found in Soul, Blues and Jazz! These Afro-centric sounds, which found their way across the seas to America during the era of slavery, preserved and transformed into modern Jazz, are the essence of Ali’s music.",
-      "releaseInfo": "2000",
-      "runtime": "52 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3SqcW51uSyw0VLyPeSnIOxoBgXo.jpg",
-      "imdbRating": "9.0"
     },
     {
       "id": "tt0243925",
@@ -3732,23 +3764,6 @@
       "imdbRating": "5.2"
     },
     {
-      "id": "tt0260768",
-      "type": "movie",
-      "name": "The Real Buddy Holly Story",
-      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
-      "posterShape": "poster",
-      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
-      "releaseInfo": "1985",
-      "runtime": "86 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt0089035",
       "type": "movie",
       "name": "Frank Zappa: Does Humor Belong in Music?",
@@ -3798,6 +3813,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uoTyRYXDGOxMW0OwNw8ni4rJVuE.jpg",
       "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0495236",
+      "type": "movie",
+      "name": "The Police: Around The World",
+      "poster": "https://image.tmdb.org/t/p/w780/3kno9bcIlVnjv7Zgb634axg6XxG.jpg",
+      "posterShape": "poster",
+      "description": "During 1977-1981 The Police went on a truly global tour which took them through more than a dozen countries, including many that most Rock bands of the period would fail to reach. This film features highlights of the tour which include stops in Japan, Hong Kong, India, Egypt, Australia and Latin America.  Recorded live during the tour are 16 songs featured in this film, However this is more than a video rock concert - including many humourous off-stage shots that show the band sampling some of the sights, customs and culture of the lands their fans call home",
+      "releaseInfo": "1982",
+      "runtime": "76 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g5qD2kpDECpmExEHBpam3z1Z2QV.jpg",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt0083193",
@@ -3868,6 +3900,23 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt0078151",
+      "type": "movie",
+      "name": "Renaldo and Clara",
+      "poster": "https://image.tmdb.org/t/p/w780/tI8zBFEuumNBZE5fVfrGKxRXgKS.jpg",
+      "posterShape": "poster",
+      "description": "Filmed in the autumn of 1975 prior to and during Bob Dylan's Rolling Thunder Revue tour – featuring appearances and performances by Ronee Blakley, T-Bone Burnett, Jack Elliott, Allen Ginsberg, Arlo Guthrie, Ronnie Hawkins, Roger McGuinn, Joni Mitchell, Mick Ronson, Arlen Roth, Phil Ochs, Sam Shepard, and Harry Dean Stanton – the film incorporates three distinct film genres: concert footage, documentary interviews, and dramatic fictional vignettes reflective of Dylan's song lyrics and life.",
+      "releaseInfo": "1978",
+      "runtime": "235 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fHYQhpEDVziXIhq7mOqibLDKpFf.jpg",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt0076104",
       "type": "movie",
       "name": "The Grateful Dead Movie",
@@ -3883,22 +3932,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/wG9koPQUdvX7EkBukkvMsYbB69N.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0132679",
-      "type": "movie",
-      "name": "All This and World War II",
-      "poster": "https://image.tmdb.org/t/p/w780/vidAOBHmm1AG31yCYSfnl3ygyac.jpg",
-      "posterShape": "poster",
-      "description": "Peter Gabriel is among the rockstars performing the music of Lennon and McCartney against a montage of World War II newsreel footage.",
-      "releaseInfo": "1976",
-      "runtime": "88 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "5.6"
     },
     {
       "id": "tt0377047",
@@ -4170,23 +4203,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/u0roLAK5EXC1JnGGMggasPojpj1.jpg",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0058744",
-      "type": "movie",
-      "name": "What's Happening! The Beatles in the USA",
-      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
-      "posterShape": "poster",
-      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
-      "releaseInfo": "1964",
-      "runtime": "70 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
-      "imdbRating": "7.5"
     }
   ]
 }
