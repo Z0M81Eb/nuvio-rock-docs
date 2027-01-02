@@ -48,7 +48,7 @@
         "Goth, New Wave & Industrial"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/yDwaf1LUyJnZf48XMfm0gJWhqb.jpg",
-      "imdbRating": "6.9"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt36591348",
@@ -489,7 +489,7 @@
         "Goth, New Wave & Industrial"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/khSKzuk5LYNTq3WZpYMSvvqjZnt.jpg",
-      "imdbRating": "7.1"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt2614428",
@@ -709,22 +709,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/eL3EftZZxdcTFZW2sMJ6rhmzmuO.jpg",
       "imdbRating": "8.7"
-    },
-    {
-      "id": "tt0137980",
-      "type": "movie",
-      "name": "New Order Story",
-      "poster": "https://image.tmdb.org/t/p/w780/4u6jwgeeTs6rUZgHAzRUN7wCOrg.jpg",
-      "posterShape": "poster",
-      "description": "Rising from the ashes of the legendary British post-punk unit Joy Division, the enigmatic New Order triumphed over tragedy to emerge as one of the most influential and acclaimed bands of the 1980's, embracing the electronic textures and disco rhythms of the underground club culture many years in advance of its contempraries. \"New Order Story\" is the definitive documentary on the band and traces their history all the way back to its origin with Joy Division. This extended version includes additional interviews and live footage, over 2 hours of great New Order footage. A longform video chronicling the band's history and music with interviews by Bono, Neil Tennant, Quincy Jones and others.",
-      "releaseInfo": "1993",
-      "runtime": "138 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Goth, New Wave & Industrial"
-      ],
-      "imdbRating": "7.2"
     },
     {
       "id": "tt0100501",

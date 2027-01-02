@@ -759,23 +759,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0358569",
-      "type": "movie",
-      "name": "Live Forever",
-      "poster": "https://image.tmdb.org/t/p/w780/wUccEsBqI7THYKc7EEEz9YH1KCe.jpg",
-      "posterShape": "poster",
-      "description": "In the mid-1990s, spurred on by both the sudden world-domination of bands such as Oasis and Prime Minister Tony Blair's \"Cool Brittania\" campaign, British culture experienced a brief and powerful boost that made it appear as if Anglophilia was everywhere--at least if you believed the press. Pop music was the beating heart of this idea, and suddenly, \"Britpop\" was a movement. Oasis, their would-be rivals Blur, Pulp, The Verve, and many more bands rode this wave to international chart success. But was Britpop a real phenomenon, or just a marketing ploy? This smart and often hilarious documentary probes the question with copious interviews from Noel and Liam Gallagher of Oasis, Pulp's Jarvis Cocker, Damon Albarn of Blur, Sleeper's Louise Wener, and many other artists and critics who suddenly found themselves at the cultural forefront.",
-      "releaseInfo": "2003",
-      "runtime": "82 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Grunge & Alternative"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5Kyu4T6D1urbLb41eotIUHtWQxV.jpg",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt0358631",
       "type": "movie",
       "name": "Pavement: Slow Century",

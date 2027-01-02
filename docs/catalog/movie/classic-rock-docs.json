@@ -65,7 +65,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/mA03GgESjKMCUAiCywyx6I7kSZx.jpg",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt35003538",
@@ -82,7 +82,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "imdbRating": "8.1"
+      "imdbRating": "8.2"
     },
     {
       "id": "tt36219543",
@@ -353,7 +353,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/e1Cao6S2PNjL1ILAjaZFVr3Aock.jpg",
-      "imdbRating": "7.5"
+      "imdbRating": "7.6"
     },
     {
       "id": "tt32149801",
@@ -488,7 +488,7 @@
         "Classic Rock"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/5EK3SlpJXSLoc38rvSnmAtPjAWu.jpg",
-      "imdbRating": "7.6"
+      "imdbRating": "7.7"
     },
     {
       "id": "tt15334664",
@@ -2055,22 +2055,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt5181590",
-      "type": "movie",
-      "name": "... Sings Dylan II",
-      "poster": "https://image.tmdb.org/t/p/w780/jeRKjYQrrBZB4JqHjIA1CeSvNCs.jpg",
-      "posterShape": "poster",
-      "description": "A feast of cover versions of Bob Dylan songs from the BBC archives, with classic tracks old and new and some surprises from the 1960s to the present.",
-      "releaseInfo": "2015",
-      "runtime": "59 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt5645196",
       "type": "movie",
       "name": "Gone with the Wind: The Remarkable Rise and Tragic Fall of Lynyrd Skynyrd",
@@ -2477,6 +2461,23 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1919404",
+      "type": "movie",
+      "name": "Produced by George Martin",
+      "poster": "https://image.tmdb.org/t/p/w780/2eGaRlxPjp0VmvgMxfpQtz7UURY.jpg",
+      "posterShape": "poster",
+      "description": "A profile of Sir George Martin, Britain's most celebrated record producer, from his early days at EMI/Parlophone to his work with The Beatles.",
+      "releaseInfo": "2012",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o4XeTJFUYriTKd340RHQTcXhNgM.jpg",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt2043931",
       "type": "movie",
       "name": "Neil Young Journeys",
@@ -2526,23 +2527,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cxwjgigqkP1OBkNCIs9ChjmCPCY.jpg",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1800669",
-      "type": "movie",
-      "name": "Better Than Something: Jay Reatard",
-      "poster": "https://image.tmdb.org/t/p/w780/bXOfkdAd1aI1uowgo6jOxE5Zb0f.jpg",
-      "posterShape": "poster",
-      "description": "BETTER THAN SOMETHING is an exciting and intimate portrait of Memphis-based punk musician Jay Reatard, who toured the world and released dozens of records over the course of a 15 year career that began in his mid-teens. Original and never-before-seen footage documents his self-made journey to iconic garage rock star, with colleagues, friends, and family speaking candidly about Jay's vibrant and complicated life. Jay Reatard himself - filmed just nine months before his untimely death at the age of twenty-nine - shares his experiences both on and off stage, with all the humor, savvy, and pathos one can expect from such a prolific and vital artist.",
-      "releaseInfo": "2012",
-      "runtime": "89 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsty7Y0qUJR3VQfqe5CBZlDuoHX.jpg",
-      "imdbRating": "5.1"
     },
     {
       "id": "tt10085000",
@@ -3265,23 +3249,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0347751",
-      "type": "movie",
-      "name": "Paul McCartney: Back in the U.S.",
-      "poster": "https://image.tmdb.org/t/p/w780/2f3T573FG88cs3eIbBcaHE0IzaR.jpg",
-      "posterShape": "poster",
-      "description": "In 2002, a 60-year old McCartney refocused the attention on his musicianship, staging a massive live concert in Cleveland, Ohio. The superstar, who went on to form the popular rock group Wings and had several hit records as a solo artist, performs a track list that covers all three phases of his long and prolific career, including the hits \"Eleanor Rigby,\" \"Live And Let Die,\" \"Blackbird,\" \"The Long And Winding Road,\" and \"Mother Nature's Son.\" In addition to the 30 tunes that McCartney enthusiastically performs, seemingly immune to the ravages of time and aging, BACK IN THE U.S.A LIVE also includes candid behind-the-scenes footage of the rocker backstage and on the road.",
-      "releaseInfo": "2002",
-      "runtime": "121 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u6nJo8Pun7aGQjobDiuhDNqnGd2.jpg",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt0923636",
       "type": "movie",
       "name": "Classic Albums: Elvis Presley",
@@ -3297,6 +3264,22 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/cceYdNDXpoOm6RgNooTUnl7EuDb.jpg",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0237343",
+      "type": "movie",
+      "name": "It's Black Entertainment",
+      "poster": "https://image.tmdb.org/t/p/w780/7PhMfopjGaVcTDbNUM7F86o1fsr.jpg",
+      "posterShape": "poster",
+      "description": "A star-studded tribute (from the creators of That's Entertainment) to the contributions of Afro-Americans in film over the last century. Vanessa Williams traces the struggles and triumphs of the superstars of music and film. Among the many artists featured are: Whitney Houston, Ella Fitzgerald, Sammy Davis Jr., Diana Ross, Michael Jackson, Cab Calloway, Bill \"Bojangles\" Robinson, Ella Fitzgerald, and Little Richard, Also included are today's contemporary superstars: Snoop Dogg, Ice T, Quincy Jones, Spike Lee, Russell Simmons, and many, more! 80 minutes plus DVD bonus features.",
+      "releaseInfo": "2002",
+      "runtime": "80 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.7"
     },
     {
       "id": "tt0829122",
@@ -3582,22 +3565,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1609165",
-      "type": "movie",
-      "name": "The Velvet Underground - Velvet Redux Live MCMXCIII",
-      "poster": "https://image.tmdb.org/t/p/w780/eVnWDBPSyrSVwJwQLbCz2FIIm2H.jpg",
-      "posterShape": "poster",
-      "description": "Seminal experimental rock band The Velvet Underground, who initially disbanded in 1970, perform a set at L'Olympia in Paris, France in June 1993, during their brief reunion tour. The set features original founding members Lou Reed, John Cale, Sterling Morrison and Maureen Tucker performing 15 songs, including a new, previously unreleased track, \"Coyote.\"",
-      "releaseInfo": "1993",
-      "runtime": "92 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0306922",
       "type": "movie",
       "name": "Guns N' Roses: Makin' F@*!ing Videos Part I - Don't Cry",
@@ -3747,6 +3714,22 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt0093285",
+      "type": "movie",
+      "name": "It Was Twenty Years Ago Today",
+      "poster": "https://image.tmdb.org/t/p/w780/eQmxC1W9oFxfG79f1d4gr4A0uLV.jpg",
+      "posterShape": "poster",
+      "description": "An examination of the classic rock album, Sgt. Pepper's Lonely Hearts Club Band, and the year of its debut, 1967.",
+      "releaseInfo": "1987",
+      "runtime": "105 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0175471",
       "type": "movie",
       "name": "The Beach Boys: An American Band",
@@ -3762,6 +3745,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/xqAtUKnLW1bi5a6vuOHQr2ObRDS.jpg",
       "imdbRating": "5.2"
+    },
+    {
+      "id": "tt0260768",
+      "type": "movie",
+      "name": "The Real Buddy Holly Story",
+      "poster": "https://image.tmdb.org/t/p/w780/5snXyPLAzgTGfWctJAjC5pO3jun.jpg",
+      "posterShape": "poster",
+      "description": "This is the definitive video biography of rock 'n roll legend Buddy Holly. Produced and hosted by former Beatle, Paul McCartney, includes interviews with Keith Richards, Phil and Don Everly, Sonny Curtis, Jerry Allison, Holly's family, and McCartney himself, among others.",
+      "releaseInfo": "1985",
+      "runtime": "86 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wF34jzrxkkBIqZGN0HuJHeRR7a0.jpg",
+      "imdbRating": "6.3"
     },
     {
       "id": "tt0089035",
@@ -3798,6 +3798,22 @@
       "imdbRating": "6.2"
     },
     {
+      "id": "tt0133697",
+      "type": "movie",
+      "name": "Cool Cats: 25 Years of Rock 'n' Roll Style",
+      "poster": "https://image.tmdb.org/t/p/w780/a30eH7BgnhhSncew1WDOZ3UTJEj.jpg",
+      "posterShape": "poster",
+      "description": "A fascinating story of rock n roll told through the clothes of those who lived it! From Elvis to Bowie, ducktails to Mohawks, this is the definitive look at Rock n Roll fashion.",
+      "releaseInfo": "1983",
+      "runtime": "76 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt0083752",
       "type": "movie",
       "name": "The Compleat Beatles",
@@ -3813,23 +3829,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uoTyRYXDGOxMW0OwNw8ni4rJVuE.jpg",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0495236",
-      "type": "movie",
-      "name": "The Police: Around The World",
-      "poster": "https://image.tmdb.org/t/p/w780/3kno9bcIlVnjv7Zgb634axg6XxG.jpg",
-      "posterShape": "poster",
-      "description": "During 1977-1981 The Police went on a truly global tour which took them through more than a dozen countries, including many that most Rock bands of the period would fail to reach. This film features highlights of the tour which include stops in Japan, Hong Kong, India, Egypt, Australia and Latin America.  Recorded live during the tour are 16 songs featured in this film, However this is more than a video rock concert - including many humourous off-stage shots that show the band sampling some of the sights, customs and culture of the lands their fans call home",
-      "releaseInfo": "1982",
-      "runtime": "76 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/g5qD2kpDECpmExEHBpam3z1Z2QV.jpg",
-      "imdbRating": "8.3"
     },
     {
       "id": "tt0083193",
@@ -3898,23 +3897,6 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0078151",
-      "type": "movie",
-      "name": "Renaldo and Clara",
-      "poster": "https://image.tmdb.org/t/p/w780/tI8zBFEuumNBZE5fVfrGKxRXgKS.jpg",
-      "posterShape": "poster",
-      "description": "Filmed in the autumn of 1975 prior to and during Bob Dylan's Rolling Thunder Revue tour – featuring appearances and performances by Ronee Blakley, T-Bone Burnett, Jack Elliott, Allen Ginsberg, Arlo Guthrie, Ronnie Hawkins, Roger McGuinn, Joni Mitchell, Mick Ronson, Arlen Roth, Phil Ochs, Sam Shepard, and Harry Dean Stanton – the film incorporates three distinct film genres: concert footage, documentary interviews, and dramatic fictional vignettes reflective of Dylan's song lyrics and life.",
-      "releaseInfo": "1978",
-      "runtime": "235 min",
-      "genres": [
-        "Documentary",
-        "Music",
-        "Classic Rock"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fHYQhpEDVziXIhq7mOqibLDKpFf.jpg",
-      "imdbRating": "7.9"
     },
     {
       "id": "tt0076104",
@@ -4203,6 +4185,23 @@
       ],
       "background": "https://image.tmdb.org/t/p/w1280/u0roLAK5EXC1JnGGMggasPojpj1.jpg",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0058744",
+      "type": "movie",
+      "name": "What's Happening! The Beatles in the USA",
+      "poster": "https://image.tmdb.org/t/p/w780/r5v3Q5FlU9bacsJrXJaBdZo1yNP.jpg",
+      "posterShape": "poster",
+      "description": "New York, USA, February 1964. Five grueling days in the life of George, John, Paul and Ringo, the Fab Four, The Beatles: the hysterical fan reception at JFK airport; several press conferences; in their rooms at the Plaza Hotel; in the backstage at the Ed Sullivan Show; hanging out with the legendary DJ Murray the K; and the frantic return home.",
+      "releaseInfo": "1964",
+      "runtime": "70 min",
+      "genres": [
+        "Documentary",
+        "Music",
+        "Classic Rock"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tk1af7HonY7DSjDwu6aspNHMjLi.jpg",
+      "imdbRating": "7.5"
     }
   ]
 }
